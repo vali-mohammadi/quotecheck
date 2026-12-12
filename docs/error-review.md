@@ -2,7 +2,7 @@
 
 System: `haiku, then sonnet` on the test split. It made 131 errors against the RAGTruth labels:
 14 misses (a marked statement that it passed) and 117 false flags (an unmarked statement that it
-sent to review). I read all 14 misses and 14 false flags drawn at random (seed 7). Each case
+sent to review). All 14 misses and 14 false flags drawn at random were read (seed 7). Each case
 below has the statement, what the checker said, and my reading of the source. The ids are
 RAGTruth response ids, so every case can be looked up in `results/test/per_item.csv`.
 
@@ -76,7 +76,7 @@ The checker was too strict or wrong (4).
 - 23: "He survived by eating raw birds, drinking rainwater ..." The source implies the raw
   birds (his partner died because he refused to eat them).
 
-I could not call it (2).
+Unclear (2).
 
 - 4053: "Scientists at Rice University have developed a novel implant ..." The source says they
   received funding to develop it, and later calls the development a breakthrough.

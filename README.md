@@ -31,11 +31,11 @@ Precision is low everywhere: at best one flag in three matches a human mark. The
 
 ## Where it goes wrong
 
-The best system made 14 misses and 117 false flags. I read all 14 misses and 14 false flags picked at random. The cases are in [`docs/error-review.md`](docs/error-review.md).
+The best system made 14 misses and 117 false flags. All 14 misses and 14 false flags picked at random were read one by one. The cases are in [`docs/error-review.md`](docs/error-review.md).
 
-Of the 14 false flags, 8 were statements that do add or change a detail. One summary says a man was shot eight times where the article says eight shots were fired and five hit. The annotators had not marked these. In 4 the model was too strict, and 2 I could not call.
+Of the 14 false flags, 8 were statements that do add or change a detail. One summary says a man was shot eight times where the article says eight shots were fired and five hit. The annotators had not marked these. In 4 the model was too strict, and 2 were unclear.
 
-Of the 14 misses, 4 were real: an invented detail inside a sentence that is otherwise supported, where the model quoted for the supported part. 7 were small wording differences that the annotators marked ("600,000" for "over 600,000"). In 3 the source does say what the sentence says, as far as I can tell.
+Of the 14 misses, 4 were real: an invented detail inside a sentence that is otherwise supported, where the model quoted for the supported part. 7 were small wording differences that the annotators marked ("600,000" for "over 600,000"). In 3 the source does seem to say what the sentence says.
 
 So the labels are stricter than the model on wording and looser on added detail. This is one reading of 28 cases, not a second set of labels.
 
@@ -96,7 +96,7 @@ Embedding similarity was worse than plain word overlap (0.16 against 0.26 F1).
 
 ## Limits
 
-The labels come from one dataset of news summaries, written by 2023 models. The sentence labels are derived from marked spans, and my error review suggests the spans miss some added details. Precision against them understates how often a flag is useful. I did not measure by how much.
+The labels come from one dataset of news summaries, written by 2023 models. The sentence labels are derived from marked spans, and the error review suggests the spans miss some added details. Precision against them understates how often a flag is useful. I did not measure by how much.
 
 71 unsupported sentences is a small number. The intervals are wide, and differences of a few points between systems mean little.
 
