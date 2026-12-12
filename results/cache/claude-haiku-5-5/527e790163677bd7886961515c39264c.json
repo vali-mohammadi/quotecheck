@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"he thought he was too far to take a shot at the man\", \"worried a missed shot might hit another officer or bystanders\"]}, {\"id\": 2, \"quotes\": [\"This is what I deem as a lethal force encounter.\", \"I need to shoot him to stop the threat, or I need to run him over to stop the threat.\", \"Valencia faces 15 charges\"]}, {\"id\": 3, \"quotes\": [\"Many people commended the officer.\", \"Some people said the police should have set up a perimeter around the man and talked him into surrendering.\"]}, {\"id\": 4, \"problem\": \"source attributes the perimeter and surrender idea to 'some people', not to the lawyer, whose stated criticism was excessive force; source also gives no gender for the client\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2461,
+ "output_tokens": 915,
+ "cost_usd": 0.0009495,
+ "seconds": 5.711776971817017
+}

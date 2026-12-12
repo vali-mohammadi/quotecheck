@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"According to one female businesswoman in Texas, Hillary Clinton shouldn't be president because her hormones might make her so irrational she'll start an unnecessary war.\", \"Rios has taken a lot of flak\"]}, {\"id\": 2, \"quotes\": [\"Rios has taken a lot of flak\", \"Throughout history, male hormones have indeed impaired some male leaders' decision-making.\"]}, {\"id\": 3, \"quotes\": [\"Studies show that women leaders take fewer unnecessary risks than their male counterparts.\", \"whose hormones got the best of them\"]}, {\"id\": 4, \"quotes\": [\"Time magazine declared Hillary Clinton the \\\"perfect\\\" age to be president\", \"\\\"biologically primed\\\" to lead\"]}, {\"id\": 5, \"quotes\": [\"The bias against women in the workplace is so well established\", \"believe she isn't qualified to fulfill her dreams\"]}, {\"id\": 6, \"quotes\": [\"what will limit their potential is not biochemistry or ability, but a bias in how women and girls are viewed\", \"a female candidate will be hard-pressed to get elected\"]}, {\"id\": 7, \"quotes\": [\"The bias is real, yet so many of us are blind to it.\", \"unless we have a serious discussion about ending gender bias\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3245,
- "output_tokens": 2185,
- "cost_usd": 0.0017412999999999999,
- "seconds": 11.860966920852661
-}

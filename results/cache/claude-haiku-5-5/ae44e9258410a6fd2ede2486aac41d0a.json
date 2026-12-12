@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Wedding bells are ringing for Sonny (Maurice Benard) and Nina (Cynthia Watros)\", \"Lois (Rena Sofer) is back in Port Charles.\", \"The elopement was a dream come true for Nina with the secrets she\u2019s hiding\"]}, {\"id\": 2, \"quotes\": [\"Michael is on the phone demanding to know who the one behind Carly\", \"if he does, Nina can kiss her entire life with Sonny goodbye.\"]}, {\"id\": 3, \"quotes\": [\"perhaps Lois can help her daughter find her way.\", \"presumably about exposing the judge who handed down a harsh sentence to Drew.\"]}, {\"id\": 4, \"quotes\": [\"Ava (Maura West) is still missing\"]}, {\"id\": 5, \"quotes\": [\"Be sure to tune in all week so that not a moment of the explosive drama is missed.\", \"General Hospital airs weekdays on ABC.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2445,
+ "output_tokens": 1397,
+ "cost_usd": 0.0011873,
+ "seconds": 8.705501794815063
+}

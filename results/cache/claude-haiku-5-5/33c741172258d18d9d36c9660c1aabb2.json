@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Donna Green, who was just 16 at the time, gave birth to Raymond Green Jr. at Grady Hospital in Atlanta, Georgia, on November 1st.\"]}, {\"id\": 2, \"problem\": \"The source places the befriending at the hospital and gives no timing for it. The five-day gap is the time until the November 6 visit to the home, not until the befriending.\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"After gaining Donna's trust, Lisa visited the Green residence on November 6\", \"A witness spotted her entering a brown van holding a baby\"]}, {\"id\": 4, \"quotes\": [\"her socio-economic status and racial background meant that her son's disappearance didn't garner the media attention or the urgency it deserved\", \"her pleas fell largely on deaf ears\"]}, {\"id\": 5, \"problem\": \"The source does not say NCMEC is asking for information. It directs people with information to the Atlanta Police Department.\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2607,
- "output_tokens": 1188,
- "cost_usd": 0.0011152000000000002,
- "seconds": 7.153656005859375
-}

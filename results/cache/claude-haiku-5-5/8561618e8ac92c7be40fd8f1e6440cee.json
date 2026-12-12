@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Leave it to Google to make April Fools' Day into throwback fun by combining Google Maps with Pac-Man.\", \"your map suddenly becomes a Pac-Man course\"]}, {\"id\": 2, \"problem\": \"the source does not say players control Ms. Pac-Man or Blinky; Blinky appears only as a ghost in a rhetorical question\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1763,
+ "output_tokens": 640,
+ "cost_usd": 0.0006724000000000001,
+ "seconds": 5.01300573348999
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"An explosion late Thursday outside a bus station in the northeast Nigerian city of Gombe \u200ekilled at least five people and injured more than a dozen others, witnesses said.\"]}, {\"id\": 2, \"quotes\": [\"The woman pretended to be going to Jos and lingered around the bus, which was \u200ewaiting to fill up with passengers\", \"\\\"The woman kept talking on the phone and dropped her bag beside the bus, pretending to be waiting for the bus to fill up,\\\" Tasiu said.\", \"She moved towards shops overlooking the bus station as if she was going to buy something and disappeared.\"]}, {\"id\": 3, \"quotes\": [\"Moments later the bag exploded and set the bus on fire, killing five people and inujuring around 15 others,\\\" Tasiu said.\", \"making the group the main suspect.\", \"The regional offensives have considerably weakened Boko Haram's capabilities, which has prompted the Islamists to resort to attacks on soft targets such as bus stations, markets and schools.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2223,
+ "output_tokens": 356,
+ "cost_usd": 0.012447999999999999,
+ "seconds": 5.372223138809204
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Twenty years later, domestic terror threats range from white supremacists\", \"These are the FBI's most-wanted domestic terrorist fugitives:\"]}, {\"id\": 2, \"quotes\": [\"wanted for allegedly throwing a caustic substance in the eyes of a Port Authority police officer\", \"Jeral Wayne Williams (known as Mutulu Shakur) is considered by authorities to be the mastermind behind the robbery\", \"Cheri Laverne Dalton is wanted for her alleged involvement in the Brinks Armored Car robbery\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5190,
+ "output_tokens": 1371,
+ "cost_usd": 0.0017233,
+ "seconds": 9.199838876724243
+}

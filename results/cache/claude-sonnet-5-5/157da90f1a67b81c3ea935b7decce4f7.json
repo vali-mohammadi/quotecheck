@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"ESPN suspended reporter Britt McHenry for a week after a video of her berating a towing company employee surfaced Thursday.\", \"CNN reached out to the Arlington towing company for comment\"]},\n{\"id\": 2, \"quotes\": [\"\\\"That's why I have a degree and you don't,\\\" she says.\", \"Lose some weight, baby girl.\\\"\"]},\n{\"id\": 3, \"quotes\": [\"saying she allowed her emotions to get away from her during a stressful situation at a Virginia business\"]},\n{\"id\": 4, \"problem\": \"the source says other ESPN talents were suspended, but only Olbermann's case involved social media. It does not say any suspension was for conduct during broadcasts.\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2521,
+ "output_tokens": 701,
+ "cost_usd": 0.01709,
+ "seconds": 6.841252088546753
+}

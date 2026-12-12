@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"killed at least five people and injured more than a dozen others, witnesses said\", \"There has been an explosion just outside the motor park and five people have been killed while more than 12 others have been seriously injured\"]}, {\"id\": 2, \"quotes\": [\"after a woman left her explosives-laden handbag near a bus filling up with passengers\", \"The bus was heading to the central Nigerian city of Jos\"]}, {\"id\": 3, \"quotes\": [\"Although no one has claimed responsibility for the attack, Boko Haram Islamists have repeatedly carried out suicide and bombing attacks on bus stations and markets in Gombe and other northern cities, making the group the main suspect\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2276,
+ "output_tokens": 559,
+ "cost_usd": 0.0007345,
+ "seconds": 4.008190870285034
+}

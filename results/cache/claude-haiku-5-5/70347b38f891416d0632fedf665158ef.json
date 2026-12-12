@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"an employee allegedly stabbed a customer during an argument\", \"police charging Courtney with aggravated malicious wounding\"]}, {\"id\": 2, \"quotes\": [\"The victim suffered a non-life-threatening injury\", \"transported to an area hospital for further treatment\"]}, {\"id\": 3, \"quotes\": [\"shaking the community and raising questions about in-store safety\"]}, {\"id\": 4, \"problem\": \"the source names the employee as Courtney, a D.C. resident, so 'not identified' conflicts with it\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"The specifics of any bond arrangements were not immediately available\"]}, {\"id\": 6, \"quotes\": [\"This incident underscores the importance of maintaining a safe and respectful environment for both employees and customers in public spaces, such as retail stores.\"]}, {\"id\": 7, \"problem\": \"the source does not say law enforcement will continue to investigate; it only says the community will follow the case\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2220,
+ "output_tokens": 993,
+ "cost_usd": 0.0009403,
+ "seconds": 8.116912126541138
+}

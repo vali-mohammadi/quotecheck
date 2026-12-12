@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Jag Bains won the Power of Veto (POV) competition and used it to save Felica Cannon from the chopping block.\"]}, {\"id\": 2, \"quotes\": [\"She put Cameron Hardin on the block, making him the target for the week.\"]}, {\"id\": 3, \"quotes\": [\"It looks like Cameron's game is over\"]}, {\"id\": 4, \"quotes\": [\"with two days before eviction, he could convince a few people to flip their vote.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2251,
+ "output_tokens": 1034,
+ "cost_usd": 0.000967,
+ "seconds": 6.679476976394653
+}

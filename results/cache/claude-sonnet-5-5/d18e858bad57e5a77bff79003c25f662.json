@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"to encourage everybody to #OptOutside for the day and enjoy one of our many beautiful parks\", \"The promotion encourages people to spend some time in the great outdoors the day after Thanksgiving.\"]}, {\"id\": 2, \"quotes\": [\"is offering free admission to all of the 47 state parks in the Palmetto State on Black Friday\", \"Locally in Beaufort, SC, Hunting Island State Park will be open with free admission from 6am to 6pm.\"]}, {\"id\": 3, \"quotes\": [\"Admission will be free at state parks in South Carolina on Black Friday as the Park Service joins the national #OptOutside initiative.\", \"\u201cEnjoy some time in our parks, on us,\u201d an SC State Parks release said.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2062,
+ "output_tokens": 266,
+ "cost_usd": 0.010904,
+ "seconds": 10.034282922744751
+}

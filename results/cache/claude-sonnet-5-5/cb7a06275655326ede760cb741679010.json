@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [\n{\"id\": 1, \"problem\": \"the source mentions specific differences (the father initiating the project, another dimension, early flirtation) but says nothing about a new storyline in general or about different characters; the cast is different, but the characters are the same classic ones\", \"quotes\": []},\n{\"id\": 2, \"quotes\": [\"Sue and Johnny Storm's father initiates the project that ends up giving the foursome their powers.\"]},\n{\"id\": 3, \"quotes\": [\"They also end up in another dimension, and we see the early flirtation between Sue Storm and Reed Richards as well.\"]},\n{\"id\": 4, \"quotes\": [\"The movie, due out August 7, promises a very different take on the classic Marvel comics characters\"]},\n{\"id\": 5, \"quotes\": [\"It features even more of star Chris Pratt.\", \"After a genetically modified mutant dinosaur escapes from an island theme park along with others\"]},\n{\"id\": 6, \"quotes\": [\"And, as we see for the first time, the dinosaurs have learned to communicate with each other.\"]},\n{\"id\": 7, \"quotes\": [\"Here's the new trailer for the movie, out June 12:.\"]}\n]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2110,
- "output_tokens": 386,
- "cost_usd": 0.012296000000000001,
- "seconds": 4.944534063339233
-}

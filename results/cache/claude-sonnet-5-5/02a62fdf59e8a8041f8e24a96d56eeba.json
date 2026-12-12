@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Jag Bains won the POV competition, giving him his fifth straight win\", \"Jag won the competition, giving him the power to save one of the nominees.\"]}, {\"id\": 2, \"quotes\": [\"Blue continues to try to get votes to stay in the house another week.\", \"Big Brother 25 spoilers say that Blue's fate is likely sealed\"]}, {\"id\": 3, \"problem\": \"the source says Felica Cannon would likely vote to evict Blue, not that she is unlikely to; also Matt's HOH win is tied to keeping Jag safe, not Blue\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source says if Matt doesn't win HOH, Jag (not safe) will follow Blue out in the double eviction\", \"quotes\": []}]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2192,
- "output_tokens": 563,
- "cost_usd": 0.014394,
- "seconds": 5.675410985946655
-}

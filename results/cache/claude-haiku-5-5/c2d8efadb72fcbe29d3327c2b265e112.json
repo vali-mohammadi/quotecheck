@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"About 150,000 years ago -- give or take 20,000\", \"The Altamura Man became the oldest Neanderthal to have his DNA extracted by researchers.\"]}, {\"id\": 2, \"quotes\": [\"Scientists in southern Italy have known about him since 1993\", \"It took them more than 20 years to get around to doing it.\"]}, {\"id\": 3, \"quotes\": [\"Analysis of the calcite has shown the bones to be 128,000 to 187,000 years old.\", \"Scientists believe Altamura Man wound up in the cave at least that long ago after falling into a prehistoric well, then died in the caverns at its bottom\"]}, {\"id\": 4, \"quotes\": [\"to find out more about the evolution of all hominids -- including us.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2247,
+ "output_tokens": 1002,
+ "cost_usd": 0.0009502,
+ "seconds": 6.14844012260437
+}

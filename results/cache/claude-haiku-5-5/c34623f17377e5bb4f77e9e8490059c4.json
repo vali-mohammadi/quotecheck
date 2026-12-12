@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The people of Nepal are still trying to recover from two major earthquakes and a mudslide.\"]}, {\"id\": 2, \"quotes\": [\"We have vetted a list of organizations working in Nepal that have created specific funds for relief efforts, including:\", \"-- Nepal Red Cross Society.\", \"-- World Vision.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2372,
+ "output_tokens": 860,
+ "cost_usd": 0.0009042,
+ "seconds": 5.083808898925781
+}

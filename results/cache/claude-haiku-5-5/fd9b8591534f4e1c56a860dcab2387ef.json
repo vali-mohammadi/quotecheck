@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"governments using the death penalty in a misguided, and often cynical, attempt to tackle crime and terrorism\", \"There is no evidence that the threat of execution is more of a deterrent to crime than a prison sentence\"]}, {\"id\": 2, \"problem\": \"the source says Iran and Iraq executed people for terrorism, but does not say Pakistan executed people for terrorism or other crimes in that way; it only says Pakistan lifted a moratorium and put people to death\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"The number of executions recorded around the world dropped significantly in 2014 compared with the previous year, from 778 to 607.\", \"Last year, we recorded executions in 22 countries\"]}, {\"id\": 4, \"quotes\": [\"The rise was largely because of developments in Egypt and Nigeria, where courts imposed hundreds of death sentences\", \"Despite the troubling developments we recorded last year\"]}, {\"id\": 5, \"quotes\": [\"can also be attributed to governments using the death penalty as a political tool\", \"They must join the vast majority of countries which have dropped the ultimate cruel punishment.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2960,
+ "output_tokens": 1618,
+ "cost_usd": 0.0014008000000000002,
+ "seconds": 8.716861963272095
+}

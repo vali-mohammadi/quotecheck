@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Brady, 73, died of pneumonia, the family said.\", \"Sarah courageously stepped up after Jim was shot\"]}, {\"id\": 2, \"problem\": \"the source says she chaired the groups from 2000 until she died, not for 30 years\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Brady, 73, died of pneumonia, the family said.\"]}, {\"id\": 4, \"quotes\": [\"Sarah courageously stepped up after Jim was shot\", \"He was, however, left partially paralyzed.\"]}, {\"id\": 5, \"problem\": \"the source says the 1993 Brady law required checks only on certain kinds of gun purchases, not on gun purchasers generally\", \"quotes\": []}, {\"id\": 6, \"problem\": \"the source does not mention Barack Obama praising Brady; only the Clintons' statement is given\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2958,
+ "output_tokens": 1301,
+ "cost_usd": 0.0012419000000000002,
+ "seconds": 7.634501934051514
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The State of Texas condemns these heinous acts of violence and inhumanity against Israel and its people by ruthless terrorists\", \"we are actively increasing security at Jewish and Israel-related locations such as synagogues and schools\"]}, {\"id\": 2, \"quotes\": [\"Governor Abbott directed the Texas Department of Public Safety to provide support to local partners who may become targets as a result of the recent attack.\", \"Governor Abbott restricted all Texas agencies from purchasing or exporting goods to the Gaza Strip especially if they have ties to Hamas.\"]}, {\"id\": 3, \"quotes\": [\"Governor Abbott distributed $4 million in grant funding to 31 Jewish organizations to increase their security.\"]}, {\"id\": 4, \"quotes\": [\"Governor Abbott also directed the Texas flag to be flown at half-staff over the Israeli conflict and Americans who lost their lives in the country.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2211,
+ "output_tokens": 329,
+ "cost_usd": 0.01213,
+ "seconds": 5.354521036148071
+}

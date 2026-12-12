@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Joss Whedon is now facing a lawsuit accusing him of stealing the idea for the 2012 meta-horror movie The Cabin in the Woods.\", \"claims Whedon and Goddard took the idea for \\\"The Cabin in the Woods\\\" from his 2006 novel \\\"The Little White Trip: A Night In the Pines.\\\"\", \"He's suing for copyright infringement and wants $10 million in damages.\"]},\n{\"id\": 2, \"problem\": \"the source says he was contacted by producers but doesn't specify Lionsgate or Mutant Enemy; it does not say he tried to sell the book to the producers who made the movie\", \"quotes\": []},\n{\"id\": 3, \"problem\": \"the source does not say Whedon and Goddard deny the accusations; it only says THR reached out to their representatives\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2462,
+ "output_tokens": 295,
+ "cost_usd": 0.012794,
+ "seconds": 4.082772970199585
+}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Bowie Jane accidentally won Head of Household for Week 10\", \"Bowie Jane went with Felicia and Cirie Fields as her nominees.\"]}, {\"id\": 2, \"quotes\": [\"Jag used the POV to save Felicia.\", \"Bowie Jane then named Cameron as the replacement nominee.\"]}, {\"id\": 3, \"quotes\": [\"This means that the final nominees for the week are Cameron and Cirie.\", \"Jury management has been terrible this week.\"]}, {\"id\": 4, \"quotes\": [\"Cameron will be unanimously voted out at the October 12 Eviction Ceremony.\"]}, {\"id\": 5, \"quotes\": [\"Rumors indicate that the next HOH Competition will be an Endurance Challenge\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2378,
- "output_tokens": 1139,
- "cost_usd": 0.0010449,
- "seconds": 6.409210205078125
-}

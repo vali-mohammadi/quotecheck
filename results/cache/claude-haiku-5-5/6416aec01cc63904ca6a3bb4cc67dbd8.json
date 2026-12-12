@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"China's state prosecutors on Friday formally charged the country's former security czar with accepting bribes\", \"Zhou Yongkang, 72, was also charged with abuse of power and leaking state secrets\"]}, {\"id\": 2, \"quotes\": [\"making him the highest-ranking Chinese Communist Party official ever to face corruption charges\", \"As a member of the ruling Communist Party's Politburo Standing Committee\"]}, {\"id\": 3, \"quotes\": [\"Zhou controlled police forces, spy agencies, court systems as well as prosecution offices across China\"]}, {\"id\": 4, \"quotes\": [\"taking advantage of his posts to seek benefits for others\", \"His alleged actions have caused heavy losses to public assets\"]}, {\"id\": 5, \"quotes\": [\"His case will be tried in Tianjin\", \"there would be \\\"open\\\" trials for accused former leaders like Zhou\", \"the charge of leaking state secrets may allow authorities to shield certain legal proceedings from public view\"]}, {\"id\": 6, \"quotes\": [\"Analysts have viewed his shocking downfall as a watershed moment in the secretive world of Chinese politics\", \"Xi has been spearheading a massive anti-corruption campaign\"]}, {\"id\": 7, \"quotes\": [\"Many observers also note Zhou's patronage of Bo Xilai, a former Communist leader sentenced to life in prison for corruption in 2013\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2899,
+ "output_tokens": 1695,
+ "cost_usd": 0.0014271,
+ "seconds": 8.388676166534424
+}

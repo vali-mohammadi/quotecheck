@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"RHONJ viewers call out Dolores Catania for getting \u2018too skinny\u2019\", \"On Instagram, Dolores Catania shared a few photos of herself highlighting her recent weight loss.\"]}, {\"id\": 2, \"quotes\": [\"One follower wrote, \u201cAre you starving yourself?\u201d\", \"Someone else accused Dolores of being \u201ctoo obsessed\u201d with her looks and changing too much because of plastic surgery.\"]}, {\"id\": 3, \"quotes\": [\"Many expressed concern for the RHONJ star, but she didn\u2019t seem bothered by the comments.\", \"The RHONJ star has been living her best life with Paulie while sharing her updated weight loss progress.\"]}, {\"id\": 4, \"problem\": \"source says Season 14 is currently filming and only that she stays neutral on Teresa vs. Melissa; it does not say she is expected to stay neutral in all drama, and her stance on Jennifer vs. Danielle is left open\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2418,
- "output_tokens": 1212,
- "cost_usd": 0.0010894,
- "seconds": 10.014286041259766
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A stray pooch in Washington State has used up at least three of her own after being hit by a car, apparently whacked on the head with a hammer in a misguided mercy killing and then buried in a field -- only to survive.\"]},\n{\"id\": 2, \"quotes\": [\"Four days after her apparent death, the dog managed to stagger to a nearby farm, dirt-covered and emaciated, where she was found by a worker who took her to a vet for help.\", \"a friendly white-and-black bully breed mix now named Theia\"]},\n{\"id\": 3, \"quotes\": [\"She was taken in by Moses Lake, Washington, resident Sara Mellado.\", \"\\\"She's a true miracle dog and she deserves a good life.\\\"\"]},\n{\"id\": 4, \"quotes\": [\"Theia is only one year old but the dog's brush with death did not leave her unscathed. She suffered a dislocated jaw, leg injuries and a caved-in sinus cavity\"]},\n{\"id\": 5, \"quotes\": [\"Mellado has set up a fundraising page to help meet the remaining cost of the dog's care.\", \"Donors have already surpassed the $10,000 target, inspired by Theia's tale of survival against the odds.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2315,
+ "output_tokens": 417,
+ "cost_usd": 0.013426,
+ "seconds": 9.025388956069946
+}

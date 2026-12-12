@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not say the match was on Saturday or that it was hard-fought\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the first-half winning goal is in the source, but nothing says Burnley were struggling to keep up\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Aston Villa continued their good form since appointing coach Tim Sherwood with a 1-0 victory over Tottenham\"]}, {\"id\": 4, \"quotes\": [\"West Brom, who conceded an injury time goal to lose 3-2 against bottom club Leicester City\", \"who saw his team lose 4-1 at home against form team Crystal Palace\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2431,
+ "output_tokens": 524,
+ "cost_usd": 0.014960000000000001,
+ "seconds": 8.758900880813599
+}

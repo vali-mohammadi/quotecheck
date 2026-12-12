@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source says a sub found the wreck, not a team of divers, and gives no reason to call it 'found after 70 years' beyond the 2011 search.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"cargo that included 100 tons of silver\", \"At today's rates, 100 tons of silver would be worth about $50 million.\"]}, {\"id\": 3, \"problem\": \"The source attributes the world-record claim to the company ('the company claimed'); the statement presents it as fact.\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"The coins were melted and the silver sold\", \"and the UK Treasury the rest\"]}, {\"id\": 5, \"problem\": \"The source only says the crew remains are to be exhumed at Pearl Harbor; it gives no 'remaining' crew, reburial ceremony, or 'historic' framing.\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2384,
- "output_tokens": 1159,
- "cost_usd": 0.0010561000000000001,
- "seconds": 8.451145887374878
-}

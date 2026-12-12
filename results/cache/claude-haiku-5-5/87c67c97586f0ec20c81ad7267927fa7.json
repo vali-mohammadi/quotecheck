@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"after a massive 7.8 magnitude earthquake struck around midday\", \"the hundreds already confirmed dead\"]}, {\"id\": 2, \"quotes\": [\"The shake was like nothing I have experienced in my 57 years.\", \"Hours later, after a wave of relentless aftershocks\"]}, {\"id\": 3, \"quotes\": [\"a lot of people seem trapped under the rubble\", \"There were fears that other buildings would collapse.\"]}, {\"id\": 4, \"problem\": \"the source does not say the death toll is expected to rise\", \"quotes\": []}, {\"id\": 5, \"problem\": \"the source only poses the question whether wild animals can predict earthquakes and gives no such behavior or scientific belief\", \"quotes\": []}, {\"id\": 6, \"problem\": \"the source says nothing about scientific evidence on animal prediction\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2997,
+ "output_tokens": 826,
+ "cost_usd": 0.0010122,
+ "seconds": 8.49075698852539
+}

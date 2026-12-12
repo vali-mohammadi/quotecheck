@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Ciudad Juarez, Mexico, was once known as the murder capital of the world.\", \"It's safer now.\"]}, {\"id\": 2, \"quotes\": [\"More than 3,000 people were killed in the city just four years ago, but so far this year there have been 89 killings, according to Castaneda\"]}, {\"id\": 3, \"problem\": \"source says 30 million lawful crosses, not 20 million\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"With more than 40% of Juarez living below the poverty line\", \"We're still working out the corruption in the city.\"]}, {\"id\": 5, \"quotes\": [\"U.S. investment is making a comeback.\", \"American companies Delphi, Honeywell, Flextronics and Lear are among those that ramped up hiring and investment in Juarez over the last year.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3527,
- "output_tokens": 828,
- "cost_usd": 0.0011191999999999999,
- "seconds": 5.67237663269043
-}

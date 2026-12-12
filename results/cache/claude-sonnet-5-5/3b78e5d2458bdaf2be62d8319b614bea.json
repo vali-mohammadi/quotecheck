@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A team of scientists at Rice University has received $45 million in funding to develop a novel implant-based treatment system for cancer.\", \"The three-inch implant, called HAMMR, will deliver immunotherapy drugs to the patient in a closed-loop system.\", \"could potentially eradicate the cancer in as little as 60 days.\"]},\n{\"id\": 2, \"quotes\": [\"The system aims to improve the outcomes of immunotherapy treatments by continuously monitoring the patient's cancer and adjusting the immunotherapy dose in real-time.\"]},\n{\"id\": 3, \"quotes\": [\"The three-inch implant, called HAMMR, will deliver immunotherapy drugs to the patient in a closed-loop system.\", \"The chargeable devices will communicate wirelessly, potentially with a smartphone.\"]},\n{\"id\": 4, \"quotes\": [\"Currently, available diagnostic tools provide infrequent and limited snapshots of the dynamic nature of cancer, which hampers the effectiveness of therapies.\", \"aims to provide real-time data from the tumor environment to guide more effective and tumor-informed novel therapies.\"]},\n{\"id\": 5, \"quotes\": [\"The first clinical trial will focus on recurrent ovarian cancer, with human trials expected to begin within five years.\"]},\n{\"id\": 6, \"quotes\": [\"This technology holds promise for a broad range of peritoneal cancers affecting various organs.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2411,
+ "output_tokens": 497,
+ "cost_usd": 0.014610000000000001,
+ "seconds": 6.489584922790527
+}

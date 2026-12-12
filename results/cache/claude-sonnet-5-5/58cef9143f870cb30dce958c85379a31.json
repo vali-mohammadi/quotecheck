@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"I am a professor of New Testament and Christian origins in the Department of Religious Studies at Duke University.\", \"Viewers were invited to tweet and post their questions on the \\\"Finding Jesus\\\" Facebook page during the season finale about Mary Magdalene.\"]},\n{\"id\": 2, \"problem\": \"the source answers no question about funding for Jesus' ministry; 'Funding Jesus' appears only as a stray link title\", \"quotes\": []},\n{\"id\": 3, \"problem\": \"the source says the Berlin copy is fifth century but two Greek fragments date from the third century, so the earliest copies are not fifth century\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"There are no ancient texts in which Jesus had a wife.\", \"The closest we get to the idea is the Gospel of Philip in which Mary Magdalene is described as Jesus' \\\"companion,\\\"\", \"However, the Gospel of Philip is probably too late (late second to mid-third century) to be able to tell us anything reliable about the historical Mary Magdalene.\"]},\n{\"id\": 5, \"problem\": \"the source gives no answer about who funded Jesus' ministry, wealthy supporters or religious organizations\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3489,
+ "output_tokens": 1025,
+ "cost_usd": 0.024202,
+ "seconds": 12.470052242279053
+}

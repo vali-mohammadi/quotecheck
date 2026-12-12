@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Gusky has noted 1,821 names.\", \"About 40% are Australian, with most of the others identified as British. Fifty-five are Americans\", \"150 Vermilyea Ave, New York City\"]}, {\"id\": 2, \"quotes\": [\"For Gusky, the graffiti provides a human connection with men who lived a century ago.\", \"Someone could be in this place one day and the next fighting at the front\", \"It could very well have been the last time he recorded his name as a living, breathing human being,\"]}, {\"id\": 3, \"problem\": \"the source never says the discovery sheds new light on the history of the war; this is an added conclusion\", \"quotes\": []}]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2502,
- "output_tokens": 1082,
- "cost_usd": 0.020824000000000002,
- "seconds": 8.953871965408325
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not say the attack happened on a Wednesday or give any day of the week\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"suffered a non-life-threatening injury and was promptly provided with first aid by officers before being transported to an area hospital for further treatment\"]}, {\"id\": 3, \"quotes\": [\"police charging Courtney with aggravated malicious wounding\", \"took Courtney into custody without further incident\"]}, {\"id\": 4, \"quotes\": [\"underscores the importance of maintaining a safe and respectful environment for both employees and customers in public spaces\", \"the importance of maintaining composure and finding non-violent ways to resolve conflicts\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2155,
+ "output_tokens": 538,
+ "cost_usd": 0.0006998,
+ "seconds": 5.35075306892395
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Donna Logan (Jennifer Gareis) tells her sister about Eric's struggles and asks her to keep it a secret until after the fashion show.\"]}, {\"id\": 2, \"problem\": \"the source says Katie encourages Eric to tell Ridge, but does not say Eric wants to keep it quiet from Ridge\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Katie cannot help but feel upset by the shocking news\", \"She worries about how Donna will handle the situation\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2218,
+ "output_tokens": 619,
+ "cost_usd": 0.0007529,
+ "seconds": 5.566372871398926
+}

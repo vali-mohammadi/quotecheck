@@ -12,9 +12,9 @@ from .text import Span, find_verbatim, numbers, split_sentences, tokens, windows
 
 # Picked on the dev split by `quotecheck tune` (see results/tuned.json). A test keeps them in sync.
 DEFAULTS = {
-    "lexical": {"window": 1, "threshold": 0.5},
-    "embedding": {"window": 1, "threshold": 0.5},
-    "nli": {"window": 1, "threshold": 0.5},
+    "lexical": {"window": 2, "threshold": 0.28},
+    "embedding": {"window": 2, "threshold": 0.6},
+    "nli": {"window": 2, "threshold": 0.04},
 }
 
 
@@ -80,21 +80,32 @@ class Embedding:
         spans = passages(source, self.window)
         if not spans or not claims:
             return [(0.0, None) for _ in claims]
-        vectors = self.model.encode(
-            [s.text for s in spans] + list(claims), normalize_embeddings=True, batch_size=64
-        )
-        sims = vectors[len(spans) :] @ vectors[: len(spans)].T
+        sims = self.similarities(spans, claims)
         best = sims.argmax(axis=1)
         return [(float(sims[i, j]), spans[j]) for i, j in enumerate(best)]
 
+    def similarities(self, spans: Sequence[Span], claims: Sequence[str]):
+        """Cosine similarity, one row per claim and one column per passage."""
+        vectors = self.model.encode(
+            [s.text for s in spans] + list(claims), normalize_embeddings=True, batch_size=64
+        )
+        return vectors[len(spans) :] @ vectors[: len(spans)].T
+
 
 class NLI:
-    """Probability that the best passage entails the claim, from a small cross-encoder."""
+    """Probability that a passage entails the claim, from a small cross-encoder.
 
-    def __init__(self, window: int = 1, model: str = "cross-encoder/nli-deberta-v3-small"):
+    Only the `top_k` passages closest to the claim by embedding are sent to the cross-encoder.
+    """
+
+    def __init__(
+        self, window: int = 1, model: str = "cross-encoder/nli-deberta-v3-small", top_k: int = 5
+    ):
         from sentence_transformers import CrossEncoder
 
         self.window = window
+        self.top_k = top_k
+        self.retriever = Embedding(window)
         self.model = CrossEncoder(model)
         labels = {v.lower(): k for k, v in self.model.model.config.id2label.items()}
         self.entailment = int(labels["entailment"])
@@ -105,13 +116,18 @@ class NLI:
         spans = passages(source, self.window)
         if not spans or not claims:
             return [(0.0, None) for _ in claims]
-        pairs = [(s.text, claim) for claim in claims for s in spans]
-        logits = np.asarray(self.model.predict(pairs, batch_size=64, show_progress_bar=False))
+        sims = self.retriever.similarities(spans, claims)
+        k = min(self.top_k, len(spans))
+        nearest = np.argsort(-sims, axis=1)[:, :k]
+        pairs = [
+            (spans[j].text, claim) for claim, row in zip(claims, nearest, strict=True) for j in row
+        ]
+        logits = np.asarray(self.model.predict(pairs, batch_size=32, show_progress_bar=False))
         logits = logits - logits.max(axis=1, keepdims=True)
         probs = np.exp(logits) / np.exp(logits).sum(axis=1, keepdims=True)
-        entail = probs[:, self.entailment].reshape(len(claims), len(spans))
+        entail = probs[:, self.entailment].reshape(len(claims), k)
         best = entail.argmax(axis=1)
-        return [(float(entail[i, j]), spans[j]) for i, j in enumerate(best)]
+        return [(float(entail[i, b]), spans[nearest[i, b]]) for i, b in enumerate(best)]
 
 
 def by_threshold(scorer: Scorer, source: str, claims: Sequence[str],

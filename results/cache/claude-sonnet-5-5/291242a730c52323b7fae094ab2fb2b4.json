@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Photographer Laurence Rasti, the Swiss-born daughter of Iranian parents, flew from her home in Geneva, to Denizli to explore her fascination with identity issues in Iran.\", \"\\\"It was a work about identity even though we don't see faces,\\\" she said.\"]},\n{\"id\": 2, \"quotes\": [\"Homosexuality is illegal. You can be executed if convicted of engaging in sexual acts. Kissing another person of the same sex can earn corporal punishment, like lashes.\"]},\n{\"id\": 3, \"quotes\": [\"Others have been pressured to undergo gender reassignment. Psychologists in Iran have reportedly pushed LGBT patients toward hormone therapy and eventually surgery.\"]},\n{\"id\": 4, \"problem\": \"the source says her yearlong project was part of her studies, not that she spent a year in Denizli; it does not say she stayed there a year or that refugees settled there, only that they are in limbo\", \"quotes\": []},\n{\"id\": 5, \"quotes\": [\"Rasti, a photographer for four years, used her Mamiya 7 to give people a view into the spirit of these refugees.\", \"they cannot earn a living in Turkey and it take years to getting papers to go to a new country\"]},\n{\"id\": 6, \"quotes\": [\"Rasti hopes her photos spark dialogue.\", \"When people are afraid of something or don't accept something, I think we should talk about it.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2709,
+ "output_tokens": 489,
+ "cost_usd": 0.015722,
+ "seconds": 7.2531349658966064
+}

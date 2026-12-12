@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Freddie Gray was arrested Baltimore police on the morning of April 12 without incident, according to police.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"To shed light on what happened, police released a more detailed timeline of events on Monday\"]}, {\"id\": 4, \"quotes\": [\"Both individuals start running southbound as officers begin pursuing them.\", \"An officer says we've got one and confirms the address of 1700 Presbury, where Gray gave up without the use of force, according to Rodriguez.\"]}, {\"id\": 5, \"quotes\": [\"When Mr. Gray was placed inside that van, he was able to talk, he was upset,\", \"At that point, Gray is placed in leg irons and put back in the wagon.\"]}, {\"id\": 6, \"quotes\": []}, {\"id\": 7, \"quotes\": [\"Gray asks for an inhaler.\"]}, {\"id\": 8, \"quotes\": []}, {\"id\": 9, \"quotes\": []}, {\"id\": 10, \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2615,
- "output_tokens": 2711,
- "cost_usd": 0.0018782999999999998,
- "seconds": 11.985179901123047
-}

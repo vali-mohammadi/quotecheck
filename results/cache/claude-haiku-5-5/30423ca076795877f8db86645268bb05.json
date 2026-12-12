@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Nick refuses to let Adam ruin his relationship with Sally.\", \"demanding Sally to choose between them\"]}, {\"id\": 2, \"quotes\": [\"However, she has a strong connection with Adam and cannot shake her feelings for him.\", \"She cares deeply for Nick and has started to fall in love with him.\"]}, {\"id\": 3, \"quotes\": [\"She refuses to do it and considers leaving them both to avoid taking a stand.\"]}, {\"id\": 4, \"quotes\": [\"The Young and the Restless spoilers say that Sally and Adam hit the sheets during the week of October 23. It doesn't change her feelings for Nick but solidifies her connection to Adam.\"]}, {\"id\": 5, \"quotes\": [\"He attacks Adam, trying to force him to leave Sally alone.\", \"Nick turns to Sally and demands she decide who she wants to be with.\"]}, {\"id\": 6, \"quotes\": [\"The Young and the Restless spoilers say that Sally's decision will shock the viewers.\", \"She must make the decision that is best for her future.\"]}, {\"id\": 7, \"quotes\": [\"Keep watching The Young and the Restless, airing weekdays on CBS and streaming on Paramount Plus.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2265,
+ "output_tokens": 427,
+ "cost_usd": 0.0006663,
+ "seconds": 5.684791803359985
+}

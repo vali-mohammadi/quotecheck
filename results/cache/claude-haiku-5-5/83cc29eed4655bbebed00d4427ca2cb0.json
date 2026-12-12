@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the installation of a price-checking feature in their local warehouse\", \"By simply scanning an item, members can easily obtain its exact price.\"]}, {\"id\": 2, \"problem\": \"the source says members scan an item but never mentions a smartphone\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"saving them both time and frustration\"]}, {\"id\": 4, \"quotes\": [\"the sheer size of Costco's warehouses makes this new feature especially valuable\", \"ranging from 146,000 to as large as 230,000 square feet\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2285,
+ "output_tokens": 732,
+ "cost_usd": 0.0008228,
+ "seconds": 4.825633764266968
+}

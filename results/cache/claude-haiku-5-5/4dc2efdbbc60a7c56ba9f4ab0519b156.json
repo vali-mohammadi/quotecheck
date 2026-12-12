@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"charges of assault and mistreatment of a prisoner against William Melendez\", \"grabbing the unarmed motorist, Floyd Dent\"]}, {\"id\": 2, \"quotes\": [\"clearing the motorist of all wrongdoing\", \"Police Chief Vicki Yost announced Wednesday her resignation\"]}, {\"id\": 3, \"quotes\": [\"Melendez pleaded not guilty to the new charges brought against him\"]}, {\"id\": 4, \"quotes\": [\"The alleged police brutality in this case cannot and will not be tolerated\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2556,
+ "output_tokens": 769,
+ "cost_usd": 0.0008955,
+ "seconds": 4.978959083557129
+}

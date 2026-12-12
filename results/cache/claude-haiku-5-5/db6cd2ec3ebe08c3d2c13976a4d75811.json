@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source reports the petition's claim that Mitchell is unconscious, but the website statement disputes this and says she is alert. The statement presents the unconsciousness as fact.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"she (Mitchell) remains unconscious and unable to make any responses, and is therefore unable to provide for any of her personal needs.\", \"Joni is still in the hospital -- but she comprehends, she's alert, and she has her full senses.\", \"A full recovery is expected.\"]}, {\"id\": 3, \"quotes\": [\"A doctor's capacity declaration stated that Mitchell will likely be unable, due to her medical condition, to attend any court hearings for the next four to six months.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2133,
- "output_tokens": 750,
- "cost_usd": 0.0008014000000000001,
- "seconds": 6.585434198379517
-}

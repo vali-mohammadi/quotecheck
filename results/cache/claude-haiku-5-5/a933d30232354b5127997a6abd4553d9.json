@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Brady, 73, died of pneumonia, the family said.\"]}, {\"id\": 2, \"quotes\": [\"who with her husband, James Brady, pushed for stricter gun control laws, including the Brady Handgun Violence Prevention Act\", \"President Bill Clinton signed it into law in 1993\"]}, {\"id\": 3, \"quotes\": [\"James Brady, President Ronald Reagan's press secretary, was shot in the head by John Hinckley Jr. during his attempt to assassinate Reagan in 1981.\"]}, {\"id\": 4, \"problem\": \"source says he was partially paralyzed, not fully paralyzed\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Sarah Brady was also involved in gun violence prevention for the past 30 years.\", \"She was the chairwoman of the Brady Campaign to Prevent Gun Violence and the Brady Center to Prevent Gun Violence from 2000 until she died.\"]}, {\"id\": 6, \"quotes\": [\"Despite budgets that were just a fraction of the gun lobby's, the Bradys and their colleagues helped pass federal and state laws\", \"a ban on manufacturing and future sales of some military-style firearms\"]}, {\"id\": 7, \"quotes\": [\"former Secretary of State Hillary Clinton said in a joint statement Saturday that the Bradys \\\"were fierce champions of sensible gun legislation.\\\"\"]}, {\"id\": 8, \"quotes\": [\"The National Rifle Association said its thoughts and prayers were with the Brady family.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3067,
+ "output_tokens": 1538,
+ "cost_usd": 0.0013822,
+ "seconds": 8.456812858581543
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"About 150,000 years ago -- give or take 20,000 -- a guy fell into a well.\", \"The Altamura Man became the oldest Neanderthal to have his DNA extracted by researchers.\"]}, {\"id\": 2, \"quotes\": [\"The Altamura Man became the oldest Neanderthal to have his DNA extracted by researchers.\"]}, {\"id\": 3, \"problem\": \"the source says nothing about art or Altamura Man creating art\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source says the scientists only hope to sequence his DNA; it does not say they are now working on it\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2223,
+ "output_tokens": 799,
+ "cost_usd": 0.0008439000000000001,
+ "seconds": 6.318579912185669
+}

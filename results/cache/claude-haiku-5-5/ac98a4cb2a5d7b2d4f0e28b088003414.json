@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Etihad Airways lost her most important baggage following a recent trip from Abu Dhabi to New York City: her 2-year-old pet cat, Felix.\"]}, {\"id\": 2, \"problem\": \"source only says Stewart believes the damaged carrier let Felix get loose; the statement presents this as fact\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"We deeply regret this unfortunate incident\", \"extremely rare.\"]}, {\"id\": 4, \"quotes\": [\"Etihad Airways is investigating the incident and is working with ground handlers at the New York airport to help locate the missing cat.\"]}, {\"id\": 5, \"quotes\": [\"The couple said they spent $1,200 to ship Felix on the 14-hour flight.\"]}, {\"id\": 6, \"problem\": \"source says a pet previously went missing at New York's busiest airport (2011 American Airlines cat), conflicting with the claim\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2786,
+ "output_tokens": 1233,
+ "cost_usd": 0.0011735,
+ "seconds": 6.708177804946899
+}

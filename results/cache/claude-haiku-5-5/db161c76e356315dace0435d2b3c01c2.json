@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A video shoot in Nepal for an Internet comedy series\", \"the magnitude-7.8 earthquake broke out\", \"surveying destruction to homes and historic sites\"]}, {\"id\": 2, \"quotes\": [\"The team kept the camera rolling as they moved through the crowded streets, surveying destruction to homes and historic sites and capturing scenes of heroism and chaos.\"]}, {\"id\": 3, \"problem\": \"the source says they urged motorists to clear the streets, but does not say they helped with rescue efforts\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"with aftershocks and crumbling infrastructure still posing threats\", \"\\\"We are scared.\", \"\\\"Hope we will be alive and the problem will get solved soon.\\\"\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2292,
+ "output_tokens": 849,
+ "cost_usd": 0.0008827,
+ "seconds": 6.405633926391602
+}

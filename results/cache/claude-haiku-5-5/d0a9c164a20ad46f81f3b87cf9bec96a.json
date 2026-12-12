@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Two CNN Heroes are among the earthquake survivors in Kathmandu, Nepal.\"]}, {\"id\": 2, \"quotes\": [\"Anuradha Koirala, who rescues victims of sex trafficking, has a rehabilitation center in Kathmandu that is home to 425 young women and girls.\", \"While her primary facility seems structurally unharmed, all of the children have been sleeping outdoors because of aftershocks\"]}, {\"id\": 3, \"quotes\": [\"The public has been warned not to use the main water line due to risk of cholera.\", \"Koirala's group is relying on bottled water and is now rationing food.\"]}, {\"id\": 4, \"quotes\": [\"The once-vibrant campus has gone from a place of safety and healing to one of uncertainty and worry.\"]}, {\"id\": 5, \"quotes\": [\"Still, she has offered to take in 200 other girls orphaned by the disaster.\"]}, {\"id\": 6, \"quotes\": [\"Another CNN Hero, Pushpa Basnet, and the 45 children she cares for were also forced to evacuate their residence.\"]}, {\"id\": 7, \"quotes\": [\"They are now living on the ground in a nearby field.\"]}, {\"id\": 8, \"quotes\": [\"the permanent residence she was building for the children\", \"also suffered extensive damage in the quake\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3314,
- "output_tokens": 1066,
- "cost_usd": 0.0011956000000000002,
- "seconds": 9.040090799331665
-}

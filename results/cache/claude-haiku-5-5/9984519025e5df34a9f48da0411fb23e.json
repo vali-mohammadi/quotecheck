@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"has disclosed its plans to lay off 870 employees\", \"set to be enforced by year's end\"]}, {\"id\": 2, \"problem\": \"the source does not mention increased competition in the industry\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Earlier in August, Liberty Mutual had already trimmed its workforce by 370 employees\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2078,
+ "output_tokens": 587,
+ "cost_usd": 0.0007089,
+ "seconds": 4.383745908737183
+}

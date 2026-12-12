@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"are selling at a rapid clip\", \"The demand is increasing exponentially as the word spreads.\"]}, {\"id\": 2, \"quotes\": [\"are being marketed to stressed-out, work-addled adults\", \"created for the minds and motor skills of Mom and Dad, not the kids\"]}, {\"id\": 3, \"quotes\": [\"Adult coloring is absolutely a growing trend\", \"adults need a break from screen time\"]}, {\"id\": 4, \"quotes\": [\"Each page has been caringly designed with this in mind\", \"illustrator Farrarons\"]}, {\"id\": 5, \"problem\": \"the source gives no sales figure for Basford's book and no translation count for Farrarons' book\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Mindfulness and meditative coloring are recurring themes in the growing adult coloring book industry.\"]}, {\"id\": 7, \"problem\": \"the source does not say the trend is more than a fad or describe a deeper societal need; it only reports one expert on mood and stress relief\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3380,
+ "output_tokens": 2157,
+ "cost_usd": 0.0017542999999999999,
+ "seconds": 10.445420980453491
+}

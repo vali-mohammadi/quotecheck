@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"calling for an independent investigation of the killings by police of 20 suspected red sandalwood smugglers in southeastern India\"]}, {\"id\": 2, \"problem\": \"source says most suspects were shot in the back, not all\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"involved a serious violation of human rights of the individuals\", \"The commission has asked senior government and police officials to explain the actions of the police and forest officials within two weeks\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2235,
- "output_tokens": 800,
- "cost_usd": 0.0008468000000000001,
- "seconds": 6.4933741092681885
-}

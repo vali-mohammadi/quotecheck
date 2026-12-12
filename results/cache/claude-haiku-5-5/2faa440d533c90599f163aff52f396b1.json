@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": [\"the chairman, president and chief executive officer of Taubman Centers Inc., the company his father founded 65 years ago\"]}, {\"id\": 3, \"quotes\": [\"He founded the Taubman Co. in 1950\", \"helped change the face of suburban life by popularizing upscale indoor shopping malls\"]}, {\"id\": 4, \"quotes\": []}, {\"id\": 5, \"quotes\": [\"he gained notoriety along the way, as well\"]}, {\"id\": 6, \"quotes\": [\"in 2002 he was jailed following a conviction for conspiring with rival auction house Christie's to fix auction house commission rates to maximize profits\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2946,
- "output_tokens": 1877,
- "cost_usd": 0.0015275,
- "seconds": 9.481234073638916
-}

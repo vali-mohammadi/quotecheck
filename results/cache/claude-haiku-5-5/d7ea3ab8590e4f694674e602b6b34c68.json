@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The attack in Kenya killed 142 students, three security officers and two university security personnel\", \"was the nation's deadliest since the bombing of the U.S. Embassy in 1998\"]}, {\"id\": 2, \"quotes\": [\"citizens used social media to share the victims' stories, hopes and dreams\", \"Using the hashtag #147notjustanumber\"]}, {\"id\": 3, \"quotes\": [\"Kenyan churches mourned the dead during Easter services Sunday\", \"The gunmen who attacked the university in the predawn hours separated Muslims from Christians and killed the latter.\"]}, {\"id\": 4, \"quotes\": [\"The Interior Ministry has identified one of the attackers killed by security forces as the son of a government official.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2106,
+ "output_tokens": 761,
+ "cost_usd": 0.0008015,
+ "seconds": 8.45505690574646
+}

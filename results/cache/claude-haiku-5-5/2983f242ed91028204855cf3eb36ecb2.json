@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Nearly 6 in 10 Americans say that businesses that provide wedding-related services should be required to provide those services to same-sex couples in the same way they would all other customers, even if they have religious objections.\"]}, {\"id\": 2, \"quotes\": [\"a Pew Research Center poll conducted last fall, which found just 49% thought businesses ought to be required to serve same-sex couples while 47% that they should be allowed to refuse service on religious grounds.\"]}, {\"id\": 3, \"quotes\": [\"The shift from the Pew Center results comes across demographic lines.\"]}, {\"id\": 4, \"quotes\": [\"The CNN/ORC International poll was conducted by telephone, April 16-19, among a random national sample of 1,018 adult Americans.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2676,
+ "output_tokens": 718,
+ "cost_usd": 0.000894,
+ "seconds": 9.983161926269531
+}

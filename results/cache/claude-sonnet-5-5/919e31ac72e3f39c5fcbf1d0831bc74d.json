@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Nick Newman (Joshua Morrow) forces Sally Spectra (Courtney Hope) to choose between him and Adam Newman (Mark Grossman)\", \"Nick turns to Sally and demands she decide who she wants to be with.\"]},\n{\"id\": 2, \"quotes\": [\"She cares deeply for Nick and has started to fall in love with him. However, she has a strong connection with Adam and cannot shake her feelings for him.\"]},\n{\"id\": 3, \"quotes\": [\"She refuses to do it and considers leaving them both to avoid taking a stand.\"]},\n{\"id\": 4, \"quotes\": [\"Sally and Adam hit the sheets during the week of October 23. It doesn't change her feelings for Nick but solidifies her connection to Adam.\"]},\n{\"id\": 5, \"quotes\": [\"The CBS weekly promo shows Nick in a fight with Adam, demanding Sally to choose between them.\", \"The brothers get into a physical altercation.\"]},\n{\"id\": 6, \"quotes\": [\"Sally's decision will shock the viewers. She must make the decision that is best for her future.\"]},\n{\"id\": 7, \"quotes\": [\"airing weekdays on CBS and streaming on Paramount Plus\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2255,
+ "output_tokens": 427,
+ "cost_usd": 0.013286,
+ "seconds": 8.095315933227539
+}

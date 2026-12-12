@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Growing crowds of migrants are creating problems for authorities at the U.S.-Mexico border between El Paso and Ciudad Juarez.\", \"hundreds of migrants rushed Mexican authorities who were attempting to hold a large number of them from crossing over into neighboring El Paso\"]},\n{\"id\": 2, \"quotes\": [\"a large number of migrants - mostly Venezuelans - managed to get past the Mexican authorities and reach the razor wire on the Texas side of the border.\"]},\n{\"id\": 3, \"quotes\": [\"The State of Texas has been reinforcing El Paso with barbed wire and troops for months as part of its \\\"Operation Lone Star\\\" border security efforts.\", \"reports of Border Patrol Agents cutting that wire to allow migrants to pass have stirred up a hornet's nest of criticism.\"]},\n{\"id\": 4, \"quotes\": [\"The El Paso Times describes a tense situation continuing on the Juarez side with Mexican authorities holding back a large crowd of migrants still intent on crossing over into Texas.\"]},\n{\"id\": 5, \"quotes\": [\"says most of the migrants are arriving by train and intend to head directly to the border\", \"El Paso ABC affiliate KVIA estimated the arrivals by train in Juares by \\\"the thousands.\\\"\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2529,
+ "output_tokens": 456,
+ "cost_usd": 0.014672000000000001,
+ "seconds": 6.341202974319458
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"drops 'more than' and 'parts of', so it states exact figures (35 hours, 7 days) that the source gives as lower bounds\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the source does not say the jury had 12 members\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"He stressed the fact that Hernandez played football for a living didn't influence the jury's decision.\", \"It didn't matter that he was a football player, she said.\"]}, {\"id\": 4, \"quotes\": [\"Oliver and other jurors said they were surprised to receive calls from friends congratulating them after the verdict.\", \"We're all people, and we're all equal, and we all deserve the same fair trial\"]}, {\"id\": 5, \"quotes\": [\"The jurors declined to talk about the dynamics inside the jury room, choosing instead to keep the focus on the evidence presented during trial.\"]}, {\"id\": 6, \"quotes\": [\"to a term of life without parole in a maximum-security prison\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3101,
+ "output_tokens": 1709,
+ "cost_usd": 0.0014745000000000001,
+ "seconds": 8.63650894165039
+}

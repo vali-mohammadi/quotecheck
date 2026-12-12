@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"threw 12 fellow passengers overboard -- killing them -- because the 12 were Christians\"]}, {\"id\": 2, \"quotes\": [\"Italian authorities have arrested 15 people on suspicion of murdering the Christians at sea\", \"The 12 who died were from Nigeria and Ghana, police said.\"]}, {\"id\": 3, \"quotes\": [\"Thousands of people each year make the dangerous sea journey from North Africa to Europe's Mediterranean coast\", \"Many of them attempt the voyage to flee war and poverty in Africa and the Middle East.\", \"Many die each year while attempting the voyage\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2264,
- "output_tokens": 789,
- "cost_usd": 0.0008471,
- "seconds": 6.8223559856414795
-}

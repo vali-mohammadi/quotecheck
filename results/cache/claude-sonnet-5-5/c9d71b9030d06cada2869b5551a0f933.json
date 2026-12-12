@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Chris Copeland of the Indiana Pacers was stabbed after leaving a trendy New York nightclub early Wednesday\", \"Copeland, a former Knick, was near the nightclub with Saltara when a 22-year-old Brooklyn man approached them\"]}, {\"id\": 2, \"quotes\": [\"two individuals not involved in the dispute -- the Hawks' Pero Antic, 32, and Thabo Sefolosha, 30 -- were arrested on charges of obstructing governmental administration and disorderly conduct\", \"Antic and Sefolosha interfered with officers trying to establish a crime scene\"]}, {\"id\": 3, \"problem\": \"the source says the suspect was detained by Copeland's driver and is in police custody, not that he fled the scene\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"A male and two females were taken to area hospitals, Ort said.\", \"A knife was recovered, a suspect was arrested\"]}, {\"id\": 5, \"quotes\": [\"The Hawks were not involved in the stabbing incident, police said, but were arrested on obstruction and other charges later.\", \"Antic and Sefolosha interfered with officers trying to establish a crime scene\"]}, {\"id\": 6, \"problem\": \"the source says the NBA and the Hawks were looking into the incident; the Pacers only said they were gathering information\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3690,
+ "output_tokens": 1532,
+ "cost_usd": 0.030076,
+ "seconds": 11.25571608543396
+}

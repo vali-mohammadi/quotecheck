@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"killed at least five people and injured more than a dozen others\"]}, {\"id\": 2, \"quotes\": [\"dropped her bag beside the bus, pretending to be waiting for the bus to fill up\", \"as if she was going to buy something and disappeared\"]}, {\"id\": 3, \"quotes\": [\"Moments later the bag exploded and set the bus on fire\", \"making the group the main suspect\", \"The regional offensives have considerably weakened Boko Haram's capabilities\", \"resort to attacks on soft targets such as bus stations, markets and schools\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2244,
+ "output_tokens": 620,
+ "cost_usd": 0.0007586000000000001,
+ "seconds": 4.331701993942261
+}

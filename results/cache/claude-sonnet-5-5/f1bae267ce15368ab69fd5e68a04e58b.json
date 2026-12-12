@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Friday night, the Tigers stuck to that old-school football script to upend the Amory Panthers 14-10 in a huge Region 1-4A matchup of unbeaten.\", \"the four-point win secured the first region (division for you old-schoolers) championship since 2007.\"], \"problem\": \"\"},\n{\"id\": 2, \"quotes\": [\"Brooks leading with 47 yards on eight carries\", \"Senior fullback Demarrion Williams chipped in 45 yards on the ground.\"], \"problem\": \"\"},\n{\"id\": 3, \"problem\": \"The source does not say the Tigers failed to score in the second half; it only gives a 14-3 halftime lead and a 14-10 final, so Ripley's second-half scoring is not stated.\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"The Tigers improved to 9-0 on the season\", \"The Tigers will be a No. 1 seed in the upcoming Class 4A football playoffs.\"], \"problem\": \"\"},\n{\"id\": 5, \"quotes\": [\"they\u2019ll focus on locking up an undefeated regular season, and the only thing standing in the way of that is New Albany. The Tigers will hit the road to face the Bulldogs on Thursday night.\"], \"problem\": \"\"}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2335,
+ "output_tokens": 430,
+ "cost_usd": 0.013635999999999999,
+ "seconds": 7.187972784042358
+}

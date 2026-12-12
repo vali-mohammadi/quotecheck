@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The attack in Kenya killed 142 students, three security officers and two university security personnel, and was the nation's deadliest since the bombing of the U.S. Embassy in 1998.\", \"a reference to the number of people, mostly students, killed at Garissa University College on Thursday\"]}, {\"id\": 2, \"quotes\": [\"citizens used social media to share the victims' stories, hopes and dreams\", \"Using the hashtag #147notjustanumber\"]}, {\"id\": 3, \"quotes\": [\"Kenyan churches mourned the dead during Easter services Sunday as armed guards protected the congregations.\", \"The gunmen who attacked the university in the predawn hours separated Muslims from Christians and killed the latter.\"]}, {\"id\": 4, \"quotes\": [\"The Interior Ministry has identified one of the attackers killed by security forces as the son of a government official.\", \"The father of suspect Abdirahim Abdullahi is a chief in Mandera and had reported his son missing, officials said.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2087,
+ "output_tokens": 989,
+ "cost_usd": 0.018234,
+ "seconds": 9.126691102981567
+}

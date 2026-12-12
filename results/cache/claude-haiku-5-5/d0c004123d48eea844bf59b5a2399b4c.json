@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"But Zuriel Oduwole isn't \\\"most kids.\\\"\", \"Oduwole is often described as \\\"the world's youngest filmmaker.\\\"\"]}, {\"id\": 2, \"quotes\": [\"When she gets ahead of her work, she packs her camera and microphones, jumps on a plane and interviews presidents instead.\"]}, {\"id\": 3, \"quotes\": [\"Born in California to a Nigerian father and a Mauritian mother\", \"she already has four documentaries under her belt -- all of which focus on African issues\"]}, {\"id\": 4, \"quotes\": [\"when Oduwole decided to enter a school documentary-making competition with a film about the Ghana revolution\", \"Oduwole was bitten by the director's bug\"]}, {\"id\": 5, \"quotes\": [\"who is self-taught and uses online editing and voice software\"]}, {\"id\": 6, \"quotes\": [\"As I edit, produce, set up and write the scripts for my documentaries, I have to learn a lot of things,\"]}, {\"id\": 7, \"quotes\": [\"is the first in an ongoing series which will profile five African nations, starting with her father's homeland of Nigeria\"]}, {\"id\": 8, \"quotes\": [\"She travels to different African countries and the diaspora on a regular basis to talk to students about the importance of education.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3082,
+ "output_tokens": 1919,
+ "cost_usd": 0.0015757,
+ "seconds": 8.647222995758057
+}

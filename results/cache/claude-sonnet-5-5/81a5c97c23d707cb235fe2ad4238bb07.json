@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says the father initiates the project that gives them powers and that they end up in another dimension, but not that they acquire their powers there\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"The movie, due out August 7, promises a very different take on the classic Marvel comics characters, played this go-round by Miles Teller, Kate Mara, Michael B. Jordan and Jamie Bell.\"]}, {\"id\": 3, \"quotes\": [\"We also get our first glimpse of the villainous Dr. Doom in this new trailer, released Sunday.\"]}]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2055,
- "output_tokens": 343,
- "cost_usd": 0.011646,
- "seconds": 5.170058965682983
-}

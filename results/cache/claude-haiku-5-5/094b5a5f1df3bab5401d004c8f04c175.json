@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Nearly 6 in 10 Americans say that businesses that provide wedding-related services should be required to provide those services to same-sex couples in the same way they would all other customers, even if they have religious objections.\", \"57% feel businesses such as caterers or florists should be required to serve gay or lesbian couples just as they would heterosexual couples\"]}, {\"id\": 2, \"quotes\": [\"That's a shift from a Pew Research Center poll conducted last fall, which found just 49% thought businesses ought to be required to serve same-sex couples\"]}, {\"id\": 3, \"quotes\": [\"sparked a nationwide controversy over whether the law allowed wedding-related businesses to refuse service to gay and lesbian couples\"]}, {\"id\": 4, \"quotes\": [\"most Democrats (70%) and independents (60%) say wedding-related businesses should be required to provide services to same-sex couples\", \"67% say religious reasons are a valid justification for refusing service\"]}, {\"id\": 5, \"quotes\": [\"Moderate and liberal Republicans and Republican-leaners broadly say wedding-related businesses should be required to serve all couples the same way (58%)\", \"Among Republicans and Republican-leaning independents under age 50, 56% say wedding-related businesses should be required to serve same-sex and different-sex couples the same way\"]}, {\"id\": 6, \"quotes\": [\"The shift from the Pew Center results comes across demographic lines.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2787,
+ "output_tokens": 1392,
+ "cost_usd": 0.0012532,
+ "seconds": 12.190500020980835
+}

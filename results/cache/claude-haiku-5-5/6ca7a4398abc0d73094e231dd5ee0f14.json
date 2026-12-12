@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source does not say she was removed because of her cancer or a missing note. It says the airline called a doctor after she said she sometimes felt weak. The no-note claim is her own statement in the video.\", \"quotes\": []}, {\"id\": 2, \"problem\": \"The source does not say she would receive chemotherapy in San Jose. It only says she was flying to San Jose and that she would miss her chemotherapy.\", \"quotes\": []}, {\"id\": 3, \"problem\": \"The source presents the missed chemotherapy and school as things she 'will miss', a prediction in her post, not confirmed missed appointments. The 'important meetings' she mentions were her husband's, not appointments.\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"in addition to refunding her family's tickets and paying for their overnight accommodations\", \"Alaska Airlines since apologized to Sedway\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2367,
- "output_tokens": 1807,
- "cost_usd": 0.0013767,
- "seconds": 11.863326072692871
-}

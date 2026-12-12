@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"We did it again, in another American city. We set Baltimore on fire this time.\", \"Every time protests and violence break out in response to police brutality, the same depressing pattern breaks out.\"]},\n{\"id\": 2, \"problem\": \"The author says both structural racism and personal irresponsibility are at play, not only systemic racism and economic inequality. The source also never says the problem 'affects entire communities'.\", \"quotes\": []},\n{\"id\": 3, \"quotes\": [\"The event becomes simply a Rorschach test for left and right, and each side sees in the rioting confirmation of its prior views.\", \"We cannot separate out the aspects of the problem that don't fit our preferred explanation\"]},\n{\"id\": 4, \"quotes\": [\"No, we own them all. And we all have to face that before we can fix anything in Baltimore or beyond.\", \"It's time to push each other out of our ideological and identity comfort zones and build unlikely coalitions to create more opportunity.\"]},\n{\"id\": 5, \"quotes\": [\"It's time to push each other out of our ideological and identity comfort zones and build unlikely coalitions to create more opportunity.\"]},\n{\"id\": 6, \"quotes\": [\"Don't tell me it's not your responsibility or mine.\", \"It's time to act like we are all in charge. Because we are.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3073,
+ "output_tokens": 1116,
+ "cost_usd": 0.023448,
+ "seconds": 10.084197044372559
+}

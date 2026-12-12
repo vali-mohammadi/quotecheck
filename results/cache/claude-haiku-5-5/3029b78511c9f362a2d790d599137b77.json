@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"previously faced an excessive force lawsuit in New York\", \"Rapiejko's actions in Marana, Arizona, in which he drove his patrol car into a man\"]}, {\"id\": 2, \"quotes\": [\"drove his patrol car into a man who had fired a rifle in the air minutes earlier and before that had pointed the gun at another officer\", \"for the February incident\"]}, {\"id\": 3, \"quotes\": [\"Authorities said no charges have been brought against the officer for the February incident.\"]}, {\"id\": 4, \"quotes\": [\"survived and was hospitalized before being criminally charged\"]}, {\"id\": 5, \"quotes\": [\"have stirred debate about what type of force police should have used\"]}, {\"id\": 6, \"quotes\": [\"deadly force was authorized\"]}, {\"id\": 7, \"quotes\": [\"This guy had a gun\", \"We don't know that if (Rapiejko) lets him go for another 10 seconds, (Valencia) doesn't take somebody out in the parking lot\"]}, {\"id\": 8, \"quotes\": [\"have stirred debate about what type of force police should have used\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3045,
+ "output_tokens": 1492,
+ "cost_usd": 0.0013548000000000002,
+ "seconds": 11.068782091140747
+}

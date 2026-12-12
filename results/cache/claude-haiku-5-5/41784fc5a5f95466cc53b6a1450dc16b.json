@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Jag Bains won the Power of Veto (POV) competition and used it to save Felica Cannon from the chopping block.\"]}, {\"id\": 2, \"problem\": \"conflicts with source: Bowie did not originally nominate Cameron; the HOH named him as a replacement after Jag's veto\", \"quotes\": []}, {\"id\": 3, \"problem\": \"conflicts with source: Cameron believes he will figure out a path to stay, not that he will be unable to stay\", \"quotes\": []}, {\"id\": 4, \"results\": null, \"quotes\": [\"It looks like Cameron's game is over, but with two days before eviction, he could convince a few people to flip their vote.\", \"He only needs four votes to stay.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2241,
+ "output_tokens": 1091,
+ "cost_usd": 0.0009935,
+ "seconds": 7.689120054244995
+}

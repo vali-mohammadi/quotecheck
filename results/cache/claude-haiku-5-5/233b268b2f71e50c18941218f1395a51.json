@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Blue Bell ice cream has temporarily shut down one of its manufacturing plants over the discovery of listeria contamination\"]}, {\"id\": 2, \"quotes\": [\"Public health officials warned consumers Friday not to eat any Blue Bell-branded products made at the company's Broken Arrow, Oklahoma, plant.\", \"The cup contaminated with the bacteria was produced at the Broken Arrow plant in April 2014\"]}, {\"id\": 3, \"quotes\": [\"That includes 3-ounce servings of Blue Bell ice cream from this plant that went to institutions in containers marked with the letters O, P, Q, R, S or T behind the coding date.\"]}, {\"id\": 4, \"quotes\": [\"But Blue Bell has recalled other products.\", \"The company is shutting down the Broken Arrow facility \\\"out of an abundance of caution\\\" to search for a possible cause of contamination.\"]}, {\"id\": 5, \"problem\": \"the source says the bacteria did not appear identical to the Kansas outbreak samples and the link is not established; the CDC did not find a link to Kansas\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"The CDC advises that individuals and institutions should check their freezers for the recalled products and throw them away.\"]}, {\"id\": 7, \"quotes\": [\"This has been the first product recall in the 108-year history of Blue Bell Creameries, the company said.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2944,
+ "output_tokens": 1343,
+ "cost_usd": 0.0012601000000000001,
+ "seconds": 10.714401006698608
+}

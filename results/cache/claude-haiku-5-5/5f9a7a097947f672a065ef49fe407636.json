@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Massachusetts based insurance behemoth, Liberty Mutual, has disclosed its plans to lay off 870 employees across its various operations.\"]}, {\"id\": 2, \"quotes\": [\"In a move that has sent shockwaves through the insurance industry\"]}, {\"id\": 3, \"quotes\": [\"It reported a substantial net loss of $585 million in the second quarter of 2023\", \"the $343 million net loss reported during the corresponding quarter in 2022\"]}, {\"id\": 4, \"quotes\": [\"we've made the tough call to eliminate around 850 positions, with the majority being within the US\"]}, {\"id\": 5, \"quotes\": [\"Specific details regarding the number of employees to be let go from their Massachusetts headquarters remain undisclosed.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2179,
+ "output_tokens": 983,
+ "cost_usd": 0.0009271,
+ "seconds": 5.428874969482422
+}

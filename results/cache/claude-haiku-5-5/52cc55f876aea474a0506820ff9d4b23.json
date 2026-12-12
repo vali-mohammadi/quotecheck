@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"An elite police commando unit waited hours for transport from Nairobi, Kenya, to Garissa\", \"Al-Shabaab slaughtered 147 people at the school.\"]}, {\"id\": 2, \"quotes\": [\"At 7:00 a.m. local time, the response team was told to assemble for a mission to Garissa\", \"The first aircraft carrying police commandos eventually departed for Garissa at 12:30 p.m.\", \"it took the commando team nearly two hours to travel the roughly 22 miles (35 kilometers) to the airport because of the heavy traffic\"]}, {\"id\": 3, \"quotes\": [\"Kenya's Police Air Wing Chief Col. Rogers Mbithi denied that his unit caused any delay in the response to the university attack.\", \"So the response was adequate,\\\" she said.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2715,
+ "output_tokens": 1054,
+ "cost_usd": 0.0010698,
+ "seconds": 11.833714246749878
+}

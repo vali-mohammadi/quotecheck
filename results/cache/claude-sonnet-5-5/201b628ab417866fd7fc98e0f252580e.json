@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A particular incident between two neighbors became an internet sensation in July 2020 after a video of the encounter circulated on various social media platforms.\", \"Tensions ran high in a California neighborhood recently, with a dispute centered around children's chalk drawings on a local sidewalk.\"]},\n{\"id\": 2, \"quotes\": [\"shows an older couple confronting their neighbor inside what appears to be his garage\", \"\\\"Why don't you ask your kids to stop?\\\" the woman demands, apparently referring to the sidewalk chalk drawings.\"]},\n{\"id\": 3, \"quotes\": [\"the exchange takes a darker turn as the woman makes an insensitive comment about the man's ethnicity\"]},\n{\"id\": 4, \"quotes\": [\"he warns her against approaching his children, hinting at self-defense measures if she doesn't leave\"]},\n{\"id\": 5, \"quotes\": [\"The video then cuts off abruptly, leaving viewers in suspense.\"]},\n{\"id\": 6, \"quotes\": [\"The actual rules of the HOA regarding chalk drawings remain ambiguous, and it's uncertain if any formal complaint was lodged.\"]},\n{\"id\": 7, \"quotes\": [\"The U.S. Sun reported on a unique \\\"bottle trap\\\" set up by homeowners against alleged thefts from adjacent residents.\", \"Another story also covered a dispute leading a neighbor to cut down half of another homeowner's hedge in anger.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2414,
+ "output_tokens": 502,
+ "cost_usd": 0.014672,
+ "seconds": 9.48330020904541
+}

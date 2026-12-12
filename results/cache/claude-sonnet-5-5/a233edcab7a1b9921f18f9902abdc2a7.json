@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Liberty Mutual, has disclosed its plans to lay off 870 employees across its various operations.\", \"These reductions span various functions and are set to be enforced by year's end.\"], \"problem\": \"\"}, {\"id\": 2, \"problem\": \"the source cites challenging circumstances and financial setbacks, but says nothing about increased competition\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Earlier in August, Liberty Mutual had already trimmed its workforce by 370 employees spread across the US.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2059,
+ "output_tokens": 190,
+ "cost_usd": 0.010131999999999999,
+ "seconds": 4.827707052230835
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not give the day of the match (\\\"on Saturday\\\"), and does not describe the win as hard-fought\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the source says the first-half goal was the winner, but does not say it left Burnley struggling to keep up\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Aston Villa continued their good form since appointing coach Tim Sherwood with a 1-0 victory over Tottenham\"]}, {\"id\": 4, \"quotes\": [\"who conceded an injury time goal to lose 3-2 against bottom club Leicester City\", \"saw his team lose 4-1 at home against form team Crystal Palace\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2447,
+ "output_tokens": 1121,
+ "cost_usd": 0.0010497000000000002,
+ "seconds": 7.478111028671265
+}

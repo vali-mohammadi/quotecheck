@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"By simply scanning an item, members can easily obtain its exact price.\", \"members can easily scan an item and instantly know its exact price\"]}, {\"id\": 2, \"quotes\": [\"Now, instead of flagging down an employee or navigating through the massive warehouse, they can simply use the price checker, saving time and frustration.\"]}, {\"id\": 3, \"quotes\": [\"While other retailers have implemented in-store price scanners, the sheer size of Costco's warehouses makes this new feature especially valuable.\"]}, {\"id\": 4, \"quotes\": [\"Overall, the introduction of this price-checking feature enhances the shopping experience for Costco members, making their trips to the warehouse more efficient and enjoyable.\", \"saving them both time and frustration.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2235,
+ "output_tokens": 268,
+ "cost_usd": 0.011616000000000001,
+ "seconds": 3.799644947052002
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Sen. Bernie Sanders of Vermont could make an announcement within days\"]}, {\"id\": 2, \"quotes\": [\"I don't think he can necessarily challenge Hillary Clinton in terms of donors and in terms of organization\", \"bringing that populist rhetoric\"]}, {\"id\": 3, \"problem\": \"conflicts with source: Biden is a Democrat seeking the Democratic nomination, not a Republican\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"I don't think he feels a rush\", \"it's more about building donor relationships\"]}, {\"id\": 5, \"quotes\": [\"Yes, of course I would reverse them\", \"depending on who wins an election\"]}, {\"id\": 6, \"problem\": \"source presents tea party discouragement as part of the 2014 effort, not a stated 2016 focus; preserving the Senate majority is described as a second goal\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3311,
+ "output_tokens": 1379,
+ "cost_usd": 0.0013515,
+ "seconds": 8.078991889953613
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A stray pooch in Washington State has used up at least three of her own after being hit by a car, apparently whacked on the head with a hammer in a misguided mercy killing and then buried in a field\"]}, {\"id\": 2, \"quotes\": [\"a friendly white-and-black bully breed mix now named Theia\", \"Four days after her apparent death, the dog managed to stagger to a nearby farm, dirt-covered and emaciated, where she was found by a worker\"]}, {\"id\": 3, \"quotes\": [\"\\\"She's a true miracle dog and she deserves a good life.\\\"\"]}, {\"id\": 4, \"quotes\": [\"Theia is only one year old but the dog's brush with death did not leave her unscathed. She suffered a dislocated jaw, leg injuries and a caved-in sinus cavity\"]}, {\"id\": 5, \"quotes\": [\"Donors have already surpassed the $10,000 target\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2338,
+ "output_tokens": 679,
+ "cost_usd": 0.0008069,
+ "seconds": 5.571897745132446
+}

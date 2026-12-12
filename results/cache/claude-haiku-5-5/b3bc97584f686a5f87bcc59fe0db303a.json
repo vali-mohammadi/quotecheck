@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A misleading, hyperbolic and dangerous distraction, one that shifts blame away from the real issues.\", \"the death of 25-year-old Freddie Gray because of still-unexplained spinal injuries that occurred while he was under police custody\"]}, {\"id\": 2, \"quotes\": [\"Baltimore Unrest Reveals Tensions Between African-Americans And Asians\", \"targeting Asian-owned businesses for destruction\"]}, {\"id\": 3, \"problem\": \"the source says 'August of last year' but never gives the year 2014\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"Yes, interethnic tensions continue to exist\", \"there's little evidence to suggest a pattern in which Asian businesses have been actively targeted out of racial animus\"]}, {\"id\": 5, \"problem\": \"the source says the stores were damaged 'partly' because of their location; the statement gives this as the sole reason\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"the mainstream media continues to pit minority groups against one another to draw attention from larger structural problems that plague poor, disadvantaged communities\"]}, {\"id\": 7, \"quotes\": [\"By directing our attention to interminority conflict, it directs blame away from the structures that perpetuate gross inequality and toward individual problems.\"]}, {\"id\": 8, \"problem\": \"the source attributes the view that the media ignores bridge-building work to the author, not to Jennifer Lee\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3776,
+ "output_tokens": 3339,
+ "cost_usd": 0.0024245,
+ "seconds": 16.210100889205933
+}

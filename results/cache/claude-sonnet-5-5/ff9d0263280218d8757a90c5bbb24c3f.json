@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Mass graves believed to hold Iraqi soldiers have been discovered in newly liberated Tikrit. Up to 1,700 bodies may be recovered.\", \"ISIS claimed to have executed that many soldiers captured in June outside Camp Speicher\"]},\n{\"id\": 2, \"quotes\": [\"A total of 47 bodies have been exhumed from two of the 11 mass graves discovered in Tikrit, an Iraqi government official said Tuesday.\"]},\n{\"id\": 3, \"quotes\": [\"ISIS claimed to have executed that many soldiers captured in June outside Camp Speicher, a fortified Iraqi base near Tikrit.\", \"Hundreds are believed to have been executed by ISIS in June 2014.\"]},\n{\"id\": 4, \"quotes\": [\"The solider said ISIS captured the troops outside Camp Speicher and marched them to the presidential palace complex, telling them they would be safe until a prisoner swap was arranged.\", \"Once inside the compound, the soldiers were separated into smaller groups, executed and buried in mass graves, the survivor told Damon.\"]},\n{\"id\": 5, \"quotes\": [\"He said several people involved in the killings have been detained.\", \"Families of the missing soldiers had been demanding answers from the Iraqi government about what happened.\"]},\n{\"id\": 6, \"problem\": \"the 'largest reported incident' description applies to the Speicher Massacre by Human Rights Watch, not to the discovery of the mass graves, and it is not described as 'ISIS brutality' generally\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2831,
+ "output_tokens": 540,
+ "cost_usd": 0.01672,
+ "seconds": 6.412952899932861
+}

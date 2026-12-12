@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The Arizona police officer who intentionally slammed his car into an armed suspect\", \"previously faced an excessive force lawsuit in New York\"]}, {\"id\": 2, \"quotes\": [\"survived and was hospitalized before being criminally charged\", \"Valencia faces 15 charges\"]}, {\"id\": 3, \"quotes\": [\"have stirred debate about what type of force police should have used\", \"Police in Marana justified Rapiejko's actions.\", \"Everything in the video seems to point towards an obvious excessive use of force\"]}, {\"id\": 4, \"quotes\": [\"before that had pointed the gun at another officer\"]}, {\"id\": 5, \"quotes\": [\"Everything in the video seems to point towards an obvious excessive use of force\", \"Cohen-Metzger said he had a prior record.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3000,
+ "output_tokens": 1228,
+ "cost_usd": 0.0012138000000000001,
+ "seconds": 8.328185796737671
+}

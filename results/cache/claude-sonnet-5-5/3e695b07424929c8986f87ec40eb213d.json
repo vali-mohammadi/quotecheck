@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"An elite police commando unit waited hours for transport from Nairobi, Kenya, to Garissa, where Al-Shabaab terrorists had taken over a university on April 2\", \"Al-Shabaab slaughtered 147 people at the school.\"]}, {\"id\": 2, \"problem\": \"the source attributes the traffic claim to one of the commandos, not a commander, and says it took nearly two hours, not 2 hours\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source only has the Police Air Wing chief denying his unit caused delay; other officials call the response adequate or concede things could have been better, but none deny any delays overall\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2689,
+ "output_tokens": 781,
+ "cost_usd": 0.018562000000000002,
+ "seconds": 8.118793964385986
+}

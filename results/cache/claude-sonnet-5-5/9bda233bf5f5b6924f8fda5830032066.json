@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"But in 2013 she left under a cloud\", \"When she left the Bolshoi in 2013, Womack joined the Kremlin Ballet Theatre where she still works, aged 20, as a principal ballerina\"]}, {\"id\": 2, \"quotes\": [\"for her role as a principal dancer Womack says she is paid around $240 a month\", \"The dancer says the amount of money she makes in dollars each month has fallen as the Russian ruble has weakened\", \"the currency has suffered, in part, from a low oil price and international sanctions imposed on Russia over its annexation of Crimea last year\"]}, {\"id\": 3, \"quotes\": [\"As an American, Womack says she is paid the same as her contemporaries and is treated just like the Russians. But she says that is not always the case offstage.\", \"\\\"It's extremely difficult to watch the deteriorating relationships between the United States and Russia.\"]}, {\"id\": 4, \"quotes\": [\"the general tendency tends to be more nationalistic and they unfortunately judge foreigners by their cover.\"]}, {\"id\": 5, \"problem\": \"the source does not say she has no plans to leave Russia; it only says she is loyal and that Russia is worth investing a career in\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2869,
+ "output_tokens": 420,
+ "cost_usd": 0.015672000000000002,
+ "seconds": 8.12770390510559
+}

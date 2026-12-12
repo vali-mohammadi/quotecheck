@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"About 150,000 years ago -- give or take 20,000 -- a guy fell into a well.\", \"The Altamura Man became the oldest Neanderthal to have his DNA extracted by researchers.\"]},\n{\"id\": 2, \"quotes\": [\"Scientists in southern Italy have known about him since 1993, when spelunkers spied his skull staring blankly back at them from its nook in the Lamalunga cave, deep under the town of Altamura.\", \"It took them more than 20 years to get around to doing it.\", \"Altamura Man's intact skull and jumbled pile of bones made for a great specimen\"]},\n{\"id\": 3, \"quotes\": [\"Analysis of the calcite has shown the bones to be 128,000 to 187,000 years old.\", \"Scientists believe Altamura Man wound up in the cave at least that long ago after falling into a prehistoric well, then died in the caverns at its bottom of thirst or hunger.\"]},\n{\"id\": 4, \"quotes\": [\"The scientists hope they will be able to sequence his DNA, to find out more about the evolution of all hominids -- including us.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2230,
+ "output_tokens": 385,
+ "cost_usd": 0.012766,
+ "seconds": 5.2674150466918945
+}

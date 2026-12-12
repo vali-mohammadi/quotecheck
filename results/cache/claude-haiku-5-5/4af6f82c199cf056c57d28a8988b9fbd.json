@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"magnitude-7.8 quake near the capital of Kathmandu a day earlier flattened homes, buildings and temples\", \"killing more than 1,800 people\"]}, {\"id\": 2, \"quotes\": [\"Rescue crews and residents in Nepal early Sunday began the desperate search for survivors\", \"Locals and tourists ferreted through mounds of debris in search of survivors.\"]}, {\"id\": 3, \"quotes\": [\"The injured ended up being treated outside overflowing hospitals\"]}, {\"id\": 4, \"quotes\": [\"At least 17 people were reported killed on Mount Everest, where the quake caused multiple avalanches.\"]}, {\"id\": 5, \"quotes\": [\"The death toll of 1,832 is expected to rise as the full extent of the damage is assessed.\"]}, {\"id\": 6, \"quotes\": [\"The quake was the strongest in the region in more than 80 years.\"]}, {\"id\": 7, \"quotes\": [\"many thought the start of Saturday's quake was a tremor, until the earth kept shaking and buildings crashed down.\"]}, {\"id\": 8, \"quotes\": [\"An estimated 4.6 million people in the region were exposed to tremors from the Nepal earthquake, the United Nations Office for the Coordination of Humanitarian Affairs said via Twitter.\"]}, {\"id\": 9, \"quotes\": [\"In neighboring Tibet, roads buckled, buildings collapsed and at least 13 people were killed\"]}, {\"id\": 10, \"quotes\": [\"Officials in India confirmed at least 34 deaths in three states from the Nepal quake.\"]}, {\"id\": 11, \"quotes\": [\"A seemingly endless series of aftershocks continued to roil the area, further traumatizing survivors.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5145,
+ "output_tokens": 1665,
+ "cost_usd": 0.0018613,
+ "seconds": 7.665972948074341
+}

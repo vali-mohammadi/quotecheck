@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Born in California to a Nigerian father and a Mauritian mother, Oduwole is often described as \\\"the world's youngest filmmaker.\\\"\", \"Aged 12, she already has four documentaries under her belt\"], \"problem\": \"\"},\n{\"id\": 2, \"quotes\": [\"Aged 12, she already has four documentaries under her belt -- all of which focus on African issues.\", \"is the first in an ongoing series which will profile five African nations, starting with her father's homeland of Nigeria\"]},\n{\"id\": 3, \"problem\": \"The source lists Kenyatta and Purryag among names, but the speaker's own examples of interviewed presidents do not include Mauritius; the list is not explicitly tied to the 14 interviews\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"I'm hoping that when people see these documentaries they will see Africa is full of positive things -- not just the things that are on the news like war, famine, disease\", \"there's dancing, music, great culture and more.\"]},\n{\"id\": 5, \"problem\": \"The source does not say she travels in her free time; it says she travels regularly to talk to students, and that she travels when she gets ahead of her work\", \"quotes\": []},\n{\"id\": 6, \"quotes\": [\"Girl's education is important because on the African continent, where there are not as many resources, the boys are the first [to get an education]\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2998,
+ "output_tokens": 463,
+ "cost_usd": 0.016618,
+ "seconds": 5.465518951416016
+}

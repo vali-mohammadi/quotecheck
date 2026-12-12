@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"became an internet sensation in July 2020 after a video of the encounter circulated on various social media platforms\", \"Tensions ran high in a California neighborhood\"]}, {\"id\": 2, \"quotes\": [\"\\\"Why don't you ask your kids to stop?\\\" the woman demands\"]}, {\"id\": 3, \"quotes\": [\"the woman makes an insensitive comment about the man's ethnicity\"]}, {\"id\": 4, \"quotes\": [\"he warns her against approaching his children\"]}, {\"id\": 5, \"quotes\": [\"The video then cuts off abruptly, leaving viewers in suspense.\"]}, {\"id\": 6, \"quotes\": [\"The actual rules of the HOA regarding chalk drawings remain ambiguous, and it's uncertain if any formal complaint was lodged.\"]}, {\"id\": 7, \"quotes\": [\"For additional stories of neighborhood tensions, The U.S. Sun reported on a unique\", \"Another story also covered a dispute leading a neighbor to cut down half of another homeowner's hedge in anger.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2439,
+ "output_tokens": 1183,
+ "cost_usd": 0.0010791,
+ "seconds": 7.043412208557129
+}

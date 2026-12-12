@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Donna Green, who was just 16 at the time, gave birth to Raymond Green Jr. at Grady Hospital in Atlanta, Georgia\", \"Seizing this opportunity, Lisa kidnapped the child.\"]}, {\"id\": 2, \"problem\": \"the source says Lisa claimed her sister had given birth, not that she posed as a nurse; it also does not say the search yielded no leads\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Raymond Sr., however, passed away in 1999.\", \"expanding their family with five more children\", \"Raymond Jr.'s disappearance remains a gaping hole in Donna's heart.\"]}, {\"id\": 4, \"quotes\": [\"The National Center for Missing & Exploited Children has released an age-progressed photo of what Raymond Jr. might look like today, and this image will be widely circulated across gas stations in the U.S.\"]}, {\"id\": 5, \"quotes\": [\"For anyone with potential information regarding Raymond Green Jr.'s whereabouts, they are urged to contact the Atlanta Police Department at 1-404-658-6666.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2580,
- "output_tokens": 998,
- "cost_usd": 0.0010148000000000002,
- "seconds": 7.4212610721588135
-}

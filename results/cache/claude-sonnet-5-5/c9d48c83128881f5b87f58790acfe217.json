@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Tornadoes, fierce winds and severe thunderstorms with large hail are predicted for the Midwest and for the Plains\", \"tornado conditions are more dangerous during the night\", \"Earlier this week, severe weather struck the South. Alabama, Arkansas, Oklahoma and Georgia reported large hail.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1832,
+ "output_tokens": 129,
+ "cost_usd": 0.008614,
+ "seconds": 11.389586925506592
+}

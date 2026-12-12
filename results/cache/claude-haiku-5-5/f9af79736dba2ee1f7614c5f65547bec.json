@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"New York's iconic Statue of Liberty and Liberty Island will reopen to the public Saturday\", \"one day after a bomb threat that led to its evacuation was declared unfounded, officials said\"]}, {\"id\": 2, \"problem\": \"the source says the locker was thought to contain a suspicious package and was found empty; it does not say a suspicious package was found\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"All civilians were evacuated and only emergency personnel remained on Liberty Island\", \"it was determined that there was not an explosive device\"]}, {\"id\": 4, \"quotes\": [\"Service to Liberty Island is to resume at 8:30 a.m. Saturday.\"]}, {\"id\": 5, \"problem\": \"the source does not say the statue was closed since Thursday\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2314,
+ "output_tokens": 1003,
+ "cost_usd": 0.0009641,
+ "seconds": 6.972080707550049
+}

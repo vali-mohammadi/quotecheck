@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"An elite police commando unit waited hours for transport from Nairobi, Kenya, to Garissa\", \"Al-Shabaab slaughtered 147 people at the school.\"]}, {\"id\": 2, \"quotes\": [\"Kenya's Police Air Wing Chief Col. Rogers Mbithi denied that his unit caused any delay in the response to the university attack.\"]}, {\"id\": 3, \"quotes\": [\"Mbithi told CNN two fixed wing aircraft were ready and waiting for the commandos 45 minutes before the police commandos were ready to depart around 12:30 p.m. local time.\"]}, {\"id\": 4, \"quotes\": [\"At 7:00 a.m. local time, the response team was told to assemble for a mission to Garissa\", \"At 8:00 a.m., he said, the team was told there were no police aircraft available to take them.\"]}, {\"id\": 5, \"quotes\": [\"The first aircraft carrying police commandos eventually departed for Garissa at 12:30 p.m., followed by a second aircraft about 10 minutes later, Mbithi said.\"]}, {\"id\": 6, \"quotes\": [\"The police assault to retake the university compound began around 5 p.m. and lasted about 15 minutes.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2846,
+ "output_tokens": 1001,
+ "cost_usd": 0.0010695000000000001,
+ "seconds": 9.873008251190186
+}

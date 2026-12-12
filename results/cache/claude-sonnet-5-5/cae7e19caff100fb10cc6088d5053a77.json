@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The California Department of Motor Vehicles (DMV) is urging residents to take a step towards hassle-free travel within the United States by obtaining their REAL ID.\"]}, {\"id\": 2, \"quotes\": [\"approximately 15.5 million Californians have acquired a REAL ID, reflecting an increase of 185,842 in just the past month.\"]}, {\"id\": 3, \"quotes\": [\"Without it, you may experience delays and inconveniences when boarding domestic flights or accessing secure federal facilities.\"]}, {\"id\": 4, \"quotes\": [\"Just visit the official website, where you can fill out the online application and upload the required documents.\", \"Additionally, two paper copies of proofs of California residency, like utility bills or bank statements, are necessary, along with your Social Security number (with exceptions that may apply).\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2051,
+ "output_tokens": 289,
+ "cost_usd": 0.01109,
+ "seconds": 8.758141994476318
+}

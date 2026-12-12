@@ -297,6 +297,7 @@ def evaluate(docs: list[Doc], tuned: dict, backend: llm.Backend | None, out_dir:
         result["sonnet_vs_haiku"] = compare(rows["sonnet"], rows["haiku"])
         result["number_rule_vs_haiku"] = compare(rows["haiku + number rule"], rows["haiku"])
         result["cascade_vs_sonnet"] = compare(rows["haiku, then sonnet"], rows["sonnet"])
+        result["cascade_vs_haiku"] = compare(rows["haiku, then sonnet"], rows["haiku"])
         result["model_cost_usd"] = sum(
             r["cost_usd"] for name in ("haiku", "sonnet") for r in rows[name]
         )

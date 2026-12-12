@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"He's suing for copyright infringement and wants $10 million in damages.\", \"claims Whedon and Goddard took the idea for \\\"The Cabin in the Woods\\\" from his 2006 novel\"]}, {\"id\": 2, \"problem\": \"the source says only that producers expressed interest in the book, not that Gallagher tried to sell it to them, and it does not say they are the people who made the movie\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not say Whedon and Goddard deny the accusations; it only says the reporter reached out to their representatives\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2486,
+ "output_tokens": 625,
+ "cost_usd": 0.0008095000000000001,
+ "seconds": 4.999864816665649
+}

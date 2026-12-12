@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Such happy endings do occur\"]}, {\"id\": 2, \"quotes\": [\"Louis Jordan says that he set off on his 35-foot sailboat from South Carolina in late January.\", \"Not only did his boat capsize, but its mast broke, Jordan said.\"]}, {\"id\": 3, \"problem\": \"the source gives no 66-day duration and says he collected fresh water in a bucket, not rainwater\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source gives no 438-day figure; it says 13 or 14 months adrift\", \"quotes\": []}, {\"id\": 5, \"problem\": \"the source says he ate sea turtles; the raw birds were refused by his partner, so eating raw birds conflicts with the source\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Twelve days after that first distress call, Ron Ingraham was picked up\", \"Some 26 days after and nearly 600 miles away from where the journey began\", \"their boat's engine died without warning\"]}, {\"id\": 7, \"quotes\": [\"I was saved by holding onto the roof\", \"He was waving a self-made red flag.\"]}, {\"id\": 8, \"problem\": \"the source offers no such conclusion or opinion about human spirit or testament to the will to live\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4654,
+ "output_tokens": 2186,
+ "cost_usd": 0.0020236,
+ "seconds": 10.549991846084595
+}

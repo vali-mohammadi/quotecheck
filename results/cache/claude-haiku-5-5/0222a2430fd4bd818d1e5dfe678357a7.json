@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"my journey across the Mediterranean, like those of thousands of other migrants, wasn't easy\", \"I'm Syrian\"]}, {\"id\": 2, \"quotes\": [\"My work visa had expired\"]}, {\"id\": 3, \"problem\": \"source says they were bussed far from Mersin to the departure point, and the boat that reached Italy was a cargo ship, not a small boat from Mersin\", \"quotes\": []}, {\"id\": 4, \"problem\": \"source says the boat's engine broke down and it got stuck after hitting a cliff; it does not say the boat sank\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"a Cypriot coast guard ship arrived to rescue us and deport us back to Turkey\"]}, {\"id\": 6, \"problem\": \"source does not say he was fingerprinted in Italy; the migrants there refused fingerprinting\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"went to Paris first and ended up in a city called Saarbrucken\", \"my dream of making it to Europe, no matter the cost and risk involved, had been achieved\"]}, {\"id\": 8, \"quotes\": [\"It was worth it.\", \"It was worth the risk, the bad treatment and the fear\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 4005,
- "output_tokens": 2112,
- "cost_usd": 0.0018568,
- "seconds": 11.917431116104126
-}

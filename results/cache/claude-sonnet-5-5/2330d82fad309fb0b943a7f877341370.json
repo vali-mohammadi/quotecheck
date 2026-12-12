@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Donna Logan (Jennifer Gareis) tells her sister about Eric's struggles and asks her to keep it a secret until after the fashion show.\", \"Katie Logan (Heather Tom) learns about Eric Forrester's (John McCook) health crisis.\"]}, {\"id\": 2, \"problem\": \"the source says Katie encourages Eric to tell Ridge, but does not say Eric wants to keep it quiet or resists\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Katie agrees to keep Eric's secret, but only until the fashion show.\", \"Katie cannot help but feel upset by the shocking news, crying at the possibility of losing Eric.\", \"She worries about how Donna will handle the situation if the doctor tells Eric his condition is progressive and won't improve.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2197,
+ "output_tokens": 288,
+ "cost_usd": 0.011664,
+ "seconds": 7.020865201950073
+}

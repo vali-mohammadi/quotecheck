@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"After over two months on the run, the escaped inmate Naseem Roulack has been captured\", \"Roulack, a 21-year-old who is also known was Lil Nas\"]}, {\"id\": 2, \"quotes\": [\"Roulack was taken into custody around 9 a.m. yesterday, October 25, by the U.S. Marshals Service and Fairfax County Police Dept.\"]}, {\"id\": 3, \"quotes\": [\"Roulack, a 21-year-old who is also known was Lil Nas, escaped on August 12 at around 5:50 a.m. from Bon Secours St. Mary\u2019s Hospital in Henrico\", \"He was there seeking treatment\"]}, {\"id\": 4, \"problem\": \"source says both officers resigned, not one\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"When Roulack escaped, he was serving a 13-year sentence at Greensville Correctional Center for aggravated malicious wounding, grand larceny and hit and run.\"]}, {\"id\": 6, \"quotes\": [\"VADOC also did not state where he currently is or if he would be returned to that facility.\", \"VADOC said this is still an active investigation\", \"there was no mention of whether anyone was eligible to claim any of the reward funds.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2506,
+ "output_tokens": 946,
+ "cost_usd": 0.000974,
+ "seconds": 8.497227907180786
+}

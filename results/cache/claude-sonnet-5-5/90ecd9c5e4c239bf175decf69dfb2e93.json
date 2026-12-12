@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Joy Behar stepped in as moderator today on The View. Whoopi Goldberg usually fills this spot, but she was missing today.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2216,
+ "output_tokens": 69,
+ "cost_usd": 0.00955,
+ "seconds": 13.013052940368652
+}

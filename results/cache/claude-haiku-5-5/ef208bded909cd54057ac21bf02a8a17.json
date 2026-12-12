@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"That was followed by a call to a doctor, then her removal from the plane.\"]}, {\"id\": 2, \"quotes\": [\"a video posted to Facebook that shows her group packing up from their Alaska Airlines plane as it sat at the gate in Hawaii.\"]}, {\"id\": 3, \"quotes\": [\"\\\"You're taking me off the airplane because I don't have a doctor's note saying I can fly,\\\" a woman is heard saying.\"]}, {\"id\": 4, \"quotes\": [\"Sedway did eventually get on a flight back to San Jose, California\", \"\\\"Because of this, I will miss my chemotherapy, my children will miss school and my husband will miss important meetings,\\\" she said.\"]}, {\"id\": 5, \"quotes\": [\"Alaska Airlines since apologized to Sedway \\\"for the disruption this has caused,\\\" in addition to refunding her family's tickets and paying for their overnight accommodations.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2253,
- "output_tokens": 1588,
- "cost_usd": 0.0012444,
- "seconds": 8.184830904006958
-}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": [\"was sunk by a German U-boat while carrying 296 civilians\", \"The City of Cairo was bringing silver rupees from India to England as part of the war effort\"]}, {\"id\": 3, \"quotes\": [\"where it went undiscovered until 2011 when Deep Ocean Search decided to go looking for it\", \"The BBC reported the City of Cairo salvage operation was completed in September 2013, but the British government made the company keep it secret until this week.\"]}, {\"id\": 4, \"quotes\": [\"The coins were melted and the silver sold\", \"Deep Ocean Search got a percentage of the sale\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2246,
- "output_tokens": 1104,
- "cost_usd": 0.001001,
- "seconds": 6.828865051269531
-}

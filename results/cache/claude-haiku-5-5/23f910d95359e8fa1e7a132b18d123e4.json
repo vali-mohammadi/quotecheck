@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source says Mohamud once taught at the Madrassa and has since left it to join Al-Shabaab. It does not say he teaches there now, and the statement's present tense conflicts with that.\", \"quotes\": []}, {\"id\": 2, \"problem\": \"The source does not name the school as the Jamii Bora Academy.\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"he also taught with Mohamud for two years\", \"Mohamed Mohamud -- once taught here\"]}, {\"id\": 4, \"quotes\": [\"\\\"He was someone who was very quiet, he didn't like too much talk,\\\"\", \"\\\"When he left the Madrassa, he joined Al-Shabaab. But before, he was normal, just like me and other people.\\\"\"]}, {\"id\": 5, \"quotes\": [\"Mohamud is in command of an Al-Shabaab militia based near Kenya's long, porous border with Somalia\", \"who are believed to be responsible for numerous cross-border attacks into Kenya\"]}, {\"id\": 6, \"quotes\": [\"The Islamist militant group, who are allied with al Qaeda, have been waging a bloody campaign for control of Somalia.\"]}, {\"id\": 7, \"quotes\": [\"With Kenyan troops part of an African Union force deployed in support of Somalia's United Nations-supported government, Kenya has now become a target.\"]}, {\"id\": 8, \"quotes\": [\"The Kenyan Interior Ministry has said at least one of the four gunmen who carried out the attack on the university was also Kenyan.\"]}, {\"id\": 9, \"quotes\": [\"The Kenyan government is concerned that Al-Shabaab is recruiting disaffected youth from inside the country.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2817,
+ "output_tokens": 1233,
+ "cost_usd": 0.0011797,
+ "seconds": 9.403878927230835
+}

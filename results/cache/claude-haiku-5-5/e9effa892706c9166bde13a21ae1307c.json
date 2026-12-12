@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"But my journey across the Mediterranean, like those of thousands of other migrants, wasn't easy.\", \"They gathered 100 men and women in five buses and drove us to the smuggling point.\"]}, {\"id\": 2, \"quotes\": [\"It all started late last year when I lost my job in Dubai.\", \"returning to Syria wasn't an option\"]}, {\"id\": 3, \"quotes\": [\"It took five days to get everyone on board the ship -- 391 of us in total, refugees from cities all over Syria.\", \"This time, they had a bigger boat -- a cargo ship, in fact\"]}, {\"id\": 4, \"problem\": \"source says little water, not no clean water\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"I spent two days in Sicily before making my way first to Milan with two Syrian guys who had become friends.\", \"We decided to go to Germany and went to Paris first and ended up in a city called Saarbrucken.\", \"It was worth it.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3980,
- "output_tokens": 1669,
- "cost_usd": 0.0016303,
- "seconds": 11.030235052108765
-}

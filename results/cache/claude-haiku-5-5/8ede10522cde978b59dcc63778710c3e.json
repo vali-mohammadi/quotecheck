@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"injured 11 people, including some inmates who were on a work detail there\", \"two sheriff's deputies\"]}, {\"id\": 2, \"quotes\": [\"The exact cause of Friday's blast is under investigation\", \"it happened at the spot where a county worker was operating a front loader\"]}, {\"id\": 3, \"problem\": \"the source says the airlifted inmate and the county worker were the ones in emergency surgery, not a separate inmate\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"The pair of deputies who provided aid also went for treatment for ringing ears and sunburn-like conditions\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2038,
+ "output_tokens": 839,
+ "cost_usd": 0.0008269,
+ "seconds": 5.6667211055755615
+}

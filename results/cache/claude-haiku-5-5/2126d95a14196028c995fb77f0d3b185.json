@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Preparations Underway for November's Formula 1 Heineken Silver Las Vegas Grand Prix 2023\", \"The LVGP will take place on a newly created temporary street circuit.\"]}, {\"id\": 2, \"quotes\": [\"The Las Vegas Grand Prix marks the return of a Formula One Grand Prix event in forty years.\"]}, {\"id\": 3, \"quotes\": [\"The F1 racetrack is 3.8 miles long and features 17 corners, 3 straights, and 3 DRS zones.\"]}, {\"id\": 4, \"quotes\": [\"Drivers in the Las Vegas Grand Prix will race at night.\", \"The race is scheduled for November 18, 2023.\"]}, {\"id\": 5, \"quotes\": [\"This race is scheduled to be the 1100th round of the Formula One World Championship.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2227,
+ "output_tokens": 952,
+ "cost_usd": 0.0009212000000000001,
+ "seconds": 6.072516202926636
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Tornadoes, fierce winds and severe thunderstorms with large hail are predicted for the Midwest and for the Plains\", \"CNN meteorologist Chad Myers says that tornado conditions are more dangerous during the night.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1831,
+ "output_tokens": 517,
+ "cost_usd": 0.0006245000000000001,
+ "seconds": 7.981420040130615
+}

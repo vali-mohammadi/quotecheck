@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"problem\": \"the source says hundreds of gays and lesbians are in Denizli, not over 300 refugees documented by Rasti; no such number is given for her project\", \"quotes\": []},\n{\"id\": 2, \"quotes\": [\"Homosexuality is illegal. You can be executed if convicted of engaging in sexual acts. Kissing another person of the same sex can earn corporal punishment, like lashes.\", \"They left Iran unwillingly, often in a hurry.\"]},\n{\"id\": 3, \"quotes\": [\"She hopes the images will give back to each of these people the face that their country has \\\"temporarily stolen.\\\"\", \"They left Iran unwillingly, often in a hurry.\"]},\n{\"id\": 4, \"quotes\": [\"Rasti hopes her photos spark dialogue.\", \"When people are afraid of something or don't accept something, I think we should talk about it.\"]},\n{\"id\": 5, \"quotes\": [\"it was difficult to get people to pose. They didn't trust her motives, didn't trust strangers, she said.\", \"the refugees are still full of hope and love despite their rough lives, Rasti said.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2677,
+ "output_tokens": 379,
+ "cost_usd": 0.014494,
+ "seconds": 4.7056591510772705
+}

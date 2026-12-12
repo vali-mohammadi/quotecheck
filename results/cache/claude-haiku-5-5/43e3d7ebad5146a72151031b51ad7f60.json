@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Gusky has noted 1,821 names.\", \"written in a French chalk quarry and dating back almost 100 years\", \"HJ Leach. Merely a private.\"]}, {\"id\": 2, \"problem\": \"The 'last act before the front' remark is about Leach alone, not some soldiers in general\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"For Gusky, the graffiti provides a human connection with men who lived a century ago.\", \"This is a treasure trove\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2491,
- "output_tokens": 1810,
- "cost_usd": 0.001403,
- "seconds": 10.738058090209961
-}

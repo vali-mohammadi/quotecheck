@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The Nepali Pranksters were in the middle of shooting an episode for their hidden camera series when the magnitude-7.8 earthquake broke out.\", \"A video shoot in Nepal for an Internet comedy series took a serious turn on Saturday as the earth began rumbling.\"]},\n{\"id\": 2, \"quotes\": [\"The team kept the camera rolling as they moved through the crowded streets, surveying destruction to homes and historic sites and capturing scenes of heroism and chaos.\"]},\n{\"id\": 3, \"problem\": \"the source says they urged motorists to keep streets clear, but not that they helped with rescue efforts; people pulling survivors out were others they found\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"But with aftershocks and crumbling infrastructure still posing threats, safety is a temporary state of mind right now in Nepal.\", \"\\\"We are scared. ... Earthquakes waves are occurring now,\\\" he said.\", \"\\\"Hope we will be alive and the problem will get solved soon.\\\"\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2275,
+ "output_tokens": 365,
+ "cost_usd": 0.012745999999999999,
+ "seconds": 6.674459934234619
+}

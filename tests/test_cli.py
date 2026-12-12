@@ -30,5 +30,6 @@ def test_check_prints_quotes_with_offsets(tmp_path, capsys):
     assert code == 1  # one claim needs review
     first, second = json.loads(capsys.readouterr().out)
     assert first["verdict"] == "supported"
-    assert first["quotes"] == [{"text": "One exit sign was not lit.", "start": 37, "end": 63}]
+    text = "The bay has four fire extinguishers. One exit sign was not lit."
+    assert first["quotes"] == [{"text": text, "start": 0, "end": 63}]  # passages are two sentences
     assert second["verdict"] == "not supported" and second["quotes"] == []

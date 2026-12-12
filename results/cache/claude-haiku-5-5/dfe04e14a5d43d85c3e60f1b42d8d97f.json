@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The State of Texas condemns these heinous acts of violence\", \"we are actively increasing security at Jewish and Israel-related locations such as synagogues and schools\"]}, {\"id\": 2, \"quotes\": [\"Governor Abbott directed the Texas Department of Public Safety to provide support to local partners who may become targets\", \"restricted all Texas agencies from purchasing or exporting goods to the Gaza Strip\"]}, {\"id\": 3, \"quotes\": [\"Governor Abbott distributed $4 million in grant funding to 31 Jewish organizations to increase their security.\"]}, {\"id\": 4, \"problem\": \"source limits the half-staff honor to Americans who died, not all those who died in the conflict\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2231,
+ "output_tokens": 1303,
+ "cost_usd": 0.0010975,
+ "seconds": 7.1496031284332275
+}

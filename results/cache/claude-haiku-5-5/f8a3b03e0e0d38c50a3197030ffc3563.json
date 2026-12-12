@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Royal Caribbean and the U.S. government seem to have worked together to solve the problem.\", \"2,500 Americans stranded in Israel were allowed to evacuate via the ship\"]}, {\"id\": 2, \"quotes\": [\"the ongoing war in Israel meant the cancellation of some cruises and ports of call in Haifa.\", \"U.S. nationals and their immediate family members with a valid travel document to depart Haifa via sea for Cyprus\", \"From Cyprus, it is anticipated that the American passengers can then fly the rest of the way home.\"]}, {\"id\": 3, \"quotes\": [\"In a case of taking lemons and making lemonade, Royal Caribbean has turned a humanitarian crisis\", \"into a situation where it has helped potentially thousands.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2372,
+ "output_tokens": 1133,
+ "cost_usd": 0.0010406999999999999,
+ "seconds": 7.540954828262329
+}

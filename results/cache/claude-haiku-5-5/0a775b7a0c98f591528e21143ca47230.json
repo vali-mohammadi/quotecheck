@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"source says the team received funding to develop the implant and it is not yet in human trials, so 'have developed' overstates it; the 60-day cure is only a possibility ('could potentially eradicate')\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"The three-inch implant, called HAMMR, will deliver immunotherapy drugs to the patient in a closed-loop system.\", \"With the HAMMR implant, real-time data from the tumor environment will guide the administration of novel therapies\"]}, {\"id\": 3, \"quotes\": [\"The first clinical trial will focus on recurrent ovarian cancer\", \"This technology holds promise for a broad range of peritoneal cancers affecting various organs.\"]}, {\"id\": 4, \"quotes\": [\"The development of the HAMMR implant-based treatment system is a significant breakthrough in the field of cancer treatment.\", \"which could lead to improved outcomes for patients.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2387,
+ "output_tokens": 1116,
+ "cost_usd": 0.0010352,
+ "seconds": 10.163602113723755
+}

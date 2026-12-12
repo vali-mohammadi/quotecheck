@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"At least 54 people have died and 15 others are missing after a Russian fishing vessel sank off the Kamchatka Peninsula\"]}, {\"id\": 2, \"quotes\": [\"More than 60 people were rescued Thursday from the chilly waters in Russia's Far East.\", \"More than 20 fishing vessels are searching for the 15 people still thought to be missing\"]}, {\"id\": 3, \"quotes\": [\"the trawler going down in the Sea of Okhotsk within 15 minutes of getting into difficulties\", \"The most likely cause of the shipwreck was collision with an obstacle which damaged the hull\", \"The trawler is also thought to have keeled over as a result of hauling some 80 tons of fish on to the deck\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1934,
+ "output_tokens": 504,
+ "cost_usd": 0.0006386,
+ "seconds": 3.6739399433135986
+}

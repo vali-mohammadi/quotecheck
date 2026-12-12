@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Despite recent gains, only 126,000 jobs were added\", \"confirm the challenges our economy still faces\"]}, {\"id\": 2, \"quotes\": [\"Despite recent gains, only 126,000 jobs were added\", \"Wages remain sluggish.\"]}, {\"id\": 3, \"quotes\": [\"Low-wage workers have been the hardest hit since the onset of the financial crisis\"]}, {\"id\": 4, \"problem\": \"the source says nearly 60%, not over 60%\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"States and cities are enacting laws to address scheduling abuses.\"]}, {\"id\": 6, \"quotes\": [\"They can start by passing legislation that better protects shift workers from arbitrary and unpredictable scheduling practices.\", \"Studies show that workers who exercise greater control over their hours are happier and more efficient.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3319,
- "output_tokens": 1247,
- "cost_usd": 0.0012871000000000002,
- "seconds": 7.244391202926636
-}

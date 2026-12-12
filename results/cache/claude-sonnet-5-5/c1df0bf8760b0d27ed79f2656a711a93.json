@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"On her Instagram Story, Joy-Anna Duggar captured a fire in the firepit, which appeared in her backyard.\", \"After Jill Duggar\u2019s bombshell Counting The Cost memoir, the Duggar family is seemingly banding together.\"]},\n{\"id\": 2, \"quotes\": [\"Jedidah Duggar was clearly sitting in front of the fire\", \"Jessa Duggar was spotted beside Joy-Anna\"]},\n{\"id\": 3, \"problem\": \"the source says Joy-Anna and Austin expressed curiosity about the book, but never says Jessa did\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"There doesn\u2019t appear to be much contact with Jill, though.\", \"Jill knew the book could cost her relationships, and it looks like it added some strained ones to the list, too.\"]},\n{\"id\": 5, \"quotes\": [\"Jill knew the book could cost her relationships, and it looks like it added some strained ones to the list, too.\", \"a text was issued from Jim Bob in the family chat that threatened to disinherit anyone who spoke out against him following Jill\u2019s book release.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2542,
+ "output_tokens": 1342,
+ "cost_usd": 0.023584,
+ "seconds": 10.573031902313232
+}

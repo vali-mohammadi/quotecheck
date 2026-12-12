@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"after a video surfaced showing her berating and belittling an employee of a tow company in Arlington, Virginia\"]},\n{\"id\": 2, \"quotes\": [\"\\\"I'm on television and you're in a f**king trailer, honey,\\\" and \\\"I wouldn't work at a scumbag place like this.\", \"\\\"Lose some weight, baby girl.\\\"\"]},\n{\"id\": 3, \"quotes\": [\"the #firebrittmchenry hashtag was already trending on Twitter\"]},\n{\"id\": 4, \"quotes\": [\"McHenry quickly issued an apology, blaming the incident on a moment of intense frustration but admitting her mistake and accepting responsibility.\"]},\n{\"id\": 5, \"quotes\": [\"ESPN, meanwhile, announced that McHenry would be suspended for a week.\"]},\n{\"id\": 6, \"quotes\": [\"what's also troubling is how quickly and gleefully the rest of us issued blame on McHenry without fully knowing -- or, it seems, caring about -- the other side of the story.\"]},\n{\"id\": 7, \"quotes\": [\"The video that was released -- by the tow company -- was heavily edited and included only McHenry's responses, not the comments of the employee who may have provoked her\"]},\n{\"id\": 8, \"quotes\": [\"it has enabled a dangerous vigilantism that makes those who use that power no different from the ones they are supposedly rallying against.\", \"These days, there's nothing we love more than an example of a celebrity fall from grace\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2977,
+ "output_tokens": 511,
+ "cost_usd": 0.017014,
+ "seconds": 8.484376192092896
+}

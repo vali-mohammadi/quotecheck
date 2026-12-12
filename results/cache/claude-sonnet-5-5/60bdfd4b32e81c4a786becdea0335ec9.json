@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Governor Gavin Newsom signed Assembly Bill 360, on Sunday, which bans listing \u201cexcited delirium\u201d on a death certificate \u2013 most often used to justify a citizen\u2019s sudden death while in police custody.\"]}, {\"id\": 2, \"quotes\": [\"California becomes the first state to ban \u201cexcited delirium\u201d \u2013 a medical diagnosis used to describe a state of extreme agitation, paranoia, hallucinations, and increased strength before sudden death.\"]}, {\"id\": 3, \"quotes\": [\"In 2021, AMA adopted a policy that opposed \u201cexcited delirium\u201d as a medical diagnosis.\", \"The new policy addresses reports that show a pattern of using the term \u201cexcited delirium\u201d and pharmacological interventions such as ketamine as justification for excessive police force\"]}, {\"id\": 4, \"quotes\": [\"The Brookings Institution says medically-trained professionals should be the primary responders and decision-makers in the management of medical emergencies, such as drug intoxication or psychosis.\", \"In scenarios where police involvement is unavoidable, de-escalation strategies should be employed \u2013 officers currently only have about 8 hours of training in crisis intervention and de-escalation techniques, compared to about 100 hours of training on firearms and defensive tactics,\u201d says the report.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2566,
+ "output_tokens": 442,
+ "cost_usd": 0.014679999999999999,
+ "seconds": 5.62120509147644
+}

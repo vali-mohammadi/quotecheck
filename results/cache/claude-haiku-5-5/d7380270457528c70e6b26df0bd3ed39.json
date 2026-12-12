@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says the migrants were bussed out of Texas to sanctuary cities, not to sanctuary cities in Texas\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"Over 12,500 migrants to Washington, D.C. since April 2022\", \"Over 21,100 migrants to New York City since August 2022\", \"Over 16,500 migrants to Chicago since August 2022\", \"Over 3,200 migrants to Philadelphia since November 2022\", \"Over 4,600 migrants to Denver since May 18\", \"Over 1,000 migrants to Los Angeles since June 14\"]}, {\"id\": 3, \"quotes\": [\"At the end of September, Governor Abbott called for a third special session in October for Texas lawmakers.\", \"respond to Biden\u2019s border crisis\"]}, {\"id\": 4, \"quotes\": [\"Despite the increase in migrants and fentanyl crossing the southern border, U.S. Congress has done very little.\"]}, {\"id\": 5, \"quotes\": [\"Then President Joe Biden and Vice President Kamala Harris are trying to work internationally to support Latin American countries to reduce the number of migrants arriving.\"]}, {\"id\": 6, \"problem\": \"the source only poses the question and gives no statement that it is unclear\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2328,
+ "output_tokens": 1519,
+ "cost_usd": 0.0012249000000000001,
+ "seconds": 9.519742965698242
+}

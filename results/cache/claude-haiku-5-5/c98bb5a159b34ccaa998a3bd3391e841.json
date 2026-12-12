@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A longtime friend of Joni Mitchell has filed a legal petition seeking to be named the singer-songwriter's conservator.\", \"was taken to UCLA Medical Center a month ago after being found unconscious in her home.\"]}, {\"id\": 2, \"quotes\": [\"At this time she (Mitchell) remains unconscious and unable to make any responses\", \"she comprehends, she's alert, and she has her full senses. A full recovery is expected.\"]}, {\"id\": 3, \"quotes\": [\"A doctor's capacity declaration stated that Mitchell will likely be unable, due to her medical condition, to attend any court hearings for the next four to six months.\"]}, {\"id\": 4, \"problem\": \"the source does not say fans created the website; it only says fans post tributes at WeLoveYouJoni.com\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2112,
- "output_tokens": 999,
- "cost_usd": 0.0009217000000000001,
- "seconds": 7.749347925186157
-}

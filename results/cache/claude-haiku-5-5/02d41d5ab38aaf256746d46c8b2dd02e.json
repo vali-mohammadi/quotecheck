@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The State of Texas condemns these heinous acts of violence and inhumanity against Israel and its people\", \"Working with local partners across Texas, we are actively increasing security at Jewish and Israel-related locations such as synagogues and schools.\"]}, {\"id\": 2, \"quotes\": [\"Governor Abbott directed the Texas Department of Public Safety to provide support to local partners who may become targets as a result of the recent attack.\"]}, {\"id\": 3, \"problem\": \"source restricts agencies from buying or exporting goods to the Gaza Strip, not from doing business with Hamas-tied entities generally; the $4 million part is supported\", \"quotes\": []}, {\"id\": 4, \"problem\": \"source says the flag honors Americans who died in Israel, not all who lost their lives in the conflict; 'in solidarity with Israel' is not stated\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2248,
+ "output_tokens": 900,
+ "cost_usd": 0.0008994000000000001,
+ "seconds": 5.972760200500488
+}

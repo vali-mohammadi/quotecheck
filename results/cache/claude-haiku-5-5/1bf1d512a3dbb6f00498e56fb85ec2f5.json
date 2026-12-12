@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Sen. Bernie Sanders of Vermont could make an announcement within days\", \"a Democratic race that starts with Clinton as the overwhelming favorite\"]}, {\"id\": 2, \"quotes\": [\"I don't think he can necessarily challenge Hillary Clinton in terms of donors and in terms of organization\", \"bringing the heat, bringing the fire, bringing that populist rhetoric\"]}, {\"id\": 3, \"problem\": \"the source describes Joe Biden as a Democrat, not a Republican\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"I don't think he feels a rush\", \"then maybe getting in when you have a little momentum\"]}, {\"id\": 5, \"quotes\": [\"millions of people who are on a path to be legalized for a while, now potentially on a path not to be legalized, depending on who wins an election\", \"the huge changes that could lie in store depending on who wins\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3229,
+ "output_tokens": 1127,
+ "cost_usd": 0.0012090999999999998,
+ "seconds": 6.563259124755859
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"I'm not buying it.\", \"his views are outdated, outside of the mainstream, and disqualifying for a man who wants to lead our country\"]}, {\"id\": 2, \"quotes\": [\"He's tried to brand himself as the GOP's minority outreach candidate.\", \"The problem for Paul, and the GOP at large, is that they don't back up their words with their policies.\"]}, {\"id\": 3, \"quotes\": [\"Paul has also questioned the Civil Rights Act, and even claimed that private business owners have a right to discriminate.\"]}, {\"id\": 4, \"quotes\": [\"Paul dismissively remarked, \\\"We have an African-American President.\\\"\"]}, {\"id\": 5, \"quotes\": [\"his views are outdated, outside of the mainstream, and disqualifying for a man who wants to lead our country\", \"The American people deserve a leader who won't disrespect their intelligence, who won't pander to them when it's convenient, and who won't work to dismantle the progress we have made over the last five decades.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2804,
+ "output_tokens": 1321,
+ "cost_usd": 0.0012211,
+ "seconds": 7.850857973098755
+}

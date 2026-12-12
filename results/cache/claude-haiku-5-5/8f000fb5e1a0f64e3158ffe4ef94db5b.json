@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Now popular comic book writer Frank Miller is returning to his best-known story.\"]}, {\"id\": 2, \"quotes\": [\"announced Friday the final chapter in his \\\"The Dark Knight Returns\\\" trilogy, in the form of \\\"The Dark Knight III: The Master Race\\\"\", \"This third chapter in the grim saga will be released sometime in the fall.\"]}, {\"id\": 3, \"quotes\": [\"Miller will be joined by acclaimed artist Brian Azzarello.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1817,
+ "output_tokens": 655,
+ "cost_usd": 0.0006907,
+ "seconds": 5.499111175537109
+}

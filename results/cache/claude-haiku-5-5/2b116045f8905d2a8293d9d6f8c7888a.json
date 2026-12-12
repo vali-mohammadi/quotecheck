@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"it also provides a new in-store feature\", \"By simply scanning an item, members can easily obtain its exact price.\"]}, {\"id\": 2, \"quotes\": [\"Now, instead of flagging down an employee or navigating through the massive warehouse, they can simply use the price checker\"]}, {\"id\": 3, \"quotes\": [\"While other retailers have implemented in-store price scanners, the sheer size of Costco's warehouses makes this new feature especially valuable.\"]}, {\"id\": 4, \"quotes\": [\"making their trips to the warehouse more efficient and enjoyable\", \"saving them both time and frustration\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2260,
+ "output_tokens": 705,
+ "cost_usd": 0.0008043,
+ "seconds": 4.563092231750488
+}

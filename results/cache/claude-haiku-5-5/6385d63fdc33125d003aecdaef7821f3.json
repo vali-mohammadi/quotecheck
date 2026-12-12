@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source says Joy-Anna was seemingly hosting the gathering. It does not say Austin Forsyth hosted it, and it does not call him her husband.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"Noticeably missing were Jill and Jinger Duggar\", \"where nearly the siblings showed up\"]}, {\"id\": 3, \"quotes\": [\"threatened to disinherit anyone who spoke out against him\"]}, {\"id\": 4, \"quotes\": [\"Despite not seeing many gatherings since Counting On was canceled three years ago, Duggar family nights appear to be back.\"]}, {\"id\": 5, \"quotes\": [\"buddy team growing up\", \"has been working in overdrive to show the family events\"]}, {\"id\": 6, \"quotes\": [\"it looks like it added some strained ones to the list, too\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2607,
+ "output_tokens": 1779,
+ "cost_usd": 0.0014107,
+ "seconds": 9.053528070449829
+}

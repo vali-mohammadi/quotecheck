@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Lois Lilienstein, co-star of \\\"Sharon, Lois & Bram's Elephant Show\\\" \u2014 the Canadian preschool show that ran on Nickelodeon during the early 1990s \u2014 has died, aged 78.\", \"Her son, David Lilienstein, told CBC News that his mother died in Toronto on Wednesday night from a rare form of cancer first diagnosed last October.\"]}, {\"id\": 2, \"quotes\": [\"Sally Catto, general manager, programming at CBC Television, paid tribute to Lilienstein for her contribution to Canadian kids TV.\", \"Lois will be fondly remembered by her many friends at CBC,\\\" Catto told The Hollywood Reporter.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2044,
+ "output_tokens": 257,
+ "cost_usd": 0.010742,
+ "seconds": 3.6998817920684814
+}

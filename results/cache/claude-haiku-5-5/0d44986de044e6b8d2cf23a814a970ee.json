@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Mass graves believed to hold Iraqi soldiers have been discovered in newly liberated Tikrit.\", \"Up to 1,700 bodies may be recovered.\"]}, {\"id\": 2, \"quotes\": [\"A total of 47 bodies have been exhumed from two of the 11 mass graves discovered in Tikrit\"]}, {\"id\": 3, \"quotes\": [\"ISIS claimed to have executed that many soldiers captured in June outside Camp Speicher, a fortified Iraqi base near Tikrit.\"]}, {\"id\": 4, \"quotes\": [\"telling them they would be safe until a prisoner swap was arranged\", \"Once inside the compound, the soldiers were separated into smaller groups, executed and buried in mass graves\"]}, {\"id\": 5, \"quotes\": [\"several people involved in the killings have been detained\", \"Families of the missing soldiers had been demanding answers from the Iraqi government\"]}, {\"id\": 6, \"quotes\": [\"Damon said Iraqi officials told her it may take weeks or months to exhume all the bodies.\", \"\\\"largest reported incident\\\"\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2857,
+ "output_tokens": 2134,
+ "cost_usd": 0.0016381999999999998,
+ "seconds": 10.895120859146118
+}

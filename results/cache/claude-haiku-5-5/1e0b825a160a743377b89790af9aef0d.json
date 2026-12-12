@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source says the judge found Coleman not fit to face trial, but it does not say the ruling was based on his QAnon involvement. It says QAnon influenced his actions, which is a separate point.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"This announcement also implies that any further criminal proceedings against him will be halted.\"]}, {\"id\": 3, \"problem\": \"The source gives only 'August 2021' and no day, so 'August 23' is added. It also says 'motel room', not 'hotel room'.\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"As reported, Coleman's tragic actions were heavily influenced by the QAnon conspiracy theories.\", \"In his admission to the FBI, he mentioned that he believed his actions were the only solution to \\\"save the world.\\\"\"]}, {\"id\": 5, \"quotes\": [\"Even though he hadn't given her a clue about their whereabouts, she was optimistic that her children were safe.\"]}, {\"id\": 6, \"quotes\": [\"The court has scheduled a status hearing for December 1, with a competency review set for March 8, 2024.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2416,
- "output_tokens": 914,
- "cost_usd": 0.0009400000000000001,
- "seconds": 6.007495880126953
-}

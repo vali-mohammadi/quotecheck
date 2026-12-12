@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Instead, he died following a car crash -- after helping victims of another accident.\", \"His character's death leaves his TV wife, Dr. Meredith Grey (Ellen Pompeo), as the show's mainstay as it concludes its 11th season in May.\"]}, {\"id\": 2, \"quotes\": [\"Intriguingly, Dempsey still has a year left on his contract.\", \"It's been a remarkable ride,\"]}, {\"id\": 3, \"quotes\": [\"It is incredible how devoted and passionate the fans are, and I will forever be grateful and humbled by the experience.\"]}, {\"id\": 4, \"quotes\": [\"He has a development deal with ABC Studios, \\\"Grey's\\\" producers.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2393,
+ "output_tokens": 769,
+ "cost_usd": 0.017258,
+ "seconds": 10.05111289024353
+}

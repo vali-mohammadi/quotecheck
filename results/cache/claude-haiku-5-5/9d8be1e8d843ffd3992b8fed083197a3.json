@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Born in California to a Nigerian father and a Mauritian mother\", \"Aged 12, she already has four documentaries under her belt\", \"In addition to her documentary work, Oduwole has also become something of an education advocate.\"]}, {\"id\": 2, \"quotes\": [\"Aged 12, she already has four documentaries under her belt -- all of which focus on African issues.\", \"\\\"A Promising Africa\\\" (watch trailer below) is the first in an ongoing series which will profile five African nations\"]}, {\"id\": 3, \"problem\": \"the source does not say she interviewed Mauritius's president; Purryag appears only in an unlabeled list of names\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"I want to show them there is a lot more to Africa than what we see on the news -- there's dancing, music, great culture and more.\"]}, {\"id\": 5, \"quotes\": [\"Although she's just 12, Oduwole, who is home-schooled through an online Californian system\", \"She travels to different African countries and the diaspora on a regular basis to talk to students about the importance of education.\"]}, {\"id\": 6, \"quotes\": [\"Girl's education is important because on the African continent, where there are not as many resources, the boys are the first [to get an education]\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3012,
+ "output_tokens": 2090,
+ "cost_usd": 0.0016472,
+ "seconds": 10.31290578842163
+}

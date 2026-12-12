@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The fighting between Israeli armed forces and Hamas militants in the Gaza Strip escalated on Monday.\", \"687 Palestinians have been killed.\"]}, {\"id\": 2, \"quotes\": [\"Robert F. Kennedy Jr., a vaccine skeptic, announced on Monday that he will seek the presidency in 2024.\", \"the independent is going to win\"]}, {\"id\": 3, \"quotes\": [\"They now trail two games to none in this best three-of-five series.\"]}, {\"id\": 4, \"quotes\": [\"will reverse itself soon.\", \"warmer temperatures will return on Wednesday\", \"rising to 82 by Thursday\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2362,
+ "output_tokens": 1031,
+ "cost_usd": 0.0009877,
+ "seconds": 8.636411190032959
+}

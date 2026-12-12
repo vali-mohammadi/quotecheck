@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Viewers were invited to tweet and post their questions\", \"my answers to them\"]}, {\"id\": 2, \"quotes\": [\"is it possible that the gospel itself could be older\", \"Wouldn't Church Fathers writing in the second century have written if Jesus was married or not?\", \"Who bankrolled Christ's ministry?\"]}, {\"id\": 3, \"problem\": \"source says the fifth-century copy is the most complete manuscript, while two third-century fragments also exist; 'earliest surviving copies' conflicts with this\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"There are no ancient texts in which Jesus had a wife.\", \"the Gospel of Philip is probably too late (late second to mid-third century) to be able to tell us anything reliable about the historical Mary Magdalene\"]}, {\"id\": 5, \"problem\": \"source gives no answer about funding and no mention of wealthy supporters or religious organizations; this suggestion is added\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3510,
+ "output_tokens": 914,
+ "cost_usd": 0.0011588,
+ "seconds": 5.566680908203125
+}

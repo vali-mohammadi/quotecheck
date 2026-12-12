@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The elopement was a dream come true for Nina\", \"will they blow her entire future apart?\"]}, {\"id\": 2, \"quotes\": [\"Lois (Rena Sofer) is back in Port Charles.\", \"Long-time General Hospital viewers are excited to see Rena reprise the role\"]}, {\"id\": 3, \"quotes\": [\"if he does, Nina can kiss her entire life with Sonny goodbye.\"]}, {\"id\": 4, \"problem\": \"source says only that Carly's meeting is presumably about exposing a judge who handed down a harsh sentence; it does not call the judge corrupt, and it does not say anyone close to Ava is concerned\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"long-time GH fans waiting to see how everything plays out.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2451,
+ "output_tokens": 1213,
+ "cost_usd": 0.0010965,
+ "seconds": 6.812222957611084
+}

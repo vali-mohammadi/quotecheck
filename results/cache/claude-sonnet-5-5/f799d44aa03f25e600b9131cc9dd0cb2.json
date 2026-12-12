@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The first set of female quintuplets in the world since 1969 was born in Houston on April 8\"], \"problem\": \"\"},\n{\"id\": 2, \"quotes\": [\"Danielle Busby delivered all five girls at the Woman's Hospital of Texas via C-section at 28 weeks and two days\", \"The babies are named Ava Lane, Hazel Grace, Olivia Marie, Parker Kate and Riley Paige.\"]},\n{\"id\": 3, \"quotes\": [\"Parents Danielle and Adam and big sister Blayke are now a family of eight.\"]},\n{\"id\": 4, \"quotes\": [\"who had intrauterine insemination to get pregnant\", \"You can learn all about their journey at their blog, \\\"It's a Buzz World.\\\"\"]},\n{\"id\": 5, \"quotes\": [\"they decided to keep it a secret from family and friends\", \"or that Sharon was actually expecting not one but two girls\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2190,
+ "output_tokens": 324,
+ "cost_usd": 0.011996,
+ "seconds": 4.706143856048584
+}

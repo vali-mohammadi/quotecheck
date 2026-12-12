@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"ESPN suspended reporter Britt McHenry for a week after a video of her berating a towing company employee surfaced Thursday.\", \"during a stressful situation at a Virginia business\"]}, {\"id\": 2, \"quotes\": [\"\\\"maybe if I was missing some teeth they would hire me, huh?\\\"\", \"\\\"Lose some weight, baby girl.\\\"\"]}, {\"id\": 3, \"quotes\": [\"she allowed her emotions to get away from her during a stressful situation at a Virginia business\"]}, {\"id\": 4, \"problem\": \"the source does not say where the other suspended talents' conduct occurred; only Olbermann's Twitter spat is tied to a platform, so 'social media and during broadcasts' is not stated\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2540,
+ "output_tokens": 944,
+ "cost_usd": 0.0009797999999999999,
+ "seconds": 7.102084159851074
+}

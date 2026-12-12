@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The top performer was Southwest Airlines, which offered the most award tickets, 11.9 million, and the highest percentage of award tickets -- 11.5% of 103.1 million total passenger seats.\"]}, {\"id\": 2, \"quotes\": [\"At the bottom of the list was JetBlue, which offered the lowest percentage of award seats and the fewest number of award tickets of the five biggest U.S. airlines\"]}, {\"id\": 3, \"quotes\": [\"It depends on which airline rewards program you've chosen, which route you're flying and when you book your ticket\", \"So it behooves consumers to book award travel carefully.\"]}, {\"id\": 4, \"quotes\": [\"Southwest had the highest customer satisfaction score (86), followed by JetBlue (85), Delta (70), American (66) and United (63).\"]}, {\"id\": 5, \"problem\": \"the source does not say the fees add up quickly or that they apply when redeeming miles; it only notes other airlines charge fees for bags, phone booking and changes\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2677,
+ "output_tokens": 1100,
+ "cost_usd": 0.0010852000000000001,
+ "seconds": 5.925497055053711
+}

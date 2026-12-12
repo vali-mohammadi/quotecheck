@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"some followers are concerned she is \u201ctoo skinny\u201d now.\", \"has been working on herself since Season 13 of the Bravo show filmed.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": [\"On Instagram, Dolores Catania shared a few photos of herself highlighting her recent weight loss.\", \"There was also a cc for Kim Kardashian.\"]}, {\"id\": 5, \"quotes\": [\"Dolores Catania isn\u2019t big on drama, so she typically remains Switzerland regarding things between Teresa Giudice and Melissa Gorga.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2316,
- "output_tokens": 1656,
- "cost_usd": 0.001291,
- "seconds": 8.356809854507446
-}

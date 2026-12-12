@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Olivia Munn will play the telepathic Psylocke\", \"\\\"Apocalypse\\\" is currently in production\"]}, {\"id\": 2, \"quotes\": [\"the \\\"Newsroom\\\" actress\", \"telepathic Psylocke\", \"before joining the X-Men in 1987's\"]}, {\"id\": 3, \"quotes\": [\"for a summer 2016 release\", \"which hits theaters May 27, 2016\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2021,
- "output_tokens": 639,
- "cost_usd": 0.0007235,
- "seconds": 12.620682001113892
-}

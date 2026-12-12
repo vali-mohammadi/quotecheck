@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"One hundred and forty-seven victims. Many more families affected.\", \"the number of people, mostly students, killed at Garissa University College on Thursday\"]}, {\"id\": 2, \"quotes\": [\"citizens used social media to share the victims' stories, hopes and dreams\", \"Kenyans tweeted pictures of the victims in happier times.\"]}, {\"id\": 3, \"problem\": \"The 1998 embassy comparison is supported, but the source says only that one of several attackers killed by security forces was the son of a government official, not that 'the perpetrator' was.\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2069,
+ "output_tokens": 543,
+ "cost_usd": 0.013701999999999999,
+ "seconds": 7.4816858768463135
+}

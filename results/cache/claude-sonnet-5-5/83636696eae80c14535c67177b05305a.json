@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Despite the decrease, over 100,000 people from California moved to Texas in 2022.\", \"over 100,000 people from California moved to Texas to escape the high cost of living according to the U.S. Census Bureau.\", \"a decrease from 107,000 in 2021 to 102,000 in 2022\"], \"problem\": \"\"},\n{\"id\": 2, \"problem\": \"the source says cost of living is rising in Texas cities, but does not say this caused the decrease in arrivals (though it is implied by the citation, the causal link is not stated)\", \"quotes\": []},\n{\"id\": 3, \"quotes\": [\"Florida saw an increase of 13,000 more people in 2022.\", \"Arizona was another location that saw an increase in people from California.\"]},\n{\"id\": 4, \"quotes\": [\"some tech workers who moved to Texas cite some things that make them regret moving here.\", \"lack of dependable transportation\", \"hot summers\"]},\n{\"id\": 5, \"quotes\": [\"Houston received many Californians as they were the number 2 city for a growing tech market during COVID.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2112,
+ "output_tokens": 367,
+ "cost_usd": 0.012114,
+ "seconds": 7.451940059661865
+}

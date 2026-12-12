@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A natural gas line explosion at a law enforcement shooting range in Fresno, California, injured 11 people, including some inmates who were on a work detail there.\", \"Others being treated include a county road worker and two sheriff's deputies\"]}, {\"id\": 2, \"quotes\": [\"The exact cause of Friday's blast is under investigation, Mims said, but it happened at the spot where a county worker was operating a front loader.\"]}, {\"id\": 3, \"quotes\": [\"Firefighters put out the blaze, revealing a crater at the blast site and a blackened front loader, Mims said.\"]}, {\"id\": 4, \"problem\": \"source describes serious injuries, emergency surgery and an airlift; it does not describe the harm as minor\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2016,
+ "output_tokens": 716,
+ "cost_usd": 0.000761,
+ "seconds": 4.6164610385894775
+}

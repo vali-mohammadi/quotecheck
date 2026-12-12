@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": [\"Alaska Airlines since apologized to Sedway \\\"for the disruption this has caused,\\\" in addition to refunding her family's tickets and paying for their overnight accommodations.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2265,
- "output_tokens": 1792,
- "cost_usd": 0.0013488,
- "seconds": 9.878494024276733
-}

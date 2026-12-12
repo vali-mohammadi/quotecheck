@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Lois Lilienstein, co-star of \\\"Sharon, Lois & Bram's Elephant Show\\\"\", \"has died, aged 78\"]},\n{\"id\": 2, \"quotes\": [\"the Canadian preschool show that ran on Nickelodeon during the early 1990s\", \"Her son, David Lilienstein, told CBC News that his mother died in Toronto on Wednesday night from a rare form of cancer first diagnosed last October.\"]},\n{\"id\": 3, \"quotes\": [\"Lilienstein was born in Chicago in 1936 and moved to Toronto in 1996 with her son and her husband, Ernest.\", \"She joined Sharon Hampson and Bram Morrison to launch their singing trio in 1978.\"]},\n{\"id\": 4, \"quotes\": [\"Lilienstein left the Sharon, Lois & Bram performance trio in 2000.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2100,
+ "output_tokens": 313,
+ "cost_usd": 0.011526,
+ "seconds": 3.8730506896972656
+}

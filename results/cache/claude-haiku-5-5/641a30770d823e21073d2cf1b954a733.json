@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"At least 54 people have died and 15 others are missing\", \"The Dalniy Vostok freezer trawler\", \"the trawler going down in the Sea of Okhotsk\"]}, {\"id\": 2, \"quotes\": [\"was carrying 132 people\", \"Of the people on board, 78 were Russians\", \"The 54 others were foreign nationals\"]}, {\"id\": 3, \"quotes\": [\"The most likely cause of the shipwreck was collision with an obstacle\", \"the official spokesman of Russia's Investigative Committee, Vladimir Markin, is quoted as saying\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1936,
+ "output_tokens": 682,
+ "cost_usd": 0.000728,
+ "seconds": 4.443022012710571
+}

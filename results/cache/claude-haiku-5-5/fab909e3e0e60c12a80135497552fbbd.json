@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"found herself in the news, rather than reporting on it, after a video surfaced showing her berating and belittling an employee of a tow company in Arlington, Virginia\"]}, {\"id\": 2, \"problem\": \"the source does not say the tow company uploaded the video to LiveLeak; it says the video was released by the tow company and eventually uploaded to LiveLeak, without naming the uploader\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Makes my skin crawl even being here.\"]}, {\"id\": 4, \"quotes\": [\"the #firebrittmchenry hashtag was already trending on Twitter\"]}, {\"id\": 5, \"quotes\": [\"blaming the incident on a moment of intense frustration\"]}, {\"id\": 6, \"quotes\": [\"ESPN, meanwhile, announced that McHenry would be suspended for a week.\"]}, {\"id\": 7, \"quotes\": [\"The video that was released -- by the tow company -- was heavily edited and included only McHenry's responses, not the comments of the employee\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2993,
+ "output_tokens": 941,
+ "cost_usd": 0.0010689000000000002,
+ "seconds": 8.19593596458435
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Brady, 73, died of pneumonia, the family said.\", \"James Brady, President Ronald Reagan's press secretary, was shot in the head by John Hinckley Jr. during his attempt to assassinate Reagan in 1981.\"], \"problem\": \"\"},\n{\"id\": 2, \"problem\": \"the source says she chaired the organizations from 2000 until she died, not for 30 years; the 30 years refers to involvement in gun violence prevention\", \"quotes\": []},\n{\"id\": 3, \"quotes\": [\"Brady, 73, died of pneumonia, the family said.\"]},\n{\"id\": 4, \"problem\": \"the source says she got involved after her young son picked up a loaded gun she thought was a toy, which was much like the one used to shoot her husband; it does not say her involvement began only because of the shooting itself, and the incident with the son is given as the trigger\", \"quotes\": []},\n{\"id\": 5, \"quotes\": [\"Despite budgets that were just a fraction of the gun lobby's, the Bradys and their colleagues helped pass federal and state laws\", \"1993's Brady law requiring background checks on certain kinds of gun purchases\"]},\n{\"id\": 6, \"problem\": \"the source mentions Bill Clinton praising Brady but does not mention Barack Obama\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2937,
+ "output_tokens": 447,
+ "cost_usd": 0.016214,
+ "seconds": 15.327621221542358
+}

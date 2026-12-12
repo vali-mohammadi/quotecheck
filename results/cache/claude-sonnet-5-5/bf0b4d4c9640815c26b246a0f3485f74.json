@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Arsenal kept their slim hopes of winning this season's English Premier League title alive by beating relegation threatened Burnley 1-0 at Turf Moor.\", \"A first half goal from Welsh international Aaron Ramsey was enough to separate the two sides\"]}, {\"id\": 2, \"quotes\": [\"it took the north London club to within four points of first placed Chelsea\", \"But Chelsea have two games in hand\"]}, {\"id\": 3, \"quotes\": [\"Arsenal have been in superb form since the start of the year\", \"showing more of the midfield pragmatism epitomized by the likes of Francis Coquelin\", \"They have won eight games in a  row since introducing the previously overlooked young Frenchman into a more defensive midfield position.\"]}, {\"id\": 4, \"problem\": \"the source says Villa gained 'breathing space' but not that they moved out of the relegation zone\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Sunderland's former Dutch international coach Dick Advocaat, who saw his team lose 4-1 at home against form team Crystal Palace.\", \"Democratic Republic of Congo international Yannick Bolasie scored Crystal Palace's first ever hat trick in the Premier League to secure an easy victory.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2454,
+ "output_tokens": 953,
+ "cost_usd": 0.019342,
+ "seconds": 10.592329978942871
+}

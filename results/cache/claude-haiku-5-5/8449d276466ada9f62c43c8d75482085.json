@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"showing her berating and belittling an employee of a tow company in Arlington, Virginia\"]}, {\"id\": 2, \"quotes\": [\"eventually uploaded to LiveLeak\", \"Lose some weight, baby girl.\", \"I wouldn't work at a scumbag place like this.\"]}, {\"id\": 3, \"problem\": \"the source says the hashtag was trending and she was insulted, but does not say anyone called for her firing\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"blaming the incident on a moment of intense frustration\"]}, {\"id\": 5, \"quotes\": [\"ESPN, meanwhile, announced that McHenry would be suspended for a week.\"]}, {\"id\": 6, \"quotes\": [\"how quickly and gleefully the rest of us issued blame on McHenry without fully knowing\"]}, {\"id\": 7, \"quotes\": [\"The video that was released -- by the tow company -- was heavily edited\", \"the employee who may have provoked her\"]}, {\"id\": 8, \"problem\": \"the source ties the dangerous vigilantism to social media, not to the public's obsession with celebrity falls\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2999,
+ "output_tokens": 1225,
+ "cost_usd": 0.0012121,
+ "seconds": 10.127851724624634
+}

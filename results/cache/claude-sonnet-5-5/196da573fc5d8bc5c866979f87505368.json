@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"50-year-old Walter Scott was also the father of four children\", \"Until it all came crashing down Saturday morning, when North Charleston police Officer Michael Slager pulled Scott over, reportedly for a faulty brake light.\", \"The world learned his name after he was killed by a South Carolina police officer.\"]}, {\"id\": 2, \"quotes\": [\"Scott owed over $18,000 in back payments for two children\", \"Scott had been arrested previously for outstanding warrants for not paying child support\", \"\\\"He was not a dangerous person.\\\"\"]}, {\"id\": 3, \"quotes\": [\"Slager has been charged with murder, a charge that might not have come about if not for a bystander's video of the shooting.\"]}, {\"id\": 4, \"problem\": \"The family is described as deeply hurt and traumatized, but the source does not say the family questions why Scott was shot while running away. They only say they couldn't believe he was gunned down.\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2323,
+ "output_tokens": 950,
+ "cost_usd": 0.018788,
+ "seconds": 13.64607834815979
+}

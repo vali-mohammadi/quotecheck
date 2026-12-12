@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"CNN Situation Room correspondent Brian Todd and photojournalist Khalil Abdallah were on their way to interview a legal analyst\", \"they happened on a brood of baby ducks causing a stir\"]}, {\"id\": 2, \"quotes\": [\"some restaurant patrons stopped on the sidewalk to corral them\", \"pedestrians stopped cars on L street for them to safely cross the road\", \"the pedestrians took the bird family to \\\"a more enclosed grassy area\\\"\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1890,
+ "output_tokens": 612,
+ "cost_usd": 0.0006838,
+ "seconds": 4.5901038646698
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"it has now surpassed more than 5,000.\"]}, {\"id\": 2, \"quotes\": [\"Thousands remain missing in Nepal\", \"A majority of them are Nepalese, Indian and Chinese residents, but a handful are adventurers, trekkers and vacationers\"]}, {\"id\": 3, \"quotes\": [\"Technology has played a huge role in helping families share their worries\", \"Several organizations, such as Google and the Red Cross, have published features about the missing on their websites.\"]}, {\"id\": 4, \"problem\": \"the source says she walked out of the resort herself, not that she was rescued\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Tashnova hiked six hours through mountainous terrain toward Nepal's capital.\", \"She was able to connect with her family, nearly four days after the quake\"]}, {\"id\": 6, \"problem\": \"the source says Dr. Pineda and her husband were reported safe and making their way to Kathmandu, not still missing\", \"quotes\": []}, {\"id\": 7, \"problem\": \"the source does not describe a long, difficult journey by Parajuli; he was stuck at Liping village and reached his daughter by phone\", \"quotes\": []}, {\"id\": 8, \"quotes\": [\"dozens of people have filed reports pleading for information\", \"we invite you to share your story on CNN iReport.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3802,
+ "output_tokens": 1497,
+ "cost_usd": 0.0015087,
+ "seconds": 12.115995168685913
+}

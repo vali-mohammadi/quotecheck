@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says Joy-Anna was seemingly hosting the gathering, but does not say Austin Forsyth hosted it or that he is her husband\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"Jim Bob and Michelle Duggar hosted a family vacation in Destin, Florida, where nearly the siblings showed up. Noticeably missing were Jill and Jinger Duggar.\"]}, {\"id\": 3, \"quotes\": [\"a text was issued from Jim Bob in the family chat that threatened to disinherit anyone who spoke out against him following Jill\u2019s book release\"]}, {\"id\": 4, \"quotes\": [\"Despite not seeing many gatherings since Counting On was canceled three years ago, Duggar family nights appear to be back.\"]}, {\"id\": 5, \"quotes\": [\"Interestingly, Joy-Anna Duggar was part of Jill Duggar\u2019s buddy team growing up.\", \"Joy-Anna has been working in overdrive to show the family events but also making it clear that \u201cnot everyone\u201d could attend or were present.\"]}, {\"id\": 6, \"quotes\": [\"Jill knew the book could cost her relationships, and it looks like it added some strained ones to the list, too.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2588,
+ "output_tokens": 1058,
+ "cost_usd": 0.020928000000000002,
+ "seconds": 9.706889390945435
+}

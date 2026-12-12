@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Kanye West has settled a lawsuit with a paparazzi photographer he assaulted\", \"in July 2013 at Los Angeles International Airport\"]}, {\"id\": 2, \"quotes\": [\"West pleaded no contest last year to a misdemeanor count of battery over the scuffle.\", \"A judge sentenced him to two years' probation, as well as anger management sessions and community service.\"]}, {\"id\": 3, \"quotes\": [\"saying that West had interfered with the photographer's rights to pursue a lawful occupation\"]}, {\"id\": 4, \"quotes\": [\"The case had been set for trial next week\", \"Ramos' side had filed a dismissal\"]}, {\"id\": 5, \"quotes\": [\"one important aspect of it was an apology by Kanye West to our client, Daniel Ramos.\", \"Her statement included a picture of West and Ramos shaking hands\"]}, {\"id\": 6, \"quotes\": [\"West was accused of assaulting a man at a Beverly Hills chiropractor's office\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2327,
+ "output_tokens": 1215,
+ "cost_usd": 0.0010727,
+ "seconds": 6.962610960006714
+}

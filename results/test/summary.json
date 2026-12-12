@@ -1,0 +1,732 @@
+{
+ "summaries": 200,
+ "sources": 100,
+ "claims": 1092,
+ "unsupported": 71,
+ "systems": [
+  {
+   "system": "flag nothing",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.0,
+   "precision_ci": [
+    0.0,
+    0.0
+   ],
+   "recall": 0.0,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "f1": 0.0,
+   "f1_ci": [
+    0.0,
+    0.0
+   ],
+   "balanced_accuracy": 0.5,
+   "balanced_accuracy_ci": [
+    0.5,
+    0.5
+   ],
+   "review_share": 0.0,
+   "review_share_ci": [
+    0.0,
+    0.0
+   ],
+   "tp": 0,
+   "fp": 0,
+   "fn": 71,
+   "tn": 1021,
+   "cost_usd": 0.0,
+   "cost_per_100": 0.0,
+   "flag_reasons": {},
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     0,
+     36
+    ],
+    "Evident Conflict": [
+     0,
+     24
+    ],
+    "Subtle Baseless Info": [
+     0,
+     8
+    ],
+    "Subtle Conflict": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "system": "random",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.0691350893906649,
+   "recall": 0.06830985915492957,
+   "f1": 0.06834575184418842,
+   "balanced_accuracy": 0.5022254486763874,
+   "review_share": 0.06414835164835164,
+   "cost_usd": 0.0,
+   "cost_per_100": 0.0
+  },
+  {
+   "system": "flag everything",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.06501831501831502,
+   "precision_ci": [
+    0.05128205128205128,
+    0.07966260543580131
+   ],
+   "recall": 1.0,
+   "recall_ci": [
+    1.0,
+    1.0
+   ],
+   "f1": 0.12209802235597593,
+   "f1_ci": [
+    0.09756097560975609,
+    0.14756944444444442
+   ],
+   "balanced_accuracy": 0.5,
+   "balanced_accuracy_ci": [
+    0.5,
+    0.5
+   ],
+   "review_share": 1.0,
+   "review_share_ci": [
+    1.0,
+    1.0
+   ],
+   "tp": 71,
+   "fp": 1021,
+   "fn": 0,
+   "tn": 0,
+   "cost_usd": 0.0,
+   "cost_per_100": 0.0,
+   "flag_reasons": {},
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     36,
+     36
+    ],
+    "Evident Conflict": [
+     24,
+     24
+    ],
+    "Subtle Baseless Info": [
+     8,
+     8
+    ],
+    "Subtle Conflict": [
+     5,
+     5
+    ]
+   }
+  },
+  {
+   "system": "lexical",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.17370892018779344,
+   "precision_ci": [
+    0.12735849056603774,
+    0.225531914893617
+   ],
+   "recall": 0.5211267605633803,
+   "recall_ci": [
+    0.3978494623655914,
+    0.6419753086419753
+   ],
+   "f1": 0.2605633802816901,
+   "f1_ci": [
+    0.19834710743801653,
+    0.32764505119453924
+   ],
+   "balanced_accuracy": 0.6743733704873709,
+   "balanced_accuracy_ci": [
+    0.6135335917312662,
+    0.7320170364917447
+   ],
+   "review_share": 0.19505494505494506,
+   "review_share_ci": [
+    0.15958451369216242,
+    0.23422562141491396
+   ],
+   "tp": 37,
+   "fp": 176,
+   "fn": 34,
+   "tn": 845,
+   "cost_usd": 0.0,
+   "cost_per_100": 0.0,
+   "flag_reasons": {
+    "no passage scored above the threshold": 213
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     24,
+     36
+    ],
+    "Evident Conflict": [
+     10,
+     24
+    ],
+    "Subtle Baseless Info": [
+     3,
+     8
+    ],
+    "Subtle Conflict": [
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "system": "embedding",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.1111111111111111,
+   "precision_ci": [
+    0.06565656565656566,
+    0.15819209039548024
+   ],
+   "recall": 0.28169014084507044,
+   "recall_ci": [
+    0.17333333333333334,
+    0.3880597014925373
+   ],
+   "f1": 0.1593625498007968,
+   "f1_ci": [
+    0.09649122807017545,
+    0.22134387351778656
+   ],
+   "balanced_accuracy": 0.5624905160640631,
+   "balanced_accuracy_ci": [
+    0.5060008293347551,
+    0.6173830035659061
+   ],
+   "review_share": 0.16483516483516483,
+   "review_share_ci": [
+    0.13770180436847104,
+    0.19346049046321526
+   ],
+   "tp": 20,
+   "fp": 160,
+   "fn": 51,
+   "tn": 861,
+   "cost_usd": 0.0,
+   "cost_per_100": 0.0,
+   "flag_reasons": {
+    "no passage scored above the threshold": 180
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     13,
+     36
+    ],
+    "Evident Conflict": [
+     4,
+     24
+    ],
+    "Subtle Baseless Info": [
+     2,
+     8
+    ],
+    "Subtle Conflict": [
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "system": "nli",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.1325581395348837,
+   "precision_ci": [
+    0.10268948655256724,
+    0.1650943396226415
+   ],
+   "recall": 0.8028169014084507,
+   "recall_ci": [
+    0.7014925373134329,
+    0.8939393939393939
+   ],
+   "f1": 0.2275449101796407,
+   "f1_ci": [
+    0.18074656188605107,
+    0.2752293577981651
+   ],
+   "balanced_accuracy": 0.7187443958560373,
+   "balanced_accuracy_ci": [
+    0.6681013231708129,
+    0.7658428390367553
+   ],
+   "review_share": 0.39377289377289376,
+   "review_share_ci": [
+    0.35517568850902187,
+    0.4329608938547486
+   ],
+   "tp": 57,
+   "fp": 373,
+   "fn": 14,
+   "tn": 648,
+   "cost_usd": 0.0,
+   "cost_per_100": 0.0,
+   "flag_reasons": {
+    "no passage scored above the threshold": 430
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     33,
+     36
+    ],
+    "Evident Conflict": [
+     16,
+     24
+    ],
+    "Subtle Baseless Info": [
+     7,
+     8
+    ],
+    "Subtle Conflict": [
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "system": "haiku",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.26635514018691586,
+   "precision_ci": [
+    0.21195652173913043,
+    0.32160804020100503
+   ],
+   "recall": 0.8028169014084507,
+   "recall_ci": [
+    0.6911764705882353,
+    0.8987341772151899
+   ],
+   "f1": 0.3999999999999999,
+   "f1_ci": [
+    0.33015873015873015,
+    0.46687697160883274
+   ],
+   "balanced_accuracy": 0.8245230442399747,
+   "balanced_accuracy_ci": [
+    0.7674096819439706,
+    0.8731525423728814
+   ],
+   "review_share": 0.19597069597069597,
+   "review_share_ci": [
+    0.1679920477137177,
+    0.2258364312267658
+   ],
+   "tp": 57,
+   "fp": 157,
+   "fn": 14,
+   "tn": 864,
+   "cost_usd": 0.2351096,
+   "cost_per_100": 0.021530183150183152,
+   "flag_reasons": {
+    "no supporting quote": 201,
+    "the model's quote is not in the source": 13
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     32,
+     36
+    ],
+    "Evident Conflict": [
+     21,
+     24
+    ],
+    "Subtle Baseless Info": [
+     4,
+     8
+    ],
+    "Subtle Conflict": [
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "system": "sonnet",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.29949238578680204,
+   "precision_ci": [
+    0.24539877300613497,
+    0.3551912568306011
+   ],
+   "recall": 0.8309859154929577,
+   "recall_ci": [
+    0.7368421052631579,
+    0.9166666666666666
+   ],
+   "f1": 0.44029850746268656,
+   "f1_ci": [
+    0.37272727272727274,
+    0.5041322314049587
+   ],
+   "balanced_accuracy": 0.8479121546122967,
+   "balanced_accuracy_ci": [
+    0.7995562130177515,
+    0.891048579483843
+   ],
+   "review_share": 0.1804029304029304,
+   "review_share_ci": [
+    0.14903403863845446,
+    0.21291448516579406
+   ],
+   "tp": 59,
+   "fp": 138,
+   "fn": 12,
+   "tn": 883,
+   "cost_usd": 3.4380493,
+   "cost_per_100": 0.3148396794871795,
+   "flag_reasons": {
+    "no supporting quote": 182,
+    "the model's reply could not be read": 13,
+    "the model's quote is not in the source": 2
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     33,
+     36
+    ],
+    "Evident Conflict": [
+     20,
+     24
+    ],
+    "Subtle Baseless Info": [
+     5,
+     8
+    ],
+    "Subtle Conflict": [
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "system": "haiku + number rule",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.2638888888888889,
+   "precision_ci": [
+    0.20982142857142858,
+    0.31840796019900497
+   ],
+   "recall": 0.8028169014084507,
+   "recall_ci": [
+    0.6911764705882353,
+    0.8987341772151899
+   ],
+   "f1": 0.397212543554007,
+   "f1_ci": [
+    0.32699619771863114,
+    0.4638783269961977
+   ],
+   "balanced_accuracy": 0.8235436123104938,
+   "balanced_accuracy_ci": [
+    0.7663861404905417,
+    0.8715639487319335
+   ],
+   "review_share": 0.1978021978021978,
+   "review_share_ci": [
+    0.16945812807881774,
+    0.22764976958525346
+   ],
+   "tp": 57,
+   "fp": 159,
+   "fn": 14,
+   "tn": 862,
+   "cost_usd": 0.2351096,
+   "cost_per_100": 0.021530183150183152,
+   "flag_reasons": {
+    "no supporting quote": 201,
+    "the model's quote is not in the source": 13,
+    "number not in the source": 2
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     32,
+     36
+    ],
+    "Evident Conflict": [
+     21,
+     24
+    ],
+    "Subtle Baseless Info": [
+     4,
+     8
+    ],
+    "Subtle Conflict": [
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "system": "haiku, then sonnet",
+   "claims": 1092,
+   "unsupported": 71,
+   "precision": 0.3275862068965517,
+   "precision_ci": [
+    0.26595744680851063,
+    0.39285714285714285
+   ],
+   "recall": 0.8028169014084507,
+   "recall_ci": [
+    0.6923076923076923,
+    0.9
+   ],
+   "f1": 0.4653061224489795,
+   "f1_ci": [
+    0.39080459770114945,
+    0.535885167464115
+   ],
+   "balanced_accuracy": 0.8441116828295927,
+   "balanced_accuracy_ci": [
+    0.7902680178872177,
+    0.8930066216891555
+   ],
+   "review_share": 0.15934065934065933,
+   "review_share_ci": [
+    0.1294559099437148,
+    0.19261213720316622
+   ],
+   "tp": 57,
+   "fp": 117,
+   "fn": 14,
+   "tn": 904,
+   "cost_usd": 2.3683056000000002,
+   "cost_per_100": 0.21687780219780223,
+   "flag_reasons": {
+    "no supporting quote": 167,
+    "the model's reply could not be read": 6,
+    "the model's quote is not in the source": 1
+   },
+   "recall_by_kind": {
+    "Evident Baseless Info": [
+     33,
+     36
+    ],
+    "Evident Conflict": [
+     20,
+     24
+    ],
+    "Subtle Baseless Info": [
+     4,
+     8
+    ],
+    "Subtle Conflict": [
+     2,
+     5
+    ]
+   }
+  }
+ ],
+ "best_model_vs_best_local": {
+  "a": "haiku, then sonnet",
+  "b": "lexical",
+  "f1": {
+   "difference": 0.20474274216728938,
+   "ci": [
+    0.13107822410147993,
+    0.2825872284397629
+   ]
+  },
+  "balanced_accuracy": {
+   "difference": 0.1697383123422218,
+   "ci": [
+    0.10516750469497782,
+    0.23556786050895384
+   ]
+  },
+  "recall": {
+   "difference": 0.2816901408450705,
+   "ci": [
+    0.1515151515151515,
+    0.410958904109589
+   ]
+  },
+  "precision": {
+   "difference": 0.15387728670875828,
+   "ci": [
+    0.0956188814577881,
+    0.2166840907693254
+   ]
+  },
+  "review_share": {
+   "difference": -0.035714285714285726,
+   "ci": [
+    -0.07364341085271317,
+    0.0008417508417508379
+   ]
+  }
+ },
+ "sonnet_vs_haiku": {
+  "a": "sonnet",
+  "b": "haiku",
+  "f1": {
+   "difference": 0.04029850746268665,
+   "ci": [
+    -0.004372453542681176,
+    0.08616636528028937
+   ]
+  },
+  "balanced_accuracy": {
+   "difference": 0.023389110372322053,
+   "ci": [
+    -0.014435657169587945,
+    0.06394369586140525
+   ]
+  },
+  "recall": {
+   "difference": 0.028169014084507005,
+   "ci": [
+    -0.04761904761904767,
+    0.11111111111111105
+   ]
+  },
+  "precision": {
+   "difference": 0.03313724559988618,
+   "ci": [
+    -0.0027874564459930418,
+    0.07086391869000566
+   ]
+  },
+  "review_share": {
+   "difference": -0.015567765567765568,
+   "ci": [
+    -0.03868471953578337,
+    0.010462074978204006
+   ]
+  }
+ },
+ "number_rule_vs_haiku": {
+  "a": "haiku + number rule",
+  "b": "haiku",
+  "f1": {
+   "difference": -0.0027874564459929307,
+   "ci": [
+    -0.0070536492261731865,
+    0.0
+   ]
+  },
+  "balanced_accuracy": {
+   "difference": -0.0009794319294809117,
+   "ci": [
+    -0.0024801587301587213,
+    0.0
+   ]
+  },
+  "recall": {
+   "difference": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "precision": {
+   "difference": -0.002466251298026967,
+   "ci": [
+    -0.006326201978375912,
+    0.0
+   ]
+  },
+  "review_share": {
+   "difference": 0.001831501831501825,
+   "ci": [
+    0.0,
+    0.004616805170821803
+   ]
+  }
+ },
+ "cascade_vs_sonnet": {
+  "a": "haiku, then sonnet",
+  "b": "sonnet",
+  "f1": {
+   "difference": 0.025007614986292948,
+   "ci": [
+    0.007312267939683259,
+    0.04541062801932383
+   ]
+  },
+  "balanced_accuracy": {
+   "difference": -0.00380047178270404,
+   "ci": [
+    -0.031515919977458395,
+    0.011386138613861396
+   ]
+  },
+  "recall": {
+   "difference": -0.028169014084507005,
+   "ci": [
+    -0.09375,
+    0.0
+   ]
+  },
+  "precision": {
+   "difference": 0.028093821109749673,
+   "ci": [
+    0.012784018705840505,
+    0.04899521531100476
+   ]
+  },
+  "review_share": {
+   "difference": -0.02106227106227107,
+   "ci": [
+    -0.03740157480314962,
+    -0.008928571428571425
+   ]
+  }
+ },
+ "cascade_vs_haiku": {
+  "a": "haiku, then sonnet",
+  "b": "haiku",
+  "f1": {
+   "difference": 0.0653061224489796,
+   "ci": [
+    0.021740905009387523,
+    0.11308396464646459
+   ]
+  },
+  "balanced_accuracy": {
+   "difference": 0.019588638589618013,
+   "ci": [
+    -0.011007423117709525,
+    0.0505050505050505
+   ]
+  },
+  "recall": {
+   "difference": 0.0,
+   "ci": [
+    -0.05714285714285705,
+    0.05633802816901412
+   ]
+  },
+  "precision": {
+   "difference": 0.06123106670963585,
+   "ci": [
+    0.023181718303669496,
+    0.10344112769485903
+   ]
+  },
+  "review_share": {
+   "difference": -0.03663003663003664,
+   "ci": [
+    -0.054721977052074156,
+    -0.01688555347091933
+   ]
+  }
+ },
+ "model_cost_usd": 3.6731589
+}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Bowie Jane accidentally won Head of Household for Week 10\"]}, {\"id\": 2, \"quotes\": [\"Bowie Jane said she tried to throw the HOH Competition.\"]}, {\"id\": 3, \"quotes\": [\"Bowie Jane went with Felicia and Cirie Fields as her nominees.\"]}, {\"id\": 4, \"quotes\": [\"houseguests began pitching backdoor plans to Bowie Jane.\"]}, {\"id\": 5, \"quotes\": [\"the six players took part in OTEV.\", \"Jag won the Power of Veto.\"]}, {\"id\": 6, \"quotes\": [\"Bowie Jane then named Cameron as the replacement nominee.\", \"Cameron will be unanimously voted out at the October 12 Eviction Ceremony.\"]}, {\"id\": 7, \"quotes\": [\"Several houseguests have badly treated Cameron, including Bowie Jane.\", \"She lied to him even though she intended to put him on the block.\"]}, {\"id\": 8, \"quotes\": [\"Unless something drastic changes the group\u2019s mindset, the final eight houseguests are set.\", \"Rumors indicate that the next HOH Competition will be an Endurance Challenge\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2593,
- "output_tokens": 1148,
- "cost_usd": 0.0010923999999999999,
- "seconds": 7.781617879867554
-}

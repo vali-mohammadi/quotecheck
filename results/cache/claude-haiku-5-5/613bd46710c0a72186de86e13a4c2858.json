@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"driving underneath a highway overpass in Bonney Lake, a Seattle suburb\"]}, {\"id\": 2, \"quotes\": [\"Concrete from a construction project crashed onto the family's car, killing Josh and Vanessa Ellis and their 8-month-old son\"]}, {\"id\": 3, \"quotes\": [\"It took nine hours Monday for crews to remove enough debris to discover the death toll\"]}, {\"id\": 4, \"quotes\": [\"came loose and fell onto the roadway\"]}, {\"id\": 5, \"problem\": \"the source describes them as passionate but never as loving; 'loving' appears only in a phrase about Jesus's arms\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Lead Pastor James Ludlow said his church was reeling.\"]}, {\"id\": 7, \"quotes\": [\"Neighbors recounted a violent collapse.\", \"It was a metal sound and a very heavy sound\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2434,
+ "output_tokens": 1678,
+ "cost_usd": 0.0013256000000000001,
+ "seconds": 10.432779788970947
+}

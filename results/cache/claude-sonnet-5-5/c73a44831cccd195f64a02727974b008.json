@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"It was like a scene out of \\\"Make Way for Ducklings\\\" on Tuesday on a rainy street in Washington.\", \"Abdallah reports the ducklings and their mom had crossed heavily trafficked street, and some restaurant patrons stopped on the sidewalk to corral them.\"]},\n{\"id\": 2, \"quotes\": [\"some restaurant patrons stopped on the sidewalk to corral them. A man gave up his umbrella for the cause\", \"pedestrians stopped cars on L street for them to safely cross the road\"]},\n{\"id\": 3, \"quotes\": [\"The mother duck followed the umbrella while pedestrians stopped cars on L street for them to safely cross the road.\"]},\n{\"id\": 4, \"quotes\": [\"(Yes, baby ducks warrant two national news stories.)\", \"The Washington Post reports the pedestrians took the bird family to \\\"a more enclosed grassy area\\\" at 16th and L streets NW.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1893,
+ "output_tokens": 337,
+ "cost_usd": 0.010938,
+ "seconds": 4.680514097213745
+}

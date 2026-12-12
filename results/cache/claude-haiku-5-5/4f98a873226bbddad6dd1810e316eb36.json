@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Chris Copeland of the Indiana Pacers was stabbed after leaving a trendy New York nightclub early Wednesday\", \"The suspect, who the spokesperson said never entered 1OAK, stabbed Copeland and Saltara in front of Fulton Houses\"]}, {\"id\": 2, \"quotes\": [\"Antic and Sefolosha interfered with officers trying to establish a crime scene\", \"were arrested on charges of obstructing governmental administration and disorderly conduct, she said\"]}, {\"id\": 3, \"problem\": \"the source says the suspect stabbed Copeland and one other woman, not two other women, and does not say he fled; the driver detained him\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"A male and two females were taken to area hospitals\", \"A knife was recovered, a suspect was arrested\"]}, {\"id\": 5, \"quotes\": [\"The Hawks were not involved in the stabbing incident\", \"Antic and Sefolosha interfered with officers trying to establish a crime scene\"]}, {\"id\": 6, \"problem\": \"the source says the NBA and the Hawks front office are looking into the incident, not the Pacers; the Pacers only say they are gathering information\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3708,
+ "output_tokens": 1744,
+ "cost_usd": 0.0016134,
+ "seconds": 8.287572860717773
+}

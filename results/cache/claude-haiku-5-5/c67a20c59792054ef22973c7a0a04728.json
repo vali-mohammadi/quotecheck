@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Late one night on Facebook, a girl with cystic fibrosis messaged a boy with cystic fibrosis\", \"The girl, Katie Donovan, read that the boy, Dalton Prager, was very sick.\"]}, {\"id\": 2, \"quotes\": [\"They realized they were falling in love.\", \"Katie listened to her heart, even if it might hurt her lungs.\"]}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": []}, {\"id\": 5, \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Their health quickly deteriorated, and within months, the new husband and wife went on oxygen full time.\"]}, {\"id\": 7, \"quotes\": []}, {\"id\": 8, \"quotes\": []}, {\"id\": 9, \"quotes\": []}, {\"id\": 10, \"quotes\": [\"The month after Dalton's surgery, UPMC discharged Katie\", \"When she had serious trouble breathing three days later she tried to get back into the hospital, but  UPMC informed her she'd used up her supply of Medicare days and wouldn't accept her.\"]}, {\"id\": 11, \"quotes\": [\"When she had serious trouble breathing three days later\", \"She was admitted to the University of Kentucky Hospital, where she was cared for by Anstead, her beloved pulmonologist.\"]}, {\"id\": 12, \"quotes\": [\"UPMC informed her she'd used up her supply of Medicare days and wouldn't accept her.\", \"So Katie relied on Medicaid, public insurance that was supplied by her home state of Kentucky.\"]}, {\"id\": 13, \"quotes\": []}, {\"id\": 14, \"quotes\": []}, {\"id\": 15, \"quotes\": [\"arranged for a caseworker to call Katie at the hospital\", \"CMS is reaching out to the state agency to find a solution\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 4749,
- "output_tokens": 3731,
- "cost_usd": 0.0028151,
- "seconds": 16.815227031707764
-}

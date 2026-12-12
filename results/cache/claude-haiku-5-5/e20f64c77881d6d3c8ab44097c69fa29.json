@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It was like a scene out of \\\"Make Way for Ducklings\\\" on Tuesday on a rainy street in Washington.\", \"they happened on a brood of baby ducks causing a stir\", \"the ducklings and their mom had crossed heavily trafficked street\"]}, {\"id\": 2, \"quotes\": [\"some restaurant patrons stopped on the sidewalk to corral them\", \"A man gave up his umbrella for the cause\"]}, {\"id\": 3, \"problem\": \"the source credits pedestrians, not motorists, with stopping traffic and guiding the family to safety\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"The Washington Post reports the pedestrians took the bird family\", \"(Yes, baby ducks warrant two national news stories.)\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1917,
+ "output_tokens": 895,
+ "cost_usd": 0.0008307,
+ "seconds": 5.60172700881958
+}

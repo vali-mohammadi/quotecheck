@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It's a sentiment shared by the Turkish government, which denies that a genocide took place\", \"There are several reasons why Turkey maintains its position on the issue.\"]}, {\"id\": 2, \"problem\": \"the source does not say the ruling party avoids the term to protect relations with neighboring countries; the only relations concern is Obama's wariness about Turkey\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not say Turks are unaware of the topic or uncomfortable with it; it describes them as proud of their past\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4737,
+ "output_tokens": 1284,
+ "cost_usd": 0.0015891999999999998,
+ "seconds": 7.329176902770996
+}

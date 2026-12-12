@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"seeking the help of architects and designers the world over to secure its future\", \"make the island self-sustainable\"]}, {\"id\": 2, \"problem\": \"the source says just under 270 people, not just over; this conflicts with the source\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"With the help of the Royal Institute of British Architects (RIBA), the UK overseas territory is holding an international competition\", \"identify cost-effective and practical solutions to improve the energy efficiency (through renewable energy sources) of properties\"]}, {\"id\": 4, \"quotes\": [\"Interested architects have until mid-June to submit their initial ideas.\", \"The winner is penciled in to be announced in June 2016.\"]}, {\"id\": 5, \"quotes\": [\"identify cost-effective and practical solutions to improve the energy efficiency (through renewable energy sources) of properties\", \"as well as modernizing ... government structures.\"]}, {\"id\": 6, \"quotes\": [\"There are limitations on the amount of cargo that can be trans-shipped\", \"how can we get the material ashore\"]}, {\"id\": 7, \"problem\": \"the source does not say the competition is an opportunity to showcase skills; this framing is added\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3295,
+ "output_tokens": 1286,
+ "cost_usd": 0.0013018,
+ "seconds": 7.52069091796875
+}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\", \"securing another income stream for her.\"]}, {\"id\": 2, \"problem\": \"the source does not call Jim Bob's conduct controversial or describe any misdeeds; it only says she seems content in her dad's good graces\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not give a reason for the siblings' silence, so 'fear of being disowned' is added\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2370,
- "output_tokens": 1160,
- "cost_usd": 0.0010538000000000001,
- "seconds": 7.529342889785767
-}

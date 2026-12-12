@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Following the cancelation of Counting On three years ago, the stars of the show had to find other ways to make money.\"]}, {\"id\": 4, \"quotes\": [\"On her Instagram page, Joy-Anna Duggar revealed she would have her own place to link all her favorite things.\", \"you can now find links to them all in one place on @shop.ltk.\"]}, {\"id\": 5, \"quotes\": [\"After Jill Duggar\u2019s bombshell memoir release\", \"Joy-Anna Duggar\u2019s loyalties lie with Jim Bob Duggar.\", \"Joy-Anna seems content to be in her dad\u2019s good graces.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2364,
- "output_tokens": 1598,
- "cost_usd": 0.0012716,
- "seconds": 8.324381113052368
-}

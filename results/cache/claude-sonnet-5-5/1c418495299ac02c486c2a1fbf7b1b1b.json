@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Lakhvi was charged in Pakistan in 2009, accused of masterminding the November 2008 terror attacks that left more than 160 people dead in Mumbai\", \"But an anti-terrorism court granted Lakhvi bail last year, a decision the Pakistani government said it would challenge.\"]},\n{\"id\": 2, \"quotes\": [\"India, Pakistan's neighbor and rival, condemned Lakhvi's bail release on Friday.\", \"that this has reinforced the perception that Pakistan has a dual policy on dealing with terrorists\"]},\n{\"id\": 3, \"quotes\": [\"It would not be proper to cast aspersions on Pakistan's commitment to countering terrorism\", \"The Foreign Office also blamed what it said was India's delay in cooperating in the case, saying it \\\"weakened the prosecution.\\\"\"]},\n{\"id\": 4, \"problem\": \"the source says he faces trial but not that he is a fugitive; he was released from jail on bail, so 'fugitive' conflicts with the source\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2421,
+ "output_tokens": 366,
+ "cost_usd": 0.013340000000000001,
+ "seconds": 9.506844997406006
+}

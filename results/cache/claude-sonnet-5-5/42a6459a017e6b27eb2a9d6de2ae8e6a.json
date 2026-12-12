@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"According to Texas Governor Greg Abbott, he has bussed nearly 60,000 migrants out of border cities that are overwhelmed with the migrants who cross the border.\", \"According to these numbers, Governor Abbott has bussed over 58,900 migrants to sanctuary cities.\"]},\n{\"id\": 2, \"quotes\": [\"Over 12,500 migrants to Washington, D.C. since April 2022\", \"Over 21,100 migrants to New York City since August 2022\", \"Over 16,500 migrants to Chicago since August 2022\", \"Over 3,200 migrants to Philadelphia since November 2022\", \"Over 4,600 migrants to Denver since May 18\", \"Over 1,000 migrants to Los Angeles since June 14\"]},\n{\"id\": 3, \"quotes\": [\"At the end of September, Governor Abbott called for a third special session in October for Texas lawmakers.\", \"I added additional border wall funding to the agenda for Special Session #3\"]},\n{\"id\": 4, \"quotes\": [\"Despite the increase in migrants and fentanyl crossing the southern border, U.S. Congress has done very little.\"]},\n{\"id\": 5, \"quotes\": [\"Then President Joe Biden and Vice President Kamala Harris are trying to work internationally to support Latin American countries to reduce the number of migrants arriving.\"]},\n{\"id\": 6, \"problem\": \"the source only poses this as a question to readers and gives no view on whether Texas will reach 100,000\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2304,
+ "output_tokens": 517,
+ "cost_usd": 0.014381999999999999,
+ "seconds": 5.242238998413086
+}

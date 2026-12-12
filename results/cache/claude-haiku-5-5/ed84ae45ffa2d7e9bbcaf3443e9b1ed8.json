@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"One hundred and forty-seven victims. Many more families affected.\", \"killed 142 students, three security officers and two university security personnel\"]}, {\"id\": 2, \"quotes\": [\"Using the hashtag #147notjustanumber\", \"Kenyans tweeted pictures of the victims in happier times\"]}, {\"id\": 3, \"problem\": \"the source says one of the attackers, not the perpetrator, was identified as the son of a government official; the statement implies a single perpetrator\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2088,
+ "output_tokens": 713,
+ "cost_usd": 0.0007739000000000001,
+ "seconds": 8.143566846847534
+}

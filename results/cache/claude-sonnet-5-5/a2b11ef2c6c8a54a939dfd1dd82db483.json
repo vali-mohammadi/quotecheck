@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The people of Nepal are still trying to recover from two major earthquakes and a mudslide.\"]}, {\"id\": 2, \"quotes\": [\"We have vetted a list of organizations working in Nepal that have created specific funds for relief efforts, including:.\"]}, {\"id\": 3, \"quotes\": [\"-- Nepal Red Cross Society. -- ActionAid USA.\", \"-- AmeriCares. -- CARE.\", \"-- Save the Children.\", \"-- UNICEF.\", \"-- World Vision.\"]}, {\"id\": 4, \"quotes\": [\"Each day is a struggle in many parts of of the country, but there is something you can do to make an impact.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2054,
+ "output_tokens": 239,
+ "cost_usd": 0.010602,
+ "seconds": 4.538546800613403
+}

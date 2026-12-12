@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Friday night, the Tigers stuck to that old-school football script to upend the Amory Panthers 14-10 in a huge Region 1-4A matchup of unbeaten.\", \"the four-point win secured the first region (division for you old-schoolers) championship since 2007.\"], \"problem\": \"\"}, {\"id\": 2, \"quotes\": [\"But if you\u2019re looking for an old-school run game backed by a very stingy defense, you\u2019re definitely at the right place.\", \"we took it to them by running the football and playing good solid defense. That\u2019s how we win games.\u201d\"], \"problem\": \"\"}, {\"id\": 3, \"quotes\": [\"The Tigers improved to 9-0 on the season\", \"The Tigers will be a No. 1 seed in the upcoming Class 4A football playoffs.\"], \"problem\": \"\"}, {\"id\": 4, \"quotes\": [\"they\u2019ll focus on locking up an undefeated regular season, and the only thing standing in the way of that is New Albany.\", \"The Tigers will hit the road to face the Bulldogs on Thursday night.\"], \"problem\": \"\"}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2280,
+ "output_tokens": 368,
+ "cost_usd": 0.012796,
+ "seconds": 7.433211088180542
+}

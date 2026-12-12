@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Leave it to Google to make April Fools' Day into throwback fun by combining Google Maps with Pac-Man.\", \"rolling out the Pac-Man game Tuesday\"]}, {\"id\": 2, \"quotes\": [\"Simply pull up Google Maps on your desktop browser, click on the Pac-Man icon on the lower left, and your map suddenly becomes a Pac-Man course.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1760,
+ "output_tokens": 155,
+ "cost_usd": 0.0004293,
+ "seconds": 2.6745049953460693
+}

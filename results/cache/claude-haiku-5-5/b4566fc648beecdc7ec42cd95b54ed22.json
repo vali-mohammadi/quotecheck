@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Miracles do happen, though, and not just in Hollywood.\", \"must rely on ingenuity, resourcefulness and luck\"]}, {\"id\": 2, \"quotes\": [\"Louis Jordan says that he set off on his 35-foot sailboat from South Carolina in late January.\", \"crew members on a German-flagged container ship, the Houston Express, spotted Jordan about 200 miles off the North Carolina coast\"]}, {\"id\": 3, \"quotes\": [\"He bought time by rationing water\", \"he used laundry to trap and scoop up fish\"]}, {\"id\": 4, \"problem\": \"the source says Alvarenga ate sea turtles, not raw birds; the raw birds were what his partner refused to eat\", \"quotes\": []}, {\"id\": 5, \"problem\": \"the source does not say he survived by catching food from the sea\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Then, their boat's engine died without warning.\", \"Some 26 days after and nearly 600 miles away from where the journey began\"]}, {\"id\": 7, \"quotes\": [\"Vazquez ate raw fish and drank rainwater\"]}, {\"id\": 8, \"quotes\": [\"\\\"I was saved by holding onto the roof,\\\"\", \"floating more than nine miles (15 kilometers) out to sea\"]}, {\"id\": 9, \"quotes\": [\"He was waving a self-made red flag.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4676,
+ "output_tokens": 1626,
+ "cost_usd": 0.001748,
+ "seconds": 7.7932209968566895
+}

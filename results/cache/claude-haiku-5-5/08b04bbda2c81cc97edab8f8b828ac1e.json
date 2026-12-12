@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the Italian government announced the end of \\\"Mare Nostrum\\\"\"]}, {\"id\": 2, \"quotes\": [\"the Italian Navy and Coastguard had rescued an estimated 100,000 people\", \"But it proved expensive and politically contentious\"]}, {\"id\": 3, \"quotes\": [\"was replaced by the more modest \\\"Operation Triton,\\\" under the auspices of the European Union's border agency, Frontex\"]}, {\"id\": 4, \"quotes\": [\"Triton has about one-third of the funding of Mare Nostrum, with just six ships and patrol boats\", \"It was designed as a policing rather than a humanitarian mission.\"]}, {\"id\": 5, \"problem\": \"the source names only Britain as a non-contributor and gives its argument; it does not say many countries stay out or cite this concern\", \"quotes\": []}, {\"id\": 6, \"problem\": \"the source says 'about 11,000', not 'over 11,000'\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"After the latest sinking, the European Commission called an urgent meeting\", \"Italy has also led calls for an international peacekeeping issue to help restore stability in Libya\"]}, {\"id\": 8, \"quotes\": [\"the reality is stark and our actions must therefore be bold\", \"We need to save human lives all together, as all together we need to protect our borders and to fight the trafficking of human beings.\"]}, {\"id\": 9, \"quotes\": [\"progress toward a Europe-wide approach on migration is painfully slow\", \"member states are in no hurry to grapple with such a politically explosive and costly subject\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3908,
+ "output_tokens": 2123,
+ "cost_usd": 0.0018429,
+ "seconds": 10.144448041915894
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The Bold and the Beautiful (B&B) spoilers for the week of October 23 tease that Katie Logan (Heather Tom) learns about Eric Forrester's (John McCook) health crisis.\"]}, {\"id\": 2, \"quotes\": [\"Donna Logan (Jennifer Gareis) tells her sister about Eric's struggles and asks her to keep it a secret until after the fashion show.\"]}, {\"id\": 3, \"quotes\": [\"Katie encourages Eric to tell Ridge Forrester (Thorsten Kaye) about his health decline.\"]}, {\"id\": 4, \"quotes\": [\"Katie agrees to keep Eric's secret, but only until the fashion show. She promises to do everything possible to make Eric's line a hit.\"]}, {\"id\": 5, \"quotes\": [\"B&B fans, will Katie keep Eric's secret? Will Eric have a health crisis at the fashion show?\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2271,
+ "output_tokens": 329,
+ "cost_usd": 0.01237,
+ "seconds": 8.925668001174927
+}

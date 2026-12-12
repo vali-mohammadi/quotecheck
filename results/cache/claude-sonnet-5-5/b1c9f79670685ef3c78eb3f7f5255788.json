@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source only asks whether Texas will bus 100,000 migrants by year end; it does not state any plans to do so or that 100,000 more would be bused\", \"quotes\": []},\n{\"id\": 2, \"quotes\": [\"Despite the increase in migrants and fentanyl crossing the southern border, U.S. Congress has done very little.\", \"Texas has stepped up as the only state in U.S. history to build our own border wall.\", \"Texas will use every tool and strategy at our disposal to respond to Biden\u2019s border crisis \u2013 including building our own border wall.\"]},\n{\"id\": 3, \"problem\": \"the source says nothing about the effectiveness or legality of these measures being questionable or contentious\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2172,
+ "output_tokens": 247,
+ "cost_usd": 0.011154,
+ "seconds": 3.9121170043945312
+}

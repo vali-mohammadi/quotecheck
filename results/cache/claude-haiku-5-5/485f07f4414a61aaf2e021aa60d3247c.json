@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Joy-Anna Duggar jumps on new income stream\", \"she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2334,
- "output_tokens": 1493,
- "cost_usd": 0.0012131,
- "seconds": 8.146797180175781
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Miracles do happen, though, and not just in Hollywood.\", \"but instead must rely on ingenuity, resourcefulness and luck.\"]},\n{\"id\": 2, \"quotes\": [\"Louis Jordan says that he set off on his 35-foot sailboat from South Carolina in late January.\", \"crew members on a German-flagged container ship, the Houston Express, spotted Jordan about 200 miles off the North Carolina coast on Thursday.\"]},\n{\"id\": 3, \"quotes\": [\"He bought time by rationing water, then collecting fresh water in a bucket.\", \"Jordan says he used laundry to trap and scoop up fish.\"]},\n{\"id\": 4, \"problem\": \"the source says Alvarenga's partner refused to eat raw birds, not that Alvarenga ate them; Alvarenga is said to have eaten sea turtles\", \"quotes\": []},\n{\"id\": 5, \"problem\": \"the source does not say Ingraham survived on what he caught from the sea; it gives no account of how he got food\", \"quotes\": []},\n{\"id\": 6, \"quotes\": [\"In February 2012, two friends asked 18-year-old Adrian Vasquez\", \"Then, their boat's engine died without warning.\", \"Some 26 days after and nearly 600 miles away from where the journey began\"]},\n{\"id\": 7, \"quotes\": [\"Vazquez ate raw fish and drank rainwater as currents swept his boat\"]},\n{\"id\": 8, \"quotes\": [\"I was saved by holding onto the roof\", \"His home was one of the tens of thousands destroyed by the the huge, powerful tsunami wave.\", \"debris floating more than nine miles (15 kilometers) out to sea\"]},\n{\"id\": 9, \"quotes\": [\"He was waving a self-made red flag.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 4654,
+ "output_tokens": 1687,
+ "cost_usd": 0.035482,
+ "seconds": 15.74821400642395
+}

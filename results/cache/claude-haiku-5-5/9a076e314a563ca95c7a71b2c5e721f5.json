@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"offering free admission to all of the 47 state parks in the Palmetto State on Black Friday, November 24th, to encourage everybody to #OptOutside for the day\"]}, {\"id\": 2, \"problem\": \"the source does not name hiking, biking, kayaking or relaxing as activities\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not mention finding the nearest park; it only says to plan an escape to one of the 47 parks\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2086,
+ "output_tokens": 656,
+ "cost_usd": 0.000745,
+ "seconds": 5.111372232437134
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"recent statistics suggest that 8 out of 10 American taxpayers get a refund when they file their taxes, and the average amount is close to $3000\"]}, {\"id\": 2, \"quotes\": [\"The once dreaded Tax Day has become a happy spending spree for most Americans.\"]}, {\"id\": 3, \"quotes\": [\"the U.S. income tax system is increasingly a wage tax, with limited taxes on capital (what the rich have) and limited deductions for most of us.\"]}, {\"id\": 4, \"quotes\": [\"the laws are biased against two-worker marriages\", \"the largely untaxed returns from capital\", \"the people are too busy spending their refunds\", \"This state of short-term bliss follows from some deep trends in our tax laws.\"]}, {\"id\": 5, \"quotes\": [\"tax filing has gotten rather simple for most people, with various software and service providers offering to do the dreaded paperwork for free.\"]}, {\"id\": 6, \"quotes\": [\"tax filing has gotten rather simple for most people\", \"The once dreaded Tax Day has become a happy spending spree for most Americans.\"]}, {\"id\": 7, \"quotes\": [\"they are betting that once the large refunds become obvious to their customers, the grateful taxpayers-turned-consumers will happily purchase add-on services\", \"or perhaps deposit the money in financial accounts managed by the provider.\"]}, {\"id\": 8, \"quotes\": [\"As long as our taxpaying or colon procedures end with a smile -- or a check -- who has time to dwell on the bad stuff that came before?\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3024,
+ "output_tokens": 1221,
+ "cost_usd": 0.0012151000000000002,
+ "seconds": 8.173725843429565
+}

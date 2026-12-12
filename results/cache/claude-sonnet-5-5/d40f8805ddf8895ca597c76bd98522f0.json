@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"General Hospital spoilers for this week\u2019s episodes of the ABC tease truth bombs will blow everything out of the water.\", \"Wedding bells are ringing for Sonny (Maurice Benard) and Nina (Cynthia Watros) \u2014 or are they?\", \"Lois (Rena Sofer) is back in Port Charles.\"]}, {\"id\": 2, \"quotes\": [\"Michael is on the phone demanding to know who the one behind Carly (Laura Wright) and Drew\u2019s (Cameron Mathison) legal issues\", \"Nina can kiss her entire life with Sonny goodbye.\"]}, {\"id\": 3, \"quotes\": [\"perhaps Lois can help her daughter find her way.\", \"Carly meets with Alexis (Nancy Lee Grahn), presumably about exposing the judge who handed down a harsh sentence to Drew.\"]}, {\"id\": 4, \"quotes\": [\"Ava (Maura West) is still missing \u2014 but when will anyone do something about it?\"]}, {\"id\": 5, \"quotes\": [\"Be sure to tune in all week so that not a moment of the explosive drama is missed.\", \"General Hospital airs weekdays on ABC.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2423,
+ "output_tokens": 1344,
+ "cost_usd": 0.023128,
+ "seconds": 14.941195964813232
+}

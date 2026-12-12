@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Joss Whedon is now facing a lawsuit accusing him of stealing the idea for the 2012 meta-horror movie The Cabin in the Woods.\", \"With just weeks until his box-office victory lap for\"]}, {\"id\": 2, \"quotes\": [\"claims Whedon and Goddard took the idea for\", \"He's suing for copyright infringement\"]}, {\"id\": 3, \"quotes\": [\"wants $10 million in damages\"]}, {\"id\": 4, \"quotes\": [\"Both feature a group of young people terrorized by monsters while staying at a cabin\", \"Gallagher also alleges similarities between the characters' names and personalities\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2536,
+ "output_tokens": 1507,
+ "cost_usd": 0.0012605,
+ "seconds": 8.221709966659546
+}

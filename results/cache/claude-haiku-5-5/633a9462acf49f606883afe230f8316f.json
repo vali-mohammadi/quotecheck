@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"These are the FBI's most-wanted domestic terrorist fugitives:\", \"but the hunt for Burt continues\"]}, {\"id\": 2, \"quotes\": [\"an alleged member of the May 19th Communist Organization\", \"a group of political radicals associated with the Black Liberation Army\", \"said to be affiliated with ELF, the Earth Liberation Front\"]}, {\"id\": 3, \"quotes\": [\"Cheri Laverne Dalton is wanted for her alleged involvement in the Brinks Armored Car robbery\", \"was Donna Joan Borup, an alleged member of the May 19th Communist Organization\", \"Leo Frederick Burt, a 22-year-old aspiring journalist at the time, was part of a group that bombed a building\", \"Joseph Mahmoud Dibee and Josephine Sunshine Overaker are thought to be among the last members\", \"Elizabeth Anna Duke is wanted for her alleged involvement in a string of crimes\"]}, {\"id\": 4, \"quotes\": [\"Dalton has ties to Havana, Cuba\", \"He has ties to New York, Boston, and Peterborough, Ontario.\", \"The FBI says she may have ties to Oregon, France, Switzerland, Algeria, Jordan and Cuba.\"]}, {\"id\": 5, \"quotes\": [\"The FBI's goal, of course, is to prevent\", \"the FBI investigates and tries to catch those responsible\", \"The case will remain open until Overaker and Dibee are located, apprehended and prosecuted\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 5127,
+ "output_tokens": 2619,
+ "cost_usd": 0.0023347,
+ "seconds": 12.93309211730957
+}

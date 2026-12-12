@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Freddie Gray was arrested Baltimore police on the morning of April 12 without incident, according to police.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"8:42:52 a.m. Gray asks for an inhaler.\", \"At that point, Gray is placed in leg irons and put back in the wagon.\"]}, {\"id\": 4, \"quotes\": []}, {\"id\": 5, \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2524,
- "output_tokens": 1075,
- "cost_usd": 0.0010421,
- "seconds": 6.0265069007873535
-}

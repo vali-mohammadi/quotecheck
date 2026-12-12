@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not give Gray's age\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"The events surrounding Gray's encounter with police remain unclear.\", \"police released a more detailed timeline of events on Monday\"]}, {\"id\": 3, \"problem\": \"the source does not say the officers were responding to a reported crime; it says an officer made eye contact with two individuals\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"Both individuals start running southbound as officers begin pursuing them.\"]}, {\"id\": 5, \"problem\": \"the source says the officer took out his stun gun but did not deploy it, which conflicts with 'deployed'\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Gray asks for an inhaler.\", \"At that point, Gray is placed in leg irons and put back in the wagon.\", \"They then travel to the police cepartment/s western district with Gray\"]}, {\"id\": 7, \"quotes\": [\"The van's driver says he believes Gray is acting \\\"irate\\\" in the back\", \"The van's driver asks for an additional unit\"]}, {\"id\": 8, \"problem\": \"the source does not say Gray was found unresponsive, taken to a hospital, or that he died there; it only says a medic was called\", \"quotes\": []}, {\"id\": 9, \"problem\": \"the source does not say police are still investigating; it only says the autopsy showed no evidence of force\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2732,
- "output_tokens": 1728,
- "cost_usd": 0.0014102,
- "seconds": 8.33039903640747
-}

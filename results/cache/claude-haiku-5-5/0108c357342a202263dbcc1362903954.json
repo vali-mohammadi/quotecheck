@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The Nepali Pranksters were in the middle of shooting an episode for their hidden camera series when the magnitude-7.8 earthquake broke out.\", \"capturing scenes of heroism and chaos\"]}, {\"id\": 2, \"problem\": \"the source does not say the post-quake filming showed reactions to cultural-norm challenges; that describes the prank videos generally\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"The Nepali Pranksters made it through the first day of the earthquake, as did their families, Sedai said.\", \"with aftershocks and crumbling infrastructure still posing threats\", \"\\\"We are scared.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2274,
+ "output_tokens": 895,
+ "cost_usd": 0.0009021000000000001,
+ "seconds": 6.05165696144104
+}

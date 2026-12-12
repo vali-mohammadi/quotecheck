@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Sue and Johnny Storm's father initiates the project that ends up giving the foursome their powers.\", \"They also end up in another dimension\"]}, {\"id\": 2, \"quotes\": [\"The movie, due out August 7, promises a very different take on the classic Marvel comics characters, played this go-round by Miles Teller, Kate Mara, Michael B. Jordan and Jamie Bell.\"]}, {\"id\": 3, \"quotes\": [\"We also get our first glimpse of the villainous Dr. Doom in this new trailer\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2040,
- "output_tokens": 570,
- "cost_usd": 0.0006927999999999999,
- "seconds": 4.575181007385254
-}

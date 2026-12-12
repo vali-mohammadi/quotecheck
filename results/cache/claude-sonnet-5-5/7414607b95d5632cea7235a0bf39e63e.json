@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"CNN Situation Room correspondent Brian Todd and photojournalist Khalil Abdallah were on their way to interview a legal analyst on L Street NW when they happened on a brood of baby ducks causing a stir.\", \"Abdallah reports the ducklings and their mom had crossed heavily trafficked street\"]}, {\"id\": 2, \"quotes\": [\"some restaurant patrons stopped on the sidewalk to corral them\", \"pedestrians stopped cars on L street for them to safely cross the road\", \"The Washington Post reports the pedestrians took the bird family to \\\"a more enclosed grassy area\\\" at 16th and L streets NW.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1865,
+ "output_tokens": 238,
+ "cost_usd": 0.009836000000000001,
+ "seconds": 4.193428039550781
+}

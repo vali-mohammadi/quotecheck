@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"a large number of migrants - mostly Venezuelans - managed to get past the Mexican authorities\", \"hundreds of migrants rushed Mexican authorities who were attempting to hold a large number of them from crossing over into neighboring El Paso\"]}, {\"id\": 2, \"quotes\": [\"a large number of migrants - mostly Venezuelans - managed to get past the Mexican authorities and reach the razor wire on the Texas side of the border\"]}, {\"id\": 3, \"quotes\": [\"The Border Patrol has a duty to take custody of them at that point - so the migrants that reached the wire in El Paso will likely be allowed to pass.\"]}, {\"id\": 4, \"quotes\": [\"El Paso ABC affiliate KVIA estimated the arrivals by train in Juares by \\\"the thousands.\\\"\", \"most of the migrants are arriving by train and intend to head directly to the border based on rumors they are allowed to cross\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2496,
+ "output_tokens": 907,
+ "cost_usd": 0.0009525000000000001,
+ "seconds": 5.313120126724243
+}

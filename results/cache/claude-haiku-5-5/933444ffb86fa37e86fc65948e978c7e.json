@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"in 2013 she left under a cloud\", \"aged 20, as a principal ballerina\"]}, {\"id\": 2, \"problem\": \"overstates cause: source says the currency suffered only 'in part' from low oil price and sanctions, not due to them\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"As an American, Womack says she is paid the same as her contemporaries and is treated just like the Russians.\", \"It's extremely difficult to watch the deteriorating relationships between the United States and Russia\"]}, {\"id\": 4, \"quotes\": [\"the general tendency tends to be more nationalistic and they unfortunately judge foreigners by their cover.\"]}, {\"id\": 5, \"problem\": \"source does not say she has no plans to leave Russia\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2886,
+ "output_tokens": 1116,
+ "cost_usd": 0.0011350000000000002,
+ "seconds": 6.296955108642578
+}

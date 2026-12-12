@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Sen. Bernie Sanders of Vermont could make an announcement within days\", \"adding a populist voice to a Democratic race that starts with Clinton as the overwhelming favorite\"]}, {\"id\": 2, \"quotes\": [\"I don't think he can necessarily challenge Hillary Clinton in terms of donors and in terms of organization,\\\" said Henderson.\", \"bringing that populist rhetoric, he'll be interesting to see\"]}, {\"id\": 3, \"problem\": \"Biden is a Democrat, not on the Republican side; the source does not place him on the Republican side\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"But he isn't in a rush to make a formal declaration of candidacy.\", \"in this age of super PACs, it's more about building donor relationships, building relationships in the early states, then maybe getting in when you have a little momentum.\"]}, {\"id\": 5, \"quotes\": [\"the prospect of big changes was obvious as he did some recent homework about the 2016 race.\", \"he said on a conservative radio talk show, 'Yes, of course I would reverse them,'\\\" said Inskeep.\"]}, {\"id\": 6, \"quotes\": [\"So the GOP establishment is putting a priority on candidate recruitment and hoping to build on its 2014 successes\", \"an aggressive effort to discourage or defeat tea party candidates viewed as too risky by the establishment\", \"But preserving their new Senate majority runs a close second\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3292,
+ "output_tokens": 499,
+ "cost_usd": 0.018154,
+ "seconds": 5.64318585395813
+}

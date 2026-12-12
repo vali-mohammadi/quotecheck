@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Governor Gavin Newsom signed Assembly Bill 360, on Sunday, which bans listing \u201cexcited delirium\u201d on a death certificate\"]}, {\"id\": 2, \"quotes\": [\"most often used to justify a citizen\u2019s sudden death while in police custody\", \"Gipson says neither the American Medical Association (AMA) nor the American Psychiatric Association recognizes this term as a legitimate diagnosis.\"]}, {\"id\": 3, \"problem\": \"the source says Gipson learned of the issue through Quinto's case, but does not say the bill was introduced in response to it; it also does not say Quinto died in custody of 'excited delirium' beyond official cause of death\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"The Brookings Institution says medically-trained professionals should be the primary responders and decision-makers in the management of medical emergencies, such as drug intoxication or psychosis.\", \"In scenarios where police involvement is unavoidable, de-escalation strategies should be employed\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2585,
+ "output_tokens": 354,
+ "cost_usd": 0.013876,
+ "seconds": 5.650539875030518
+}

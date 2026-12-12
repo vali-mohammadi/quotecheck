@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The ousted President was convicted on charges of violence and inciting violence and sentenced to 20 years in prison for the torture of protesters outside the presidential palace in December 2012.\"]}, {\"id\": 2, \"quotes\": [\"But he was acquitted of murder in the deaths of protesters.\"]}, {\"id\": 3, \"quotes\": [\"All 14 co-defendants were also convicted of violence and inciting violence, and all were also acquitted of murder.\"]}, {\"id\": 4, \"problem\": \"the source does not mention the Arab Spring, and the convictions concern the December 2012 clashes, not 2011 protests\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"The public will always see the verdicts as politicized\", \"his Freedom and Justice Party called the trial a \\\"travesty of justice.\\\"\"]}, {\"id\": 6, \"problem\": \"the source says the party called the trial a \\\"travesty of justice\\\", not a \\\"farce\\\"\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"Ramy Ghanem, a civil plaintiff lawyer representing one of the torture victims, said the conviction was fair.\"]}, {\"id\": 8, \"problem\": \"the source lists two espionage trials and a 2011 jailbreak trial as the three other cases; the judiciary-insult charge is a separate fifth trial\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3222,
- "output_tokens": 1502,
- "cost_usd": 0.0013952,
- "seconds": 12.940425872802734
-}

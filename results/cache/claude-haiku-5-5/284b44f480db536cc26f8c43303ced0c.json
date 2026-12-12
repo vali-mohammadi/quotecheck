@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"McHenry was suspended for a week by ESPN\", \"watched the video of her exchange with the towing company worker\"]}, {\"id\": 2, \"quotes\": [\"McHenry has since apologized on Twitter\", \"always choose to be respectful and take the high road.\"]}, {\"id\": 3, \"problem\": \"source only says it is unclear the apology will satisfy anyone; it does not say the apology fell on deaf ears\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"After British journalist Katie Hopkins seriously fat-shamed pop music star Kelly Clarkson\", \"I'm awesome. It doesn't bother me.\"]}, {\"id\": 5, \"quotes\": [\"She emailed Bloomsburg University asking that the college reinstate him.\", \"Everyone makes mistakes and everyone deserves a second chance\"]}, {\"id\": 6, \"quotes\": [\"he picked up the phone and gave the journalist a call\", \"When Queen Bey faced immense criticism after allegedly lip-synching the national anthem\", \"When Witherspoon and her husband were pulled over in 2013 for suspicion of driving under the influence\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3703,
- "output_tokens": 1748,
- "cost_usd": 0.0016144,
- "seconds": 9.225337982177734
-}

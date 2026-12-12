@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Despite the decrease, over 100,000 people from California moved to Texas in 2022.\", \"AP News compared the recent arrival of Californians and noticed a decrease from 107,000 in 2021 to 102,000 in 2022.\"]}, {\"id\": 2, \"quotes\": [\"over 100,000 people from California moved to Texas to escape the high cost of living\", \"housing is incredibly expensive\"]}, {\"id\": 3, \"quotes\": [\"Other states are seeing an increase in Californians arriving.\", \"Florida saw an increase of 13,000 more people in 2022.\", \"The state saw a 5,000 increase from 2022 to 2021\"]}, {\"id\": 4, \"quotes\": [\"some tech workers who moved to Texas cite some things that make them regret moving here.\", \"lack of dependable transportation\", \"hot summers\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2100,
+ "output_tokens": 867,
+ "cost_usd": 0.0008533,
+ "seconds": 4.91788387298584
+}

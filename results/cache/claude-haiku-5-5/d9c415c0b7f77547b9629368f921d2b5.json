@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"has been released on bail in Pakistan\"]}, {\"id\": 2, \"quotes\": [\"has been released on bail in Pakistan after years of detention, prompting sharp criticism from India\"]}, {\"id\": 3, \"quotes\": [\"accused of masterminding the November 2008 terror attacks that left more than 160 people dead in Mumbai\"]}, {\"id\": 4, \"quotes\": [\"Lakhvi still faces trial in the case.\"]}, {\"id\": 5, \"quotes\": [\"an anti-terrorism court granted Lakhvi bail last year, a decision the Pakistani government said it would challenge\"]}, {\"id\": 6, \"problem\": \"source says the court ordered release on Thursday, not 'last week'\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2464,
+ "output_tokens": 1099,
+ "cost_usd": 0.0010421,
+ "seconds": 7.754764795303345
+}

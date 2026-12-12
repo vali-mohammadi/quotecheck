@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the Singapore logic problem that's got the Internet twisted into knots\"]}, {\"id\": 2, \"quotes\": [\"she gives her friends Albert and Bernard a list of 10 possible birthday dates\", \"A brief conversation between Albert and Bernard\"]}, {\"id\": 3, \"quotes\": [\"The New York Times and the Washington Post have also posted solutions to the problem\", \"The puzzling problem went viral\"]}, {\"id\": 4, \"quotes\": [\"See our video below for the answer from Georgia Tech Mathematician Matt Baker.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1978,
+ "output_tokens": 653,
+ "cost_usd": 0.0007219,
+ "seconds": 8.486037969589233
+}

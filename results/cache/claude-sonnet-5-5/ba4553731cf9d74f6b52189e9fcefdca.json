@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A  man charged with planning the deadly 2008 Mumbai terror attacks in India has been released on bail in Pakistan after years of detention, prompting sharp criticism from India.\"], \"problem\": null},\n{\"id\": 2, \"quotes\": [\"has been released on bail in Pakistan after years of detention, prompting sharp criticism from India.\", \"India, Pakistan's neighbor and rival, condemned Lakhvi's bail release on Friday.\"]},\n{\"id\": 3, \"quotes\": [\"Zaki-ur-Rehman Lakhvi, a top leader of the terrorist group Lashkar-e-Taiba\", \"accused of masterminding the November 2008 terror attacks that left more than 160 people dead in Mumbai\"]},\n{\"id\": 4, \"quotes\": [\"Lakhvi still faces trial in the case.\"]},\n{\"id\": 5, \"quotes\": [\"But an anti-terrorism court granted Lakhvi bail last year, a decision the Pakistani government said it would challenge.\"]},\n{\"id\": 6, \"problem\": \"the source says the Lahore High Court ordered his release on Thursday, with release early Friday, not 'last week'; no such timing is given\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2440,
+ "output_tokens": 421,
+ "cost_usd": 0.013966,
+ "seconds": 8.94660997390747
+}

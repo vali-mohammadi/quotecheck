@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The death toll from the devastating earthquake that struck Nepal two days ago surged past 3,000 on Monday\", \"Dhakal, the government spokesman, said Monday 6,525 people were reported to have been injured.\"]}, {\"id\": 2, \"problem\": \"the source does not name a prime minister or mention a state of emergency being declared\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source gives no figure of thousands of homes and businesses destroyed; it describes damage in general terms\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source does not mention a United Nations appeal or any $1.6 billion in aid\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Residents of Kathmandu are banding together to get by, with stores shuttered and very few sources of food and drinkable water.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3773,
+ "output_tokens": 874,
+ "cost_usd": 0.0011914,
+ "seconds": 6.154875993728638
+}

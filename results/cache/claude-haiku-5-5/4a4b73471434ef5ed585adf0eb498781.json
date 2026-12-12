@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"was also the father of four children\", \"pulled Scott over\"]}, {\"id\": 2, \"quotes\": [\"owed over $18,000 in back payments for two children\", \"had been arrested previously for outstanding warrants for not paying child support\", \"He was not a dangerous person.\"]}, {\"id\": 3, \"problem\": \"the source says the murder charge might not have come about without the video, which is weaker than the statement's claim that the video led to the charge\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"my family was deeply hurt that someone would gun down a human being in that way\", \"We just couldn't believe it.\", \"running from an officer doesn't result in the death penalty\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2345,
+ "output_tokens": 1075,
+ "cost_usd": 0.0010063,
+ "seconds": 6.930793046951294
+}

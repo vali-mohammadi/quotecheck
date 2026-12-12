@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The fighting between Israeli armed forces and Hamas militants in the Gaza Strip escalated on Monday.\", \"The New York Times is reporting that 900 people in Israel are dead, with 150 people held hostage and 687 Palestinians have been killed.\"]},\n{\"id\": 2, \"quotes\": [\"Robert F. Kennedy Jr., a vaccine skeptic, announced on Monday that he will seek the presidency in 2024.\", \"While no independent candidate has ever come close to winning the presidency\"]},\n{\"id\": 3, \"quotes\": [\"now have their backs to the wall in the NL Division Series after losing 4-2 on Monday at home to the Arizona Diamondbacks\", \"They now trail two games to none in this best three-of-five series.\"]},\n{\"id\": 4, \"quotes\": [\"The cooling trend that\u2019s hit our West Orange County area will reverse itself soon.\", \"But warmer temperatures will return on Wednesday with a high of 76, rising to 82 by Thursday under sunny skies.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2332,
+ "output_tokens": 1055,
+ "cost_usd": 0.019874000000000003,
+ "seconds": 10.474578142166138
+}

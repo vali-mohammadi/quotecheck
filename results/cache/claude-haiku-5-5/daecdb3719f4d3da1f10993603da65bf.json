@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source says DOS recovered 'several tens of tons' of silver, not 100 tons, and does not say the coins were delivered to the UK Treasury. The 100 tons is the cargo figure, and the Treasury received the sale proceeds.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"carrying 296 civilians and cargo that included 100 tons of silver\", \"The City of Cairo was bringing silver rupees from India to England as part of the war effort\", \"sunk by a German U-boat\"]}, {\"id\": 3, \"quotes\": [\"it went undiscovered until 2011 when Deep Ocean Search decided to go looking for it\", \"The BBC reported the City of Cairo salvage operation was completed in September 2013, but the British government made the company keep it secret until this week\"]}, {\"id\": 4, \"quotes\": [\"The coins were melted and the silver sold, the BBC reported.\", \"Deep Ocean Search got a percentage of the sale\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2390,
- "output_tokens": 802,
- "cost_usd": 0.0008788,
- "seconds": 6.2692530155181885
-}

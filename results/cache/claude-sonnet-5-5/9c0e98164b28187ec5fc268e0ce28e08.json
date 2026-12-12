@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"An explosion late Thursday outside a bus station in the northeast Nigerian city of Gombe \u200ekilled at least five people and injured more than a dozen others, witnesses said.\"]}, {\"id\": 2, \"quotes\": [\"after a woman left her explosives-laden handbag near a bus filling up with passengers. The bus was heading to the central Nigerian city of Jos, 125 kilometers away.\"]}, {\"id\": 3, \"quotes\": [\"Although no one has claimed responsibility for the attack, Boko Haram Islamists have repeatedly carried out suicide and bombing attacks on bus stations and markets in Gombe and other northern cities, making the group the main suspect.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2249,
+ "output_tokens": 247,
+ "cost_usd": 0.011462,
+ "seconds": 5.163217067718506
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Soon after, Clark, who is from Evening Shade, Arkansas, saw a 3.69-carat white, teardrop-shaped diamond in the plowed field.\", \"\\\"Are you going to bless me and let me find a diamond today?\\\" That was Susie Clark's prayer on April 23\"]}, {\"id\": 2, \"problem\": \"the source says 122nd diamond this year, not in total\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Visitors get to keep what they find at the state park's 37.5-acre search field\"]}, {\"id\": 4, \"problem\": \"source does not say the park was named a natural wonder; 'Natural wonders' is only a unrelated heading\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2346,
+ "output_tokens": 788,
+ "cost_usd": 0.000863,
+ "seconds": 7.277792930603027
+}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The ousted President was convicted on charges of violence and inciting violence and sentenced to 20 years in prison for the torture of protesters outside the presidential palace in December 2012.\"]}, {\"id\": 2, \"quotes\": [\"became Egypt's first democratically elected President in June 2012, was deposed by a popularly backed military coup in July 2013\"]}, {\"id\": 3, \"problem\": \"the source has only one civil plaintiff lawyer, Ghanem, who approves of the verdict; the other, Nasrallah, criticizes the trial and calls for a fair trial\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source says the court-appointed lawyer, not the defense team, vowed to appeal, because Morsy's defense team had withdrawn\", \"quotes\": []}, {\"id\": 5, \"problem\": \"the source names the jailbreak trial as the third case; the insulting-the-judiciary charge is a separate fifth trial scheduled for May\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"The public will always see the verdicts as politicized\", \"everyone sees it as settling scores\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3206,
- "output_tokens": 1630,
- "cost_usd": 0.0014559999999999998,
- "seconds": 13.195235013961792
-}

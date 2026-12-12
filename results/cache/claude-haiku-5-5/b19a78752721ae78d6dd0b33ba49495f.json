@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Imprisoned soldier Chelsea Manning can now communicate with the world\", \"appears to have joined Twitter this week\"]}, {\"id\": 2, \"problem\": \"The source says she is not allowed Internet access and will dictate tweets by voice phone; it does not say this is despite a rule or that it is an intended contrast, though the phone-dictation fact is supported\", \"quotes\": [\"She is not allowed Internet access in prison, according to The Guardian.\", \"she will be using a voice phone to dictate her tweets to  communications firm Fitzgibbon Media\"]}, {\"id\": 3, \"quotes\": [\"Manning said she suffers from gender dysphoria.\", \"The Fort Leavenworth Disciplinary Barracks in Kansas, where she is serving her sentence, has authorized hormone therapy for her treatment.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2052,
+ "output_tokens": 296,
+ "cost_usd": 0.0005582,
+ "seconds": 3.7555627822875977
+}

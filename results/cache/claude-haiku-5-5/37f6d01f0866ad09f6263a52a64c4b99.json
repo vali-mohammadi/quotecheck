@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"25-year-old Joseph Edwards\", \"a porter at the notorious Shamrock Motel\", \"a white woman, Iona Perry, accused him of kissing her\", \"vanished under mysterious circumstances on the night of July 12, 1964\"]}, {\"id\": 2, \"quotes\": [\"Despite the cloud of suspicion that hung over these individuals, all of them have since passed away, leaving many questions unanswered\", \"Edwards' fate remains unknown\"]}, {\"id\": 3, \"problem\": \"source says the FBI closed the case in 2016, not seven years after 1964\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2434,
- "output_tokens": 774,
- "cost_usd": 0.0008736,
- "seconds": 6.6884541511535645
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"drug charges against Dent, 57, were formally dropped in Michigan Circuit Court, clearing the motorist of all wrongdoing\", \"charges of assault and mistreatment of a prisoner against William Melendez\"]}, {\"id\": 2, \"quotes\": [\"is seen in police car dashcam video grabbing the unarmed motorist, Floyd Dent, around the neck while he lay on the ground and punching him several times in the head\"]}, {\"id\": 3, \"quotes\": [\"In the wake of the reversal of fates, Police Chief Vicki Yost announced Wednesday her resignation\"]}, {\"id\": 4, \"quotes\": [\"Melendez pleaded not guilty to the new charges brought against him\", \"\\\"We intend to vigorously contest the charges,\\\" Lee said.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2579,
+ "output_tokens": 902,
+ "cost_usd": 0.0009666,
+ "seconds": 5.879050016403198
+}

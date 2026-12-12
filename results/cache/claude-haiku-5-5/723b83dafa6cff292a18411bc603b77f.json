@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The first set of female quintuplets in the world since 1969 was born in Houston on April 8\"]}, {\"id\": 2, \"quotes\": [\"Danielle Busby delivered all five girls at the Woman's Hospital of Texas via C-section at 28 weeks and two days\", \"The babies are named Ava Lane, Hazel Grace, Olivia Marie, Parker Kate and Riley Paige.\"]}, {\"id\": 3, \"quotes\": [\"Parents Danielle and Adam and big sister Blayke are now a family of eight.\"]}, {\"id\": 4, \"quotes\": [\"Danielle Busby, who had intrauterine insemination to get pregnant.\", \"You can learn all about their journey at their blog, \\\"It's a Buzz World.\\\"\"]}, {\"id\": 5, \"quotes\": [\"they decided to keep it a secret from family and friends\", \"they recorded everyone's reactions to meeting twins Mary Ann Grace and Brianna Faith\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2207,
+ "output_tokens": 979,
+ "cost_usd": 0.0009307,
+ "seconds": 7.653887033462524
+}

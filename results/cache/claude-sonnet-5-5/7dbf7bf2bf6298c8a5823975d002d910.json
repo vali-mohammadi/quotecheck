@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The Young and the Restless (Y&R) spoilers for the week of October 23 tease that Nick Newman (Joshua Morrow) forces Sally Spectra (Courtney Hope) to choose between him and Adam Newman (Mark Grossman).\"]}, {\"id\": 2, \"quotes\": [\"After learning Sally has unresolved feelings for Adam, breaking up with the redhead. He urged her to sort out her feelings for his brother so they could move forward.\"]}, {\"id\": 3, \"quotes\": [\"She cares deeply for Nick and has started to fall in love with him. However, she has a strong connection with Adam and cannot shake her feelings for him. She can't choose between them.\"]}, {\"id\": 4, \"quotes\": [\"He attacks Adam, trying to force him to leave Sally alone.\", \"The brothers get into a physical altercation.\"]}, {\"id\": 5, \"quotes\": [\"The Young and the Restless spoilers say that Sally's decision will shock the viewers. She must make the decision that is best for her future.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2232,
+ "output_tokens": 363,
+ "cost_usd": 0.012554000000000001,
+ "seconds": 7.8237550258636475
+}

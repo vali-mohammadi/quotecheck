@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Mary Ann Johnson, 54: A Mysterious Disappearance from Los Angeles, in 1994\"]}, {\"id\": 2, \"quotes\": [\"They admitted they were paid $800 to inflict physical harm upon her\", \"chose to walk away without harming her\"]}, {\"id\": 3, \"problem\": \"source does not say the last sighting was at work, and does not say there were no signs of struggle or evidence; it says whether evidence was retrieved remains unknown\", \"quotes\": []}, {\"id\": 4, \"problem\": \"source says the husband denied a scheduled meeting, not any involvement\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Authorities have yet to name a clear person of interest.\"]}, {\"id\": 6, \"quotes\": [\"they are encouraged to contact the Los Angeles Police Department\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2425,
+ "output_tokens": 1283,
+ "cost_usd": 0.0011263,
+ "seconds": 6.976025819778442
+}

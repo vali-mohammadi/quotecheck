@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Two CNN Heroes are among the earthquake survivors in Kathmandu, Nepal.\", \"And they are struggling in the aftermath.\"]}, {\"id\": 2, \"quotes\": [\"all of the children have been sleeping outdoors because of aftershocks\", \"Koirala's group is relying on bottled water and is now rationing food.\"]}, {\"id\": 3, \"quotes\": [\"Pushpa Basnet, and the 45 children she cares for were also forced to evacuate their residence.\", \"They are now living on the ground in a nearby field.\"]}, {\"id\": 4, \"problem\": \"the source does not say Basnet distributes water filters or other supplies; the water filters are distributed by Wine to Water\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Jake Wood's disaster relief organization, Team Rubicon, has a team of experienced veterans and first responders on the ground in Kathmandu.\", \"Tom Henderson's ShelterBox, which provides emergency shelter and lifesaving supplies, has so far committed to help more than 15,000 families.\", \"Dr. Laura Stachel's group, We Care Solar, sent solar suitcases to health care workers\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3233,
- "output_tokens": 1194,
- "cost_usd": 0.0012434,
- "seconds": 12.583907127380371
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the first nationally televised interview with members of the jury\", \"It's been an incredibly emotional toll on all of us,\", \"surprised a lot of us\"]}, {\"id\": 2, \"problem\": \"source says deliberation took place over parts of seven days, not seven days\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"It's been an incredibly emotional toll on all of us,\\\" Lesa Strachan told CNN's Anderson Cooper Thursday\"]}, {\"id\": 4, \"quotes\": [\"It didn't affect her vote to convict, she said.\", \"Nor did it matter whether he actually pulled the trigger in the murder.\"]}, {\"id\": 5, \"quotes\": [\"To leave your friend on the ground, knowing that he's not there anymore -- he's either dead or he's going to die -- that's indifference,\\\" Dorsey said\"]}, {\"id\": 6, \"quotes\": [\"That word -- \\\"indifference\\\" -- was used multiple times by members of the jury.\"]}, {\"id\": 7, \"quotes\": [\"has now gone from a $40 million pro-football contract to a term of life without parole in a maximum-security prison\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3181,
+ "output_tokens": 1500,
+ "cost_usd": 0.001386,
+ "seconds": 7.403085947036743
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"her 2-year-old pet cat, Felix\", \"Etihad Airways lost her most important baggage\"]}, {\"id\": 2, \"problem\": \"the source does not say the cat was booked as checked baggage; it only compares pets to checked luggage\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Shortly after the plane arrived in New York that evening, Felix went missing\"]}, {\"id\": 4, \"problem\": \"the source attributes the damaged-carrier explanation to Stewart's belief, not to the airline\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Etihad Airways is investigating the incident\", \"The Abu Dhabi-based carrier also said it hired \\\"third-party specialists\\\" to help in the hunt for Felix.\"]}, {\"id\": 6, \"quotes\": [\"the couple will continue to search the airport until they have answers\", \"But I just don't know if we will\"]}, {\"id\": 7, \"problem\": \"the source does not state this conclusion about risks of air transport; it only mentions the airline reviewing its pet handling procedures\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2799,
+ "output_tokens": 1257,
+ "cost_usd": 0.0011881,
+ "seconds": 6.8067591190338135
+}

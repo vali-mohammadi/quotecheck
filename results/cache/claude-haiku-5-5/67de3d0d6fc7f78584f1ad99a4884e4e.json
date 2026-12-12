@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says the danger is shared infections that could cripple fragile lungs, not weakened immune systems\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the source says they realized they were falling in love, but does not say they wanted to marry\", \"quotes\": [\"Their health quickly deteriorated, and within months, the new husband and wife went on oxygen full time.\"]}, {\"id\": 3, \"quotes\": [\"Dalton's came first, and on November 17, he had his transplant.\", \"Today, Katie waits in limbo in her hospital bed, hoping that the three parties\"]}, {\"id\": 4, \"problem\": \"the source gives the no-enrollment claim only as the Kentucky agency's account, which UPMC disputes, and does not say Medicaid cited it as the reason for denial\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"UPMC wants to help Katie, and our physicians and staff have done everything possible to make that happen\", \"Today, Katie waits in limbo in her hospital bed\", \"Her doctors predicted she wouldn't live a year without new lungs.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 4568,
- "output_tokens": 2081,
- "cost_usd": 0.0019538999999999997,
- "seconds": 11.473574876785278
-}

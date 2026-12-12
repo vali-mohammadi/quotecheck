@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It was on December 6, 1992, that 29-year-old Stanford University graduate Nancy Branch was making her way home back to Palo Alto, California\", \"They boarded a single-engine Piper Archer airplane\"]}, {\"id\": 2, \"problem\": \"the source does not list the airplane as a member of the group; it was the aircraft they boarded\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"while there were searches conducted by professionals near and far, there was no indication that the plane had any sort of accident\", \"this mystery hasn't uncovered remains of either the persons involved or the aircraft\"]}, {\"id\": 4, \"quotes\": [\"they've remained missing persons\"]}, {\"id\": 5, \"quotes\": [\"Anyone with information about this case is urged to contact the Menlo Park Police Department\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2289,
- "output_tokens": 986,
- "cost_usd": 0.0009506,
- "seconds": 6.978113174438477
-}

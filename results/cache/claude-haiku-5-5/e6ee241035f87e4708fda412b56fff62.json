@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not say where Weinstein was abducted; it only says he worked for USAID in Pakistan\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"most prominently Dr. Aafia Siddiqui of Pakistan\", \"The militants also wanted the release of local militants who hailed from the Pakistani province of Waziristan\"]}, {\"id\": 3, \"quotes\": [\"It did not lead to the American aid worker's release, and he was inadvertently killed in an anti-terror strike in January\"]}, {\"id\": 4, \"quotes\": [\"the family switched course and went to their representatives in Congress in late 2013\", \"The congressional offices helped the family navigate the maze of government agencies\", \"over the course of three and a half years\"]}, {\"id\": 5, \"quotes\": [\"was inconsistent and disappointing over the course of three and a half years\", \"saddened, disappointed and outraged that our government was not able to bring Warren home\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4951,
+ "output_tokens": 2141,
+ "cost_usd": 0.0020605,
+ "seconds": 11.377845287322998
+}

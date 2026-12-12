@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A stray pooch in Washington State has used up at least three of her own after being hit by a car, apparently whacked on the head with a hammer in a misguided mercy killing and then buried in a field -- only to survive.\"]},\n{\"id\": 2, \"quotes\": [\"where she was found by a worker who took her to a vet for help\", \"She suffered a dislocated jaw, leg injuries and a caved-in sinus cavity\"]},\n{\"id\": 3, \"quotes\": [\"\\\"Considering everything that she's been through, she's incredibly gentle and loving,\\\"\", \"Donors have already surpassed the $10,000 target, inspired by Theia's tale of survival against the odds.\"]},\n{\"id\": 4, \"quotes\": [\"She's also created a Facebook page to keep supporters updated.\"]},\n{\"id\": 5, \"quotes\": [\"Any additional funds raised will be \\\"paid forward\\\" to help other animals.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2315,
+ "output_tokens": 319,
+ "cost_usd": 0.0034253,
+ "seconds": 81.04114818572998
+}

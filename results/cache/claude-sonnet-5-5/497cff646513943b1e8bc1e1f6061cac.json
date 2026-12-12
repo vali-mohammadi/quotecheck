@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The graffiti, written in a French chalk quarry and dating back almost 100 years, is plain and stark.\", \"whose writings have recently been found underneath battlefields near Naours, France\"]},\n{\"id\": 2, \"quotes\": [\"About 40% are Australian, with most of the others identified as British. Fifty-five are Americans\"]},\n{\"id\": 3, \"quotes\": [\"During World War I, soldiers would take refuge in the carved-out rooms and pathways.\"]},\n{\"id\": 4, \"problem\": \"the source attributes the recent revelations to 'a series of events', not solely to the ownership change; it also cites darkness and the site's size as obstacles\", \"quotes\": []},\n{\"id\": 5, \"quotes\": [\"describes the inscriptions -- and the underground city in which they were found -- as \\\"breathtaking.\\\"\", \"\\\"This is a treasure trove,\\\" he said Monday night\"]},\n{\"id\": 6, \"quotes\": [\"For Gusky, the graffiti provides a human connection with men who lived a century ago.\"]}\n]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2528,
- "output_tokens": 682,
- "cost_usd": 0.016928,
- "seconds": 6.088243246078491
-}

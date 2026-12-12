@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Savannah Chrisley and new boyfriend Robert Shiver double date with Grayson Chrisley and girlfriend\", \"The Chrisley Knows Best star revealed she was seeing former Auburn player Robert Shiver last month\"]}, {\"id\": 2, \"quotes\": [\"where the couples wore matching shirts\"]}, {\"id\": 3, \"quotes\": [\"being in a serious dating situation hasn\u2019t happened since she was on and off with her ex-fiance, Nic Kerdiles\"]}, {\"id\": 4, \"quotes\": [\"Savannah Chrisley took guardianship over him and their younger sister/niece, Chloe\", \"she is very serious about being there for her siblings\"]}, {\"id\": 5, \"quotes\": [\"she is already gushing over him\", \"I want to protect and love\"]}, {\"id\": 6, \"quotes\": [\"\u201cGod knew\u201d what they both needed\", \"Robert has children, which helps because Savannah is very serious about being there for her siblings\"]}, {\"id\": 7, \"quotes\": [\"Robert must be divorced before they can move toward anything super serious\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2578,
+ "output_tokens": 1226,
+ "cost_usd": 0.0011284,
+ "seconds": 6.5262579917907715
+}

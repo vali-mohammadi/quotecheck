@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"now, she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\", \"which is the perfect way to organize everything while securing another income stream for her.\"]}, {\"id\": 2, \"problem\": \"the source says she is content in her dad's good graces and only acknowledged planning to read the book, but it never says she has not spoken out about his 'misdeeds'; calling him 'controversial' or implying misdeeds is not stated\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source says none of the siblings except Jinger and Jeremy spoke out voluntarily, but it does not say the rest stayed silent out of fear; it only notes Jim Bob threatened to disinherit those who spoke out, and Jedidiah and Katelyn were unhappy about the book\", \"quotes\": []}]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2385,
- "output_tokens": 293,
- "cost_usd": 0.012466000000000001,
- "seconds": 4.480676174163818
-}

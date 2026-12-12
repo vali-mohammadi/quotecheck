@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"calling for an independent investigation of the killings by police of 20 suspected red sandalwood smugglers in southeastern India\"]}, {\"id\": 2, \"quotes\": [\"whether the police used excessive force, and whether the killings amount to 'fake encounters,' or staged extrajudicial executions\"]}, {\"id\": 3, \"quotes\": [\"investigation is still going on.\"]}, {\"id\": 4, \"quotes\": [\"The incident in question took place early Tuesday in India's southeastern Andhra Pradesh state.\", \"the ensuing gun battle lasted more than three hours\"]}, {\"id\": 5, \"quotes\": [\"Most of the suspected smugglers were shot in the back.\", \"Those responsible should be brought to justice\"]}, {\"id\": 6, \"problem\": \"the source does not mention torture or evidence being ignored\", \"quotes\": []}, {\"id\": 7, \"problem\": \"the source does not say the Andhra Pradesh government denied involvement\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2430,
- "output_tokens": 1426,
- "cost_usd": 0.0011988,
- "seconds": 7.8799028396606445
-}

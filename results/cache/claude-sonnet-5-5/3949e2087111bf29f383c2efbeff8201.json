@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"a Chinese court has convicted veteran journalist Gao Yu for revealing state secrets and sentenced her to seven years in prison\", \"the No. 3 Intermediate People's Court in Beijing had twice delayed handing down a verdict\"]}, {\"id\": 2, \"problem\": \"the lawyer said the conviction rested on a forced confession, but the 'in line with strict approach' remark came from Nicholas Bequelin of Amnesty International, not her lawyer\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source says she was detained in late April of last year (the trial was last November, article from 2015, so 2014), not April 2013; the 2013 date is wrong\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"\\\"We are in the midst of one of the most severe crackdowns on human rights activists,\\\" said Bequelin of Amnesty International.\", \"\\\"Her sentencing is in line with the very stern approach President Xi Jinping's team has taken on dissent, information control and challenges to the Party,\\\"\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2517,
+ "output_tokens": 364,
+ "cost_usd": 0.013704,
+ "seconds": 7.006255865097046
+}

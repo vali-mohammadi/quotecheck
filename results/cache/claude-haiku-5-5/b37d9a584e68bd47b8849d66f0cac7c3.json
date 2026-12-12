@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Tuesday is Equal Pay Day\", \"That 77-cent wage gap statistic is grossly overstated.\"]}, {\"id\": 2, \"quotes\": [\"When we do control for these variables, a much smaller wage gap persists of about 4-6 cents\"]}, {\"id\": 3, \"quotes\": [\"some of which may be the result of gender discrimination, but also is likely a function of women's choices and different behavior, such as not negotiating as often as men do\"]}, {\"id\": 4, \"quotes\": [\"we can expect to see the \\\"war on women\\\" focus turn to the workplace, where Democrats will claim women are paid unfairly\"]}, {\"id\": 5, \"problem\": \"source does not say silence causes a perceived lack of concern or hurts Republicans in polls; it says the fear of being skewered over pushing back is unfounded\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2762,
+ "output_tokens": 1196,
+ "cost_usd": 0.0011502,
+ "seconds": 7.573154926300049
+}

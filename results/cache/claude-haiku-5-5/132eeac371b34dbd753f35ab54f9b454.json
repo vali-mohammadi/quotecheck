@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"it went undiscovered until 2011\", \"DOS recovered several tens of tons of silver coins from a depth of\"]}, {\"id\": 2, \"problem\": \"The source gives no sale price. The $50 million figure is a hypothetical value of 100 tons of silver at today's rates, not the amount the coins sold for.\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Deep Ocean Search got a percentage of the sale, and the UK Treasury the rest\"]}, {\"id\": 4, \"problem\": \"The source says the crew's remains are to be exhumed at Pearl Harbor, but it does not say the USS Oklahoma was sunk during WWII.\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2328,
- "output_tokens": 749,
- "cost_usd": 0.0008399,
- "seconds": 8.161866903305054
-}

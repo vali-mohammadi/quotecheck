@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"now, she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\", \"Followers often ask the former Counting On star where she\u2019s purchased certain items, which is the perfect way to organize everything while securing another income stream for her.\"]},\n{\"id\": 2, \"quotes\": [\"Joy-Anna\u2019s husband, Austin Forsyth, is one of the husbands who isn\u2019t living off her father, Jim Bob Duggar. Most of her brothers work for her father, which ensures his control over their finances.\"]},\n{\"id\": 3, \"quotes\": [\"Following the cancelation of Counting On three years ago, the stars of the show had to find other ways to make money.\"]},\n{\"id\": 4, \"quotes\": [\"On her Instagram page, Joy-Anna Duggar revealed she would have her own place to link all her favorite things.\", \"For those wondering where my looks are from, you can now find links to them all in one place on @shop.ltk.\"]},\n{\"id\": 5, \"quotes\": [\"Joy-Anna Duggar\u2019s loyalties lie with Jim Bob Duggar\", \"Joy-Anna seems content to be in her dad\u2019s good graces.\"]}\n]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2489,
- "output_tokens": 410,
- "cost_usd": 0.014051999999999999,
- "seconds": 5.152223825454712
-}

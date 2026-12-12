@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"seeking the help of architects and designers the world over to secure its future well into the 21st century\"]}, {\"id\": 2, \"problem\": \"the source says the UK overseas territory holds the competition, with RIBA only helping\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"The competition is looking at enhancing the built environment on the island (and) making all structures more energy efficient\"]}, {\"id\": 4, \"quotes\": [\"small, bungalow-type structures made from made from a mix of concrete and local volcanic rock\"]}, {\"id\": 5, \"quotes\": [\"Few have simple insulation that can lead to energy savings\", \"the infrastructure for things like renewable power generation and internet provision remain limited\"]}, {\"id\": 6, \"quotes\": [\"The island is also only accessible by sea 60-days-a-year through a small port in its only town\"]}, {\"id\": 7, \"quotes\": [\"the Tristanians are already very self sufficient, being able to produce many of their own foodstuffs\"]}, {\"id\": 8, \"quotes\": [\"However, the cost of living has increased in recent years, he added.\", \"the islanders are also keen to see how they can reduce their reliance on fossil fuels, improve the energy efficiency of properties and reduce imports.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3259,
+ "output_tokens": 1769,
+ "cost_usd": 0.0015360999999999999,
+ "seconds": 8.499795198440552
+}

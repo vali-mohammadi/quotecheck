@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Governor Gavin Newsom signed Assembly Bill 360\", \"bans listing \u201cexcited delirium\u201d on a death certificate\"]}, {\"id\": 2, \"quotes\": [\"most often used to justify a citizen\u2019s sudden death while in police custody\", \"neither the American Medical Association (AMA) nor the American Psychiatric Association recognizes this term as a legitimate diagnosis\"]}, {\"id\": 3, \"quotes\": [\"the issue was brought to his attention through tragic circumstances\", \"Mr. Quinto\u2019s official cause of death was determined to be excited delirium\"]}, {\"id\": 4, \"quotes\": [\"medically-trained professionals should be the primary responders and decision-makers in the management of medical emergencies\", \"In scenarios where police involvement is unavoidable, de-escalation strategies should be employed\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2609,
+ "output_tokens": 1115,
+ "cost_usd": 0.0010791,
+ "seconds": 5.898854970932007
+}

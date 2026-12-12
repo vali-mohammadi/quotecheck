@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Katie Logan (Heather Tom) learns about Eric Forrester's (John McCook) health crisis\"]}, {\"id\": 2, \"quotes\": [\"asks her to keep it a secret until after the fashion show\"]}, {\"id\": 3, \"quotes\": [\"Katie encourages Eric to tell Ridge Forrester (Thorsten Kaye) about his health decline\"]}, {\"id\": 4, \"quotes\": [\"Katie agrees to keep Eric's secret, but only until the fashion show\", \"She promises to do everything possible to make Eric's line a hit\"]}, {\"id\": 5, \"quotes\": [\"B&B fans, will Katie keep Eric's secret?\", \"Will Eric have a health crisis at the fashion show?\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2293,
+ "output_tokens": 905,
+ "cost_usd": 0.0009109000000000001,
+ "seconds": 5.393411874771118
+}

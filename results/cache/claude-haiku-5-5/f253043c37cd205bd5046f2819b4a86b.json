@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"She has already disclosed that one of their favorite activities to do together is cooking.\"]}, {\"id\": 2, \"quotes\": [\"Lambrook School near Windsor, which is close to their family home Adelaide Cottage.\"]}, {\"id\": 3, \"problem\": \"the source does not say cheesy spaghetti was discussed at the school visit; it is mentioned separately\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"We grow our own vegetables, we've got carrots, beans, beetroot's a massive favorite, Louis absolutely loves beetroot.\"]}, {\"id\": 5, \"quotes\": [\"since she believes that cooking with them is a crucial aspect of their development\", \"be creative and as independent as possible with it\"]}, {\"id\": 6, \"quotes\": [\"he would say, 'That's Mary Berry'\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2454,
- "output_tokens": 1955,
- "cost_usd": 0.0014681,
- "seconds": 9.855918884277344
-}

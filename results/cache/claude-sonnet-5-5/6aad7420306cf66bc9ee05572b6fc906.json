@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"They were World War I soldiers, four of almost 2,000, whose writings have recently been found underneath battlefields near Naours, France, about 120 miles north of Paris.\"], \"problem\": null},\n{\"id\": 2, \"quotes\": [\"The graffiti, written in a French chalk quarry and dating back almost 100 years, is plain and stark.\", \"\\\"HA Deanate, 148th Aero Squadron, USA. 150 Vermilyea Ave, New York City,\\\" another says.\", \"About 40% are Australian, with most of the others identified as British.\"], \"problem\": null},\n{\"id\": 3, \"quotes\": [\"Photographer Jeff Gusky, who has been chronicling details of the site, describes the inscriptions -- and the underground city in which they were found -- as \\\"breathtaking.\\\"\"], \"problem\": null},\n{\"id\": 4, \"quotes\": [\"The underground city actually dates back centuries but was sealed up in the 18th century. It was rediscovered in the late 19th century.\"], \"problem\": null},\n{\"id\": 5, \"quotes\": [\"During World War I, soldiers would take refuge in the carved-out rooms and pathways.\"], \"problem\": null},\n{\"id\": 6, \"quotes\": [\"Gusky has noted 1,821 names. About 40% are Australian, with most of the others identified as British.\"], \"problem\": null}\n]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2555,
- "output_tokens": 457,
- "cost_usd": 0.014786,
- "seconds": 4.625511884689331
-}

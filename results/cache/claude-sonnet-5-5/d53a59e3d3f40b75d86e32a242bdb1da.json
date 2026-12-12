@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Thai Smile, a subsidiary of Thailand flag carrier Thai Airways, on Thursday unveiled colorful new livery featuring Jake, Finn and the beloved Princess Bubblegum sprawled across an Airbus A320 at Bangkok's Suvarnabhumi International Airport.\", \"The interior of the plane also has an Adventure Time theme, with overhead bins, head rests and even air sickness bags covered in the faces of characters from the show.\"]},\n{\"id\": 2, \"quotes\": [\"The Adventure Time plane is the result of a partnership between Thai Airways subsidiary Thai Smile and Cartoon Network Amazone, a new water park near the Thai resort city of Pattaya\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1951,
+ "output_tokens": 264,
+ "cost_usd": 0.01044,
+ "seconds": 12.787079811096191
+}

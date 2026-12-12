@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"giving him his fifth straight win\"]}, {\"id\": 2, \"quotes\": [\"Jag won the Head of Household (HOH) competition. He nominated Blue Kim and America Lopez for eviction.\"]}, {\"id\": 3, \"quotes\": [\"Jag needs one more vote to lock down Blue's eviction.\"]}, {\"id\": 4, \"quotes\": [\"a double eviction is coming. He cannot compete in the next HOH competition, which means Matt must win the HOH competition to keep Jag safe.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2200,
- "output_tokens": 600,
- "cost_usd": 0.0007398,
- "seconds": 7.927193880081177
-}

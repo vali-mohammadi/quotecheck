@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A year has passed since Ella Goodie, a 33-year-old mother of two from Scott, Louisiana, mysteriously vanished after picking up a passenger.\"]}, {\"id\": 2, \"quotes\": [\"was last in contact on March 9, 2022. That day, she informed her brother of her plans to ferry a passenger to Houston, Texas.\"]}, {\"id\": 3, \"quotes\": [\"Curiously, it was spotted in Louisiana only 12 hours later and was last seen in Dallas, Texas on March 10.\", \"A twist to the tale came when her SUV was discovered on April 1, 2022, sans Ella.\"]}, {\"id\": 4, \"quotes\": [\"Fransisco, the last known person to be with her, was convicted of unrelated charges in 2022.\", \"He had been released on bail and was due to commence a 30-year prison term on the very day Ella disappeared.\"]}, {\"id\": 5, \"quotes\": [\"The Scott Police Department urges anyone with pertinent information to come forward.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2291,
+ "output_tokens": 356,
+ "cost_usd": 0.012719999999999999,
+ "seconds": 5.2168378829956055
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Rand Paul, who today declared he's running for president of the United States\", \"His campaign team told reporters last week that his campaign announcement message would be about \\\"expanding the Republican Party\\\"\"]}, {\"id\": 2, \"quotes\": [\"a record that includes questioning landmark voting rights and civil rights legislation\", \"The problem for Paul, and the GOP at large, is that they don't back up their words with their policies.\"]}, {\"id\": 3, \"quotes\": [\"Paul has also questioned the Civil Rights Act, and even claimed that private business owners have a right to discriminate.\"]}, {\"id\": 4, \"problem\": \"the source says Paul dismissively answered a question about the Voting Rights Act, but does not say he opposes a more robust Act; condescending remarks at HBCUs are supported\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"his views are outdated, outside of the mainstream, and disqualifying for a man who wants to lead our country\"]}, {\"id\": 6, \"problem\": \"the source says the leader should not work to dismantle progress; it does not say the leader should work to build upon it\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"those of us listening today who he is hoping to include, heard nothing more than hype. I'm not buying it.\", \"The American people deserve better than Rand Paul.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2794,
+ "output_tokens": 1578,
+ "cost_usd": 0.0013476,
+ "seconds": 8.843715906143188
+}

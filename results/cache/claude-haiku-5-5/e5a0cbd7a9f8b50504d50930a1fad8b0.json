@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Olivia Munn will play the telepathic Psylocke in the follow-up to \\\"X-Men: Days of Future Past.\\\"\"]}, {\"id\": 2, \"problem\": \"source says she became a mainstay after joining the X-Men in 1987, not since the 1970s (she appeared in Captain Britain then)\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 1978,
- "output_tokens": 645,
- "cost_usd": 0.0007179,
- "seconds": 5.248564958572388
-}

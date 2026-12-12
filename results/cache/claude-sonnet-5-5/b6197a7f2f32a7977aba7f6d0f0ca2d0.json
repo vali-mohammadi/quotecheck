@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Texas has won a preliminary victory in a court battle against the Biden Administration over the removal of barbed wire\"]}, {\"id\": 2, \"quotes\": [\"After the state filed suit last week over Border Patrol agents snipping the barbed along the Rio Grande by hand\", \"barbed wire the state has installed to deter illegal immigrants along the banks of the Rio Grande\"]}, {\"id\": 3, \"quotes\": [\"the state says federal agents doubled down against their objections by using heavy machinery to remove even more of its barbed wire\"]}, {\"id\": 4, \"quotes\": [\"So the state sought - and won -an Emergency Order preventing the federal government from cutting or removing any more of its barbed wire barriers through November 13, 2023.\"]}, {\"id\": 5, \"quotes\": [\"A hearing on the State's original lawsuit is set for November 7, 2023.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2213,
+ "output_tokens": 312,
+ "cost_usd": 0.011968,
+ "seconds": 4.998847961425781
+}

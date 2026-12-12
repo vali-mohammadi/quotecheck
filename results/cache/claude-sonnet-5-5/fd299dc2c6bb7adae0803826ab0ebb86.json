@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Manning, who is serving a 35-year prison sentence for leaking thousands of classified documents, appears to have joined Twitter this week.\"]}, {\"id\": 2, \"quotes\": [\"she will be using a voice phone to dictate her tweets to  communications firm Fitzgibbon Media, which will post them on her behalf.\", \"She is not allowed Internet access in prison, according to The Guardian.\"]}, {\"id\": 3, \"quotes\": [\"\\\"It will be hard, but I don't want this Twitter feed to be a one-way street/conversation,\\\" Manning posted\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2041,
+ "output_tokens": 211,
+ "cost_usd": 0.01027,
+ "seconds": 7.203345775604248
+}

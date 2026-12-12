@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Edwards, a porter at the notorious Shamrock Motel\", \"a white woman, Iona Perry, accused him of kissing her\"]}, {\"id\": 2, \"quotes\": [\"a necktie fashioned into a noose, hanging on the steering wheel\", \"The investigation revealed seven individuals potentially implicated in Edwards\u2019 disappearance\"]}, {\"id\": 3, \"quotes\": [\"In 2016, the Federal Bureau of Investigation officially closed the case, yet Edwards\u2019 fate remains unknown.\", \"serves as a stark reminder of a dark period in our nation\u2019s history\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2435,
- "output_tokens": 664,
- "cost_usd": 0.0008188,
- "seconds": 6.828564167022705
-}

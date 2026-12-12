@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"my good friend and co-author who got a Nobel Prize in economics, once helped to run an experiment involving patients undergoing colonoscopies\"]}, {\"id\": 2, \"problem\": \"the source does not say the groups were split in half\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"the group for whom things ended well had significantly more positive recollections of the whole affair from its beginning\"]}, {\"id\": 4, \"quotes\": [\"8 out of 10 American taxpayers get a refund when they file their taxes\", \"That pays for a lot of stuff.\"]}, {\"id\": 5, \"quotes\": [\"Taxes are also overly complex\", \"the people are too busy spending their refunds\"]}, {\"id\": 6, \"quotes\": [\"various software and service providers offering to do the dreaded paperwork for free\", \"we are flooded with advertisements about America getting its billions back, without even having to pay to prepare the forms\"]}, {\"id\": 7, \"problem\": \"the source presents audit protection insurance as an upsell the providers hope for, not as something that gives customers a sense of security\", \"quotes\": []}, {\"id\": 8, \"quotes\": [\"The once dreaded Tax Day has become a happy spending spree for most Americans.\", \"the people are too busy spending their refunds\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3013,
+ "output_tokens": 1607,
+ "cost_usd": 0.0014058999999999999,
+ "seconds": 9.509584188461304
+}

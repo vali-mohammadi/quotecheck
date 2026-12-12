@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"RHONJ viewers call out Dolores Catania for getting \u2018too skinny\u2019\", \"has been working on herself since Season 13 of the Bravo show filmed.\"]}, {\"id\": 2, \"problem\": \"the source has a question (\\\"Are you starving yourself?\\\"), not an accusation; it says \\\"too skinny\\\", not \\\"too thin\\\"; and it does not mention health\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not say she denied any negative intentions; it only shows her caption\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"She captioned the post, \u201cthey can steal your recipe but the sauce won\u2019t taste the same \ud83e\udd2b\u201d\", \"There was also a cc for Kim Kardashian.\"]}, {\"id\": 5, \"quotes\": [\"she typically remains Switzerland regarding things between Teresa Giudice and Melissa Gorga.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2462,
- "output_tokens": 1566,
- "cost_usd": 0.0012752,
- "seconds": 11.408408880233765
-}

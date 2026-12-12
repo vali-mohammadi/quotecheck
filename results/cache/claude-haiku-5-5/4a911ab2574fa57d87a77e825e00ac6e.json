@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"We set Baltimore on fire this time.\", \"The word \\\"we\\\" is one of the great American words.\"]}, {\"id\": 2, \"quotes\": [\"We are the authors of every page of Baltimore's story.\", \"Don't tell me it's not your responsibility or mine.\"]}, {\"id\": 3, \"quotes\": [\"Both longstanding structural racism and personal irresponsibility are on display this week.\", \"a dearth of leaders willing to address it\"]}, {\"id\": 4, \"quotes\": [\"The event becomes simply a Rorschach test for left and right\", \"We cannot separate out the aspects of the problem that don't fit our preferred explanation\"]}, {\"id\": 5, \"quotes\": [\"are organizing each other to break the cycle of brokenness.\", \"build unlikely coalitions to create more opportunity.\"]}, {\"id\": 6, \"quotes\": [\"It's time to push each other out of our ideological and identity comfort zones and build unlikely coalitions to create more opportunity.\"]}, {\"id\": 7, \"quotes\": [\"It's time to act like we are all in charge.\", \"And there is no other \\\"we\\\" waiting in the wings.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3117,
+ "output_tokens": 1512,
+ "cost_usd": 0.0013792000000000001,
+ "seconds": 7.089156866073608
+}

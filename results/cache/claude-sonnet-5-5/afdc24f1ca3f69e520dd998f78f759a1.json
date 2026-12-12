@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Though they can be used by kids, these and other new coloring book titles are being marketed to stressed-out, work-addled adults, who want to benefit from the quiet zen that a coloring session can bring.\"]},\n{\"id\": 2, \"quotes\": [\"\\\"Adult coloring is absolutely a growing trend and consumers are really taking to the idea,\\\"\"]},\n{\"id\": 3, \"problem\": \"the source does not name USA Today as the report's origin\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"Though they can be used by kids, these and other new coloring book titles are being marketed to stressed-out, work-addled adults, who want to benefit from the quiet zen that a coloring session can bring.\"]},\n{\"id\": 5, \"problem\": \"the source does not say the books are promoted as an alternative to exercise or meditation; it links coloring to mindfulness and meditation\", \"quotes\": []},\n{\"id\": 6, \"quotes\": [\"Atlanta-based art therapist Susanne Fincher, who has published several coloring books, said coloring can lift the mood, reduce anxiety and relieve stress.\", \"\\\"Not only is it calming and good for your health, it's just fun!\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3307,
+ "output_tokens": 410,
+ "cost_usd": 0.017324,
+ "seconds": 5.24199104309082
+}

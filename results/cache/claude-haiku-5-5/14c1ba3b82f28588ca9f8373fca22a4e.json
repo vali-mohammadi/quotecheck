@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"a New York jury will again deliberate over a possible verdict against the man charged in his killing, Pedro Hernandez\", \"hardly anyone in America could help but see his face\"]}, {\"id\": 2, \"quotes\": [\"He confessed to police three years ago.\", \"His lawyer has said that he is mentally challenged, severely mentally ill and unable to discern whether he committed the crime or not.\"]}, {\"id\": 3, \"quotes\": [\"a New York judge ruled that Hernandez's confession and his waiving of his Miranda rights were legal, making the confession admissible in court.\"]}, {\"id\": 4, \"quotes\": [\"His photo's appearance on milk cartons after his May 1979 disappearance marked an era of heightened awareness of crimes against children.\", \"news media focused in on the search for him and other missing children\"]}, {\"id\": 5, \"problem\": \"the source ties the Center's creation to the 1984 Missing Children's Assistance Act, not to the Patz case\", \"quotes\": []}, {\"id\": 6, \"problem\": \"the source questions whether justice is possible, not whether a fair trial is possible\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2849,
+ "output_tokens": 1746,
+ "cost_usd": 0.0014426,
+ "seconds": 9.289957046508789
+}

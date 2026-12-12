@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"When I was elected to the Kentucky State Senate in 1967, I became the first woman and the first person of color to serve in the body.\", \"But that is what Rand Paul, who today declared he's running for president of the United States, is doing.\", \"But they can't actually appeal to the community unless they have a real commitment to the issues facing minority communities.  A quick survey of Sen. Paul's positions makes clear that he does not.\"]},\n{\"id\": 2, \"quotes\": [\"He's tried to brand himself as the GOP's minority outreach candidate.\", \"The problem for Paul, and the GOP at large, is that they don't back up their words with their policies.\"]},\n{\"id\": 3, \"quotes\": [\"But Paul has also questioned the Civil Rights Act, and even claimed that private business owners have a right to discriminate.\", \"his views are outdated, outside of the mainstream, and disqualifying for a man who wants to lead our country\"]},\n{\"id\": 4, \"quotes\": [\"When asked about the need for a more robust Voting Rights Act following the Supreme Court's dismantling of the law, Paul dismissively remarked, \\\"We have an African-American President.\\\"\"]},\n{\"id\": 5, \"quotes\": [\"But his record makes it very clear that his views are outdated, outside of the mainstream, and disqualifying for a man who wants to lead our country.\", \"The American people deserve a leader who won't disrespect their intelligence, who won't pander to them when it's convenient, and who won't work to dismantle the progress we have made over the last five decades.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2781,
+ "output_tokens": 520,
+ "cost_usd": 0.016319999999999998,
+ "seconds": 4.833620071411133
+}

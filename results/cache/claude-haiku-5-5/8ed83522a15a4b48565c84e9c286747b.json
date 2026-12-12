@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A team of scientists at Rice University has received $45 million in funding\", \"could potentially eradicate the cancer in as little as 60 days\"]}, {\"id\": 2, \"problem\": \"source says the system aims to improve immunotherapy outcomes, not that it does\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"will deliver immunotherapy drugs to the patient in a closed-loop system\", \"The chargeable devices will communicate wirelessly\"]}, {\"id\": 4, \"problem\": \"source says the technology aims to provide real-time tumor data and has the potential for better treatments; the summary states these as achieved\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"The first clinical trial will focus on recurrent ovarian cancer, with human trials expected to begin within five years.\"]}, {\"id\": 6, \"quotes\": [\"holds promise for a broad range of peritoneal cancers affecting various organs\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2434,
+ "output_tokens": 1344,
+ "cost_usd": 0.0011586,
+ "seconds": 9.84541392326355
+}

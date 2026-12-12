@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"We did it again, in another American city.\", \"Every time protests and violence break out in response to police brutality, the same depressing pattern breaks out.\"]}, {\"id\": 2, \"quotes\": [\"We created a polity in which racial inequity and economic inequality magnify each other unrelentingly.\", \"Both longstanding structural racism and personal irresponsibility are on display this week.\"]}, {\"id\": 3, \"quotes\": [\"The event becomes simply a Rorschach test for left and right\", \"What gets lost in this Groundhog Day replay of left-right frames\"]}, {\"id\": 4, \"quotes\": [\"Don't tell me it's not your responsibility or mine.\", \"No, we own them all.\", \"we can't keep opining about root causes without also supporting the parents and pastors\"]}, {\"id\": 5, \"quotes\": [\"build unlikely coalitions to create more opportunity.\"]}, {\"id\": 6, \"quotes\": [\"We are the authors of every page of Baltimore's story.\", \"It's time to act like we are all in charge.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3097,
+ "output_tokens": 1500,
+ "cost_usd": 0.0013692,
+ "seconds": 7.0991530418396
+}

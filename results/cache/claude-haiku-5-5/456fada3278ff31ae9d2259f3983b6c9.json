@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Felica tells Jag that Cirie wants to force Jag to break the tie\"]}, {\"id\": 2, \"quotes\": [\"Cirie wants to force Jag to break the tie and send Blue Kim out the door on eviction night.\"]}, {\"id\": 3, \"quotes\": [\"Jag won the Head of Household competition. He nominated Blue Kim and America Lopez for eviction.\", \"Jag won the Power of Veto competition\"]}, {\"id\": 4, \"quotes\": [\"He doesn't want her to leave angry, fearing she could become a bitter jury member.\"]}, {\"id\": 5, \"quotes\": [\"She worries that Cirie's plan was to expose her as the one who voted to keep Blue, making her next week's target.\"]}, {\"id\": 6, \"problem\": \"source does not say Bains revealed this; the chat is about Matt's plan to target Bains, and targeting Matt comes later with no 'after the double eviction' timing\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2346,
- "output_tokens": 1437,
- "cost_usd": 0.0011875,
- "seconds": 7.8475022315979
-}

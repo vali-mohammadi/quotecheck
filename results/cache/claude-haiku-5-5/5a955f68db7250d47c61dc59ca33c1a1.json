@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"after being hit by a car, apparently whacked on the head with a hammer in a misguided mercy killing and then buried in a field\"]}, {\"id\": 2, \"quotes\": [\"where she was found by a worker who took her to a vet for help\", \"She suffered a dislocated jaw, leg injuries and a caved-in sinus cavity\"]}, {\"id\": 3, \"quotes\": [\"she's incredibly gentle and loving\", \"Donors have already surpassed the $10,000 target, inspired by Theia's tale of survival against the odds\"]}, {\"id\": 4, \"quotes\": [\"She's also created a Facebook page to keep supporters updated.\"]}, {\"id\": 5, \"quotes\": [\"Any additional funds raised will be \\\"paid forward\\\" to help other animals.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2337,
+ "output_tokens": 763,
+ "cost_usd": 0.0008487,
+ "seconds": 5.283985137939453
+}

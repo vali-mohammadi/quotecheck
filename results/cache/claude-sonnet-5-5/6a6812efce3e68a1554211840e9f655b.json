@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Kanye West has settled a lawsuit with a paparazzi photographer he assaulted\", \"after the hip-hop star attacked him and tried to wrestle his camera from him in July 2013 at Los Angeles International Airport\"]},\n{\"id\": 2, \"quotes\": [\"West pleaded no contest last year to a misdemeanor count of battery over the scuffle.\", \"A judge sentenced him to two years' probation, as well as anger management sessions and community service.\"]},\n{\"id\": 3, \"quotes\": [\"Ramos and his lawyer, Gloria Allred, sought general and punitive damages in the civil suit, saying that West had interfered with the photographer's rights to pursue a lawful occupation.\"]},\n{\"id\": 4, \"quotes\": [\"The case had been set for trial next week, but Allred issued a statement Tuesday night saying Ramos' side had filed a dismissal \\\"because the case was settled to the satisfaction of the parties.\\\"\"]},\n{\"id\": 5, \"quotes\": [\"\\\"one important aspect of it was an apology by Kanye West to our client, Daniel Ramos.\\\"\", \"Her statement included a picture of West and Ramos shaking hands, which she said happened after the apology.\"]},\n{\"id\": 6, \"quotes\": [\"Beverly Hills Police investigated an incident in January 2014 in which West was accused of assaulting a man at a Beverly Hills chiropractor's office.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2366,
+ "output_tokens": 490,
+ "cost_usd": 0.014360000000000001,
+ "seconds": 8.162670135498047
+}

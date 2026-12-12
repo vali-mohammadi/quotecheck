@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Royal Caribbean and U.S. Government Partner to Evacuate Americans from Israel\", \"the New York Post reports that 2,500 Americans stranded in Israel were allowed to evacuate via the ship.\"]}, {\"id\": 2, \"quotes\": [\"Royal Caribbean later made the call to cancel all the voyages until November\", \"The U.S. government is assisting U.S. nationals and their immediate family members with a valid travel document to depart Haifa via sea for Cyprus on October 16, 2023.\", \"From Cyprus, it is anticipated that the American passengers can then fly the rest of the way home.\"]}, {\"id\": 3, \"quotes\": [\"In a case of taking lemons and making lemonade, Royal Caribbean has turned a humanitarian crisis \u2014 and a major disruption to its business \u2014 into a situation where it has helped potentially thousands.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2353,
+ "output_tokens": 669,
+ "cost_usd": 0.016097999999999998,
+ "seconds": 11.087218761444092
+}

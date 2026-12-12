@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the Department of Justice (DOJ) will begin to negotiate in earnest with the city to restructure the police department\"]}, {\"id\": 2, \"quotes\": [\"which the department has charged with engaging in a pattern and practice of racial discrimination\"]}, {\"id\": 3, \"quotes\": [\"Through illegal traffic stops and arrests, and the use of excessive force, the police department held town residents in bondage\", \"preyed disproportionately on the town's African-American residents\"]}, {\"id\": 4, \"problem\": \"the source says the mayor has not resigned and insists he will not, and it names no black mayor; only the police chief and town manager resigned\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"The Department of Justice's full-on negotiations with the leadership in Ferguson will determine the shape of the new Ferguson Police Department.\", \"Community activists and residents must ensure that Mayor James Knowles plans to represent their vision of new Ferguson Police Department.\"]}, {\"id\": 6, \"quotes\": [\"Ferguson holds up a mirror to flaws in our democratic system of government in towns across this country\", \"working class suburbs across the country, where the power and effectiveness of weak elected local government is inadequate to meet the needs of the population\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3883,
+ "output_tokens": 1250,
+ "cost_usd": 0.0014014000000000001,
+ "seconds": 6.205384969711304
+}

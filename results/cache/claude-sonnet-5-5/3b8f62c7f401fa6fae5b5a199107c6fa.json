@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Sen. Bernie Sanders of Vermont could make an announcement within days\", \"Hillary Clinton is about to get her first official challenger.\", \"a Democratic race that starts with Clinton as the overwhelming favorite\"]},\n{\"id\": 2, \"quotes\": [\"I don't think he can necessarily challenge Hillary Clinton in terms of donors and in terms of organization,\", \"But in terms of bringing the heat, bringing the fire, bringing that populist rhetoric, he'll be interesting to see\"]},\n{\"id\": 3, \"problem\": \"Biden is a Democrat, not on the Republican side; the source places him in the Democratic race\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"Ohio Gov. John Kasich is more visible of late\", \"But he isn't in a rush to make a formal declaration of candidacy.\", \"it's more about building donor relationships, building relationships in the early states, then maybe getting in when you have a little momentum.\"]},\n{\"id\": 5, \"problem\": \"the source speaks of millions on a path to legalization depending on the election, but does not call them undocumented or say this applies to both parties' stakes\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3211,
+ "output_tokens": 408,
+ "cost_usd": 0.01692,
+ "seconds": 5.176093816757202
+}

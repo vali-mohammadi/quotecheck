@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"a 33-year-old mother of two from Scott, Louisiana\", \"Ella, who balanced her time between driving for Lyft and offering independent rides\", \"was last in contact on March 9, 2022\"]}, {\"id\": 2, \"problem\": \"the source says the SUV was last seen in Dallas, not found there; the discovery location is not given\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"was convicted of unrelated charges in 2022\", \"He is currently in detention.\"]}, {\"id\": 4, \"quotes\": [\"The community remains hopeful, clinging to the belief that answers about Ella\u2019s whereabouts will soon surface\"]}, {\"id\": 5, \"quotes\": [\"The Scott Police Department urges anyone with pertinent information to come forward. Please reach out to them at 337-233-3715.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2290,
+ "output_tokens": 1170,
+ "cost_usd": 0.0010428,
+ "seconds": 6.819042921066284
+}

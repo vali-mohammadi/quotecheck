@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Olivia Munn will play the telepathic Psylocke\", \"Munn will join a cast that includes James McAvoy, Michael Fassbender and Jennifer Lawrence in the movie\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 1952,
- "output_tokens": 437,
- "cost_usd": 0.0006087,
- "seconds": 4.329728841781616
-}

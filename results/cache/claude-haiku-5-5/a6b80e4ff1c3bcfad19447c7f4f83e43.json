@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A grand jury in Dallas County, Texas, has decided not to indict two officers in the fatal shooting of Jason Harrison, a schizophrenic man\"]}, {\"id\": 2, \"quotes\": [\"The grand jury's decision not to indict means Officers John Rogers and Andrew Hutchins won't face criminal prosecution in the case.\", \"But the officers are still facing a wrongful death lawsuit from Harrison's family.\"]}, {\"id\": 3, \"problem\": \"the source says Harrison crashed into the garage door, not that he approached the officers\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"The Harrison family's lawsuit against Rogers and Hutchins says they should have used nonlethal means of defusing the situation\", \"when they and the department were aware of Harrison's condition\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2342,
- "output_tokens": 1123,
- "cost_usd": 0.0010297000000000001,
- "seconds": 5.835791826248169
-}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not say Cirie plans to use jury power; it only says she wants Jag to break the tie and send Blue out\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"When Felica refused to get on board, she decided they should force the voting to two for America and two for Blue, forcing Jag to break the tie.\"]}, {\"id\": 3, \"problem\": \"the source says nothing about Cirie changing her mind or voting to save America\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source does not say the eviction is delayed or that Blue gets to make an argument; it says Jag will tell Blue she is leaving Wednesday\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2302,
- "output_tokens": 952,
- "cost_usd": 0.0009362000000000001,
- "seconds": 7.268420219421387
-}

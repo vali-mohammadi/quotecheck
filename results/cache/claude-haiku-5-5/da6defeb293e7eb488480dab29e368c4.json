@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Panic. Tears. Fear.\", \"a massive 7.8 magnitude earthquake struck around midday\"]}, {\"id\": 2, \"quotes\": [\"after a wave of relentless aftershocks, many people still were too scared to go back inside any buildings\"]}, {\"id\": 3, \"quotes\": [\"Others crowded around rubble, including men and women racing to rescue those trapped.\"]}, {\"id\": 4, \"quotes\": [\"the hundreds already confirmed dead, not to mention the hundreds more who suffered injuries\"]}, {\"id\": 5, \"quotes\": [\"Some of the historical sites are completely devastated.\", \"They're confused and scared.\"]}, {\"id\": 6, \"quotes\": [\"no power and no water supply in Lalitpur area, but people are helping each other with food and other items\"]}, {\"id\": 7, \"quotes\": [\"The shake was like nothing I have experienced in my 57 years.\"]}, {\"id\": 8, \"quotes\": [\"My family is traumatised.\", \"Strong aftershocks are keeping most of us up!\"]}, {\"id\": 9, \"quotes\": [\"The main landmark in Kathmandu is a spire, Dharahara, and it has fallen down\", \"News of multiple building collapses.\"]}, {\"id\": 10, \"problem\": \"the source only says the airport is reportedly damaged and it is unclear if it is open; it does not confirm the airport was damaged, though helicopters flying is supported\", \"quotes\": []}, {\"id\": 11, \"problem\": \"the source says people are hoping they know what to do, not waiting for further instructions\", \"quotes\": []}, {\"id\": 12, \"quotes\": [\"People are confused.\", \"Everyone is very scared.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3166,
+ "output_tokens": 1642,
+ "cost_usd": 0.001454,
+ "seconds": 8.103392124176025
+}

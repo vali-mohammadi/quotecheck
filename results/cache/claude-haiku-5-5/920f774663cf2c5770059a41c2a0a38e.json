@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Six people were hurt after an explosion at a controversial chemical plant in China's southeastern Fujian province sparked a huge fire\"]}, {\"id\": 2, \"quotes\": [\"a reportedly carcinogenic chemical used in the production of polyester films and fabrics\"]}, {\"id\": 3, \"quotes\": [\"The blast occurred at an oil storage facility Monday night after an oil leak\", \"residents living close to the plant had heard the explosion and took to Weibo to post photos of the fire\"]}, {\"id\": 4, \"quotes\": [\"The plant was hit by another explosion in July 2013, although there were no reports of casualties or toxic leaks at the time\"]}, {\"id\": 5, \"quotes\": [\"the construction of PX plants has sparked protests, which have occasionally turned violent, in several cities in recent years\"]}, {\"id\": 6, \"quotes\": [\"The Zhangzhou plant was slated for Xiamen\", \"provoked an angry backlash in 2007 due to pollution concerns and prompted the local government to relocate the factory\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2079,
- "output_tokens": 1278,
- "cost_usd": 0.0010546000000000002,
- "seconds": 9.22161602973938
-}

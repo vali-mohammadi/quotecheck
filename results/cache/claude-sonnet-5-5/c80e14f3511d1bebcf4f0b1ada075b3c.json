@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"We set Baltimore on fire this time.\", \"The word \\\"we\\\" is one of the great American words.\"]},\n{\"id\": 2, \"quotes\": [\"\\\"Don't lump me in with them. I didn't have anything to do with it.\\\" To which the only real answer can be: Stop kidding yourself.\", \"We are the authors of every page of Baltimore's story. Don't tell me it's not your responsibility or mine.\"]},\n{\"id\": 3, \"quotes\": [\"Both longstanding structural racism and personal irresponsibility are on display this week.\", \"Both an inherited, multigenerational lack of opportunity and a dearth of leaders willing to address it.\", \"We enslaved Africans.\"]},\n{\"id\": 4, \"quotes\": [\"The event becomes simply a Rorschach test for left and right, and each side sees in the rioting confirmation of its prior views.\", \"We cannot separate out the aspects of the problem that don't fit our preferred explanation\"]},\n{\"id\": 5, \"problem\": \"the source calls for building coalitions to create opportunity, but does not call for a collective effort to break the cycle of violence for all individuals; it only mentions neighbors organizing to break the cycle\", \"quotes\": []},\n{\"id\": 6, \"quotes\": [\"It's time to push each other out of our ideological and identity comfort zones and build unlikely coalitions to create more opportunity.\"]},\n{\"id\": 7, \"quotes\": [\"It's time to act like we are all in charge. Because we are. And there is no other \\\"we\\\" waiting in the wings.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3092,
+ "output_tokens": 522,
+ "cost_usd": 0.017584,
+ "seconds": 6.309553861618042
+}

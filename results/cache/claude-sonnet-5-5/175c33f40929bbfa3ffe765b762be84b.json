@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"\\\"Are you going to bless me and let me find a diamond today?\\\" That was Susie Clark's prayer on April 23, according to the state park service.\", \"Soon after, Clark, who is from Evening Shade, Arkansas, saw a 3.69-carat white, teardrop-shaped diamond in the plowed field.\"]}, {\"id\": 2, \"quotes\": [\"Inspired by her prayer, Clark named it the Hallelujah Diamond.\", \"The diamond, which is the largest found at the park so far this year\", \"It's the 122nd diamond found at Crater of Diamonds this year.\"], \"problem\": \"\"}, {\"id\": 3, \"quotes\": [\"Visitors get to keep what they find at the state park's 37.5-acre search field\"]}, {\"id\": 4, \"problem\": \"the source does not say the park was named one of America's natural wonders; '50 states, 50 spots: Natural wonders' is only a link/section heading, not a statement about the park\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2327,
+ "output_tokens": 341,
+ "cost_usd": 0.012714,
+ "seconds": 4.219181060791016
+}

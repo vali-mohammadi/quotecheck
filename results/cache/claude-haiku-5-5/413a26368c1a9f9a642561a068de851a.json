@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the man suspected by Kenyan authorities of being the \\\"mastermind\\\" behind the atrocity\", \"were brutally massacred when Al-Shabaab militants invaded the campus in Garissa\", \"once taught here\"]}, {\"id\": 2, \"quotes\": [\"Al-Shabaab militants invaded the campus in Garissa\", \"When he left the Madrassa, he joined Al-Shabaab\"]}, {\"id\": 3, \"quotes\": [\"Mohamud is in command of an Al-Shabaab militia based near Kenya's long, porous border with Somalia\", \"believed to be responsible for numerous cross-border attacks into Kenya\"]}, {\"id\": 4, \"quotes\": [\"The Kenyan government is concerned that Al-Shabaab is recruiting disaffected youth from inside the country.\"]}, {\"id\": 5, \"quotes\": [\"Sheikh Khalif insists his Madrassa has nothing to do with Mohamud's extreme, violent ideas.\", \"recalls Sheikh Khalif Abdi Hussein, the principal at the Madrassa\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2645,
+ "output_tokens": 1324,
+ "cost_usd": 0.0011908,
+ "seconds": 9.784026861190796
+}

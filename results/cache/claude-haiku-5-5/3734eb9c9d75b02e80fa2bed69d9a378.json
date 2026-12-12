@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Felica Exposes Cirie's Voting Plan To Jag, Chaos Erupts\", \"Felica reveals that Cirie wanted to keep Blue over America.\"]}, {\"id\": 2, \"quotes\": [\"Felica tells Jag that Cirie wants to force Jag to break the tie\"]}, {\"id\": 3, \"quotes\": [\"Jag won the Head of Household competition.\", \"He doesn't want her to leave angry, fearing she could become a bitter jury member.\"]}, {\"id\": 4, \"quotes\": [\"She worries that Cirie's plan was to expose her as the one who voted to keep Blue, making her next week's target.\"]}, {\"id\": 5, \"quotes\": [\"Jag plans to chat with Matt later about the bombshell of him planning to target him during the double eviction.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2326,
- "output_tokens": 1320,
- "cost_usd": 0.0011250000000000001,
- "seconds": 7.981070280075073
-}

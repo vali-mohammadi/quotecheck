@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Sue and Johnny Storm's father initiates the project that ends up giving the foursome their powers.\", \"promises a very different take on the classic Marvel comics characters\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Pratt's scientist character knows dinosaurs better than anyone. After a genetically modified mutant dinosaur escapes from an island theme park along with others, he takes charge of a mission to contain the dangerous creatures.\"]}, {\"id\": 4, \"quotes\": [\"The movie is first in the rampaging-dino franchise since \\\"Jurassic Park III\\\" in 2001.\", \"the dinosaurs have learned to communicate with each other.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 1987,
- "output_tokens": 1470,
- "cost_usd": 0.0011321999999999999,
- "seconds": 7.924542188644409
-}

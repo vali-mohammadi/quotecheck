@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"arrested Baltimore police on the morning of April 12 without incident, according to police\"]}, {\"id\": 2, \"problem\": \"the source does not mention protests or questions about police brutality\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"police released a more detailed timeline of events on Monday\", \"We want to clear up some of the confusions that may exist\"]}, {\"id\": 4, \"quotes\": [\"Both individuals start running southbound as officers begin pursuing them\", \"where Gray gave up without the use of force, according to Rodriguez\"]}, {\"id\": 5, \"quotes\": [\"the van's driver says he believes Gray is acting \\\"irate\\\" in the back\", \"Gray is placed in leg irons and put back in the wagon\"]}, {\"id\": 6, \"problem\": \"the source describes one stop and one check-on by the driver, not several stops with checks at each\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"Gray asks for an inhaler\"]}, {\"id\": 8, \"problem\": \"the source says Gray could not talk or breathe when taken out of the van, not that he was unresponsive\", \"quotes\": []}, {\"id\": 9, \"quotes\": [\"An autopsy on Gray's body was done on Monday, according to Rodriguez\", \"there was no evidence that force was used against Gray\"]}, {\"id\": 10, \"quotes\": [\"I don't know if it happened prior to him getting into the van or while he was in the van\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2766,
- "output_tokens": 1854,
- "cost_usd": 0.00148,
- "seconds": 12.94111704826355
-}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"That was followed by a call to a doctor, then her removal from the plane.\", \"\\\"You're taking me off the airplane because I don't have a doctor's note saying I can fly,\\\" a woman is heard saying.\", \"because I have cancer and no note to fly.\\\"\"]}, {\"id\": 2, \"problem\": \"The source does not say Sedway's later flight went without any issues, and it does not link that to the policy decision. The source only says the decision may not have been right.\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2251,
- "output_tokens": 941,
- "cost_usd": 0.0009205000000000001,
- "seconds": 7.800093173980713
-}

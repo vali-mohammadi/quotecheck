@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The people of Nepal are still trying to recover from two major earthquakes and a mudslide.\"]}, {\"id\": 2, \"quotes\": [\"We have vetted a list of organizations working in Nepal that have created specific funds for relief efforts\"]}, {\"id\": 3, \"quotes\": [\"Nepal Red Cross Society.\", \"ActionAid USA.\", \"AmeriCares.\", \"CARE.\", \"Save the Children.\", \"UNICEF.\", \"World Vision.\"]}, {\"id\": 4, \"problem\": \"source says the daily struggle is in many parts of the country, not all people; it says 'something you can do to make an impact', not 'any support' making a 'significant' impact\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2074,
+ "output_tokens": 823,
+ "cost_usd": 0.0008261,
+ "seconds": 5.20789909362793
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"At least 54 people have died and 15 others are missing after a Russian fishing vessel sank off the Kamchatka Peninsula\", \"The Dalniy Vostok freezer trawler -- a commercial fishing vessel -- was carrying 132 people, the ministry said.\", \"the trawler going down in the Sea of Okhotsk within 15 minutes of getting into difficulties\"]}, {\"id\": 2, \"quotes\": [\"The Dalniy Vostok freezer trawler -- a commercial fishing vessel -- was carrying 132 people, the ministry said. Of the people on board, 78 were Russians.\", \"The 54 others were foreign nationals from Myanmar, Ukraine, Lithuania and Vanuatu\"]}, {\"id\": 3, \"quotes\": [\"The most likely cause of the shipwreck was collision with an obstacle which damaged the hull, the official spokesman of Russia's Investigative Committee, Vladimir Markin, is quoted as saying.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1913,
+ "output_tokens": 350,
+ "cost_usd": 0.011148,
+ "seconds": 5.646223783493042
+}

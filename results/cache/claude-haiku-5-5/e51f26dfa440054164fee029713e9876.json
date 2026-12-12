@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"when Confederate Gen. Robert E. Lee dramatically surrendered his approximately 28,000 troops to Union General Ulysses S. Grant at Appomattox Courthouse (McLean House) in Virginia.\", \"But the carnage was now about to end.\"]}, {\"id\": 2, \"quotes\": [\"Over 600,000 Americans -- Northerners and Southerners alike -- had perished in the bloody Civil War.\", \"All 11,000 acres of his Virginia land holdings had been stripped from him by the U.S. government.\"]}, {\"id\": 3, \"quotes\": [\"It was Palm Sunday and in the spirit of Christian reconciliation Grant ordered that no celebration occur within Union Army ranks.\"]}, {\"id\": 4, \"quotes\": [\"They would be paroled, not condemned to prison camps.\", \"Rebel officers were even allowed to maintain their sidearms.\", \"Personal property of Southerners would now be respected.\", \"Even rations were provided by Grant for Lee's hungry soldiers.\"]}, {\"id\": 5, \"quotes\": [\"rendezvousing with his sick wife Mary Curtis Lee at a spare apartment.\", \"he was distraught\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3729,
+ "output_tokens": 1883,
+ "cost_usd": 0.0016871,
+ "seconds": 10.085792064666748
+}

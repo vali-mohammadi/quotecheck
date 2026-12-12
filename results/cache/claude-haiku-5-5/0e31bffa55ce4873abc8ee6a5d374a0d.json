@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"plans are underway to lure foreign tourists and investors back to Juarez\", \"U.S. investment is making a comeback\"]}, {\"id\": 2, \"quotes\": [\"the city averaged 8.5 killings per day\", \"so far this year there have been 89 killings\"]}, {\"id\": 3, \"quotes\": [\"The government cleaned up corruption within the local police force, and fired or arrested a lot of bad cops who were helping the cartels.\"]}, {\"id\": 4, \"quotes\": [\"The turf war between the Juarez and Sinaloa cartels essentially ended, with the Sinaloa cartel claiming victory in the battle for the trafficking route in Juarez.\"]}, {\"id\": 5, \"problem\": \"the source calls the warning change a sign of progress but does not say it resulted from the city becoming safer\", \"quotes\": []}, {\"id\": 6, \"problem\": \"source does not say local residents are optimistic; the local expert Meza describes a 'compromised future'\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"there's a long way to go\", \"We're still working out the corruption in the city.\", \"life is back.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3628,
- "output_tokens": 1736,
- "cost_usd": 0.0015934,
- "seconds": 10.879875898361206
-}

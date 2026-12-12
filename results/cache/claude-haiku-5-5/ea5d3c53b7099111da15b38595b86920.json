@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The California Department of Motor Vehicles (DMV) is urging residents to take a step towards hassle-free travel within the United States by obtaining their REAL ID.\"]}, {\"id\": 2, \"problem\": \"source says approximately 15.5 million, not over; the 185,842 is an increase in people who acquired a REAL ID, not in monthly applications\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Without it, you may experience delays and inconveniences when boarding domestic flights or accessing secure federal facilities.\"]}, {\"id\": 4, \"problem\": \"source says the Social Security number is required with exceptions that may apply; statement omits the exceptions\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2092,
+ "output_tokens": 1618,
+ "cost_usd": 0.0012272,
+ "seconds": 10.48627781867981
+}

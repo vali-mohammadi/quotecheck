@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Olivia Munn will play the telepathic Psylocke in the follow-up to \\\"X-Men: Days of Future Past.\\\"\", \"Munn will join a cast that includes James McAvoy, Michael Fassbender and Jennifer Lawrence in the movie\"]}]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 1971,
- "output_tokens": 112,
- "cost_usd": 0.009,
- "seconds": 3.809290885925293
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The Chrisley Knows Best star revealed she was seeing former Auburn player Robert Shiver last month, and now she is double dating with her brother, Grayson Chrisley, and his girlfriend.\"]},\n{\"id\": 2, \"quotes\": [\"Over the weekend, the Chrisley siblings took in a Zach Bryan performance, where the couples wore matching shirts.\"]},\n{\"id\": 3, \"quotes\": [\"Seeing the Unlocked with Savannah Chrisley podcast host spending time with someone and being in a serious dating situation hasn\u2019t happened since she was on and off with her ex-fiance, Nic Kerdiles.\"]},\n{\"id\": 4, \"quotes\": [\"Savannah Chrisley took guardianship over him and their younger sister/niece, Chloe, last November\", \"Robert has children, which helps because Savannah is very serious about being there for her siblings.\"]},\n{\"id\": 5, \"quotes\": [\"Robert may be a newer man, but she is already gushing over him.\", \"I want to protect and love\"]},\n{\"id\": 6, \"quotes\": [\"She also went on to say that \u201cGod knew\u201d what they both needed.\", \"Robert has children, which helps because Savannah is very serious about being there for her siblings.\"]},\n{\"id\": 7, \"quotes\": [\"Robert must be divorced before they can move toward anything super serious.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2557,
+ "output_tokens": 1046,
+ "cost_usd": 0.020684,
+ "seconds": 9.120004177093506
+}

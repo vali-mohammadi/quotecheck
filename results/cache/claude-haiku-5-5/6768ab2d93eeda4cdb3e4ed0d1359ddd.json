@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"was also the father of four children and served in the Coast Guard\", \"his kids loved him\"]}, {\"id\": 2, \"problem\": \"the source says eight shots were fired and five struck Scott, not that he was shot eight times\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source gives the child support idea as the lawyer's speculation, not a family belief, and says nothing about the family calling for justice\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source says the family was traumatized but does not say they are seeking answers\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2326,
+ "output_tokens": 960,
+ "cost_usd": 0.0009450000000000001,
+ "seconds": 7.362494945526123
+}

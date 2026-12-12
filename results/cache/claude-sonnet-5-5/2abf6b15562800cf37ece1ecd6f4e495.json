@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"ESPN's Britt McHenry this week found herself in the news, rather than reporting on it, after a video surfaced showing her berating and belittling an employee of a tow company in Arlington, Virginia.\"]},\n{\"id\": 2, \"quotes\": [\"as caught on tape and eventually uploaded to LiveLeak\", \"The video that was released -- by the tow company -- was heavily edited\", \"\\\"I wouldn't work at a scumbag place like this.\"]},\n{\"id\": 3, \"quotes\": [\"Makes my skin crawl even being here.\\\"\"]},\n{\"id\": 4, \"quotes\": [\"the #firebrittmchenry hashtag was already trending on Twitter\"]},\n{\"id\": 5, \"quotes\": [\"McHenry quickly issued an apology, blaming the incident on a moment of intense frustration\"]},\n{\"id\": 6, \"quotes\": [\"ESPN, meanwhile, announced that McHenry would be suspended for a week.\"]},\n{\"id\": 7, \"quotes\": [\"what's also troubling is how quickly and gleefully the rest of us issued blame on McHenry without fully knowing\", \"was heavily edited and included only McHenry's responses, not the comments of the employee who may have provoked her\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2974,
+ "output_tokens": 1080,
+ "cost_usd": 0.022692,
+ "seconds": 11.342367172241211
+}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"some followers are concerned she is \u201ctoo skinny\u201d now.\"]}, {\"id\": 2, \"quotes\": [\"She has admitted to using Ozempic to aid in weight loss\", \"Many expressed concern for the RHONJ star, but she didn\u2019t seem bothered by the comments.\"]}, {\"id\": 3, \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2230,
- "output_tokens": 800,
- "cost_usd": 0.0008458000000000001,
- "seconds": 5.739262104034424
-}

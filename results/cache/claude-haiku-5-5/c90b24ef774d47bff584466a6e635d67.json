@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"a girl with cystic fibrosis messaged a boy with cystic fibrosis\", \"Cystic fibrosis patients shouldn't be near each other because they can share infections that could cripple their already fragile lungs\"]}, {\"id\": 2, \"quotes\": [\"They realized they were falling in love.\", \"Their health quickly deteriorated, and within months, the new husband and wife went on oxygen full time.\"]}, {\"id\": 3, \"quotes\": [\"Dalton's came first, and on November 17, he had his transplant.\", \"Today, Katie waits in limbo in her hospital bed, hoping that the three parties\"]}, {\"id\": 4, \"quotes\": [\"Kentucky Medicaid denied his plea\", \"saying the medical center had declined to enroll as a Kentucky Medicaid provider\"]}, {\"id\": 5, \"quotes\": [\"UPMC wants to help Katie, and our physicians and staff have done everything possible to make that happen\", \"Today, Katie waits in limbo in her hospital bed\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 4529,
- "output_tokens": 1490,
- "cost_usd": 0.0016506,
- "seconds": 9.898738861083984
-}

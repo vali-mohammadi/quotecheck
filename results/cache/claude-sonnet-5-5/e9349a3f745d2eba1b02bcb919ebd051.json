@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Twenty years later, domestic terror threats range from white supremacists to eco-terrorists to anti-government extremists and radical separatist groups, according to the FBI.\", \"These are the FBI's most-wanted domestic terrorist fugitives:.\"]}, {\"id\": 2, \"quotes\": [\"Donna Joan Borup, an alleged member of the May 19th Communist Organization\", \"a group of political radicals associated with the Black Liberation Army robbed $1.6 million from a Brink's truck in Nanuet, New York\", \"said to be affiliated with ELF, the Earth Liberation Front, or the Animal Liberation Front (ALF)\"]}, {\"id\": 3, \"quotes\": [\"Cheri Laverne Dalton is wanted for her alleged involvement in the Brinks Armored Car robbery on October 20, 1981\", \"Leo Frederick Burt, a 22-year-old aspiring journalist at the time, was part of a group that bombed a building at the University of Wisconsin in 1970\", \"Elizabeth Anna Duke is wanted for her alleged involvement in a string of crimes spanning the late 1970s through the early 1980s\"]}, {\"id\": 4, \"quotes\": [\"Dalton has ties to Havana, Cuba, and St. Croix, Virgin Islands.\", \"He has ties to New York, Boston, and Peterborough, Ontario.\", \"The FBI says she may have ties to Oregon, France, Switzerland, Algeria, Jordan and Cuba.\"]}, {\"id\": 5, \"problem\": \"the source says the hunt and cases stay open, but does not say the fugitive search is meant to prevent future attacks\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5100,
+ "output_tokens": 1772,
+ "cost_usd": 0.038116,
+ "seconds": 15.454915285110474
+}

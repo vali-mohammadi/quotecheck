@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The puzzling problem went viral after Singapore television host Kenneth Kong posted it to Facebook.\"]}, {\"id\": 2, \"problem\": \"the source says Albert and Bernard are friends of Cheryl, but does not say they are boys\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1956,
+ "output_tokens": 109,
+ "cost_usd": 0.00891,
+ "seconds": 5.906819105148315
+}

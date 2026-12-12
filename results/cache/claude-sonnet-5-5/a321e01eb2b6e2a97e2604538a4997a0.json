@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"After over two months on the run, the escaped inmate Naseem Roulack has been captured, Virginia Department of Corrections (VADOC) announced.\", \"Roulack, a 21-year-old who is also known was Lil Nas, escaped on August 12\"]},\n{\"id\": 2, \"quotes\": [\"Roulack, a 21-year-old who is also known was Lil Nas, escaped on August 12 at around 5:50 a.m. from Bon Secours St. Mary\u2019s Hospital in Henrico\", \"He was there seeking treatment and was supposed to be under the watch of two corrections officers. But both admitted to being sleep when he escaped, VADOC said.\"]},\n{\"id\": 3, \"problem\": \"the source says the metal leg cuffs should have been reapplied after the MRI, not that the nylon flex cuffs on wrists and legs should have been swapped for metal ones; the wrist cuffs were meant to stay flex cuffs\", \"quotes\": []},\n{\"id\": 4, \"quotes\": [\"When Roulack escaped, he was serving a 13-year sentence at Greensville Correctional Center for aggravated malicious wounding, grand larceny and hit and run.\", \"After his escape from the hospital, Roulack was implicated in a Montgomery County, MD armed carjacking and kidnapping incident\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2362,
+ "output_tokens": 459,
+ "cost_usd": 0.014034000000000001,
+ "seconds": 7.748281717300415
+}

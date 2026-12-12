@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It was a work about identity even though we don't see faces\", \"Rasti, whose yearlong project was part of her studies\"]}, {\"id\": 2, \"quotes\": [\"Homosexuality is illegal.\", \"You can be executed if convicted of engaging in sexual acts.\", \"Kissing another person of the same sex can earn corporal punishment, like lashes.\"]}, {\"id\": 3, \"quotes\": [\"Others have been pressured to undergo gender reassignment.\"]}, {\"id\": 4, \"problem\": \"the source does not say Rasti spent a year in Denizli (only that the project was yearlong), and it describes the refugees as 'in limbo', not settled\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Rasti, a photographer for four years, used her Mamiya 7 to give people a view into the spirit of these refugees.\", \"they cannot earn a living in Turkey and it take years to getting papers to go to a new country\"]}, {\"id\": 6, \"quotes\": [\"Rasti hopes her photos spark dialogue.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2729,
+ "output_tokens": 1686,
+ "cost_usd": 0.0013886,
+ "seconds": 8.862969875335693
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"these and other new coloring book titles are being marketed to stressed-out, work-addled adults\", \"Adult coloring is absolutely a growing trend\"]}, {\"id\": 2, \"quotes\": [\"The trend doesn't seem to be letting up.\", \"The demand is increasing exponentially as the word spreads.\"]}, {\"id\": 3, \"problem\": \"the source does not mention USA Today or any report by it\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"who want to benefit from the quiet zen that a coloring session can bring\"]}, {\"id\": 5, \"problem\": \"the source does not present coloring as an alternative to exercise or meditation\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Not only is it calming and good for your health, it's just fun!\", \"coloring can lift the mood, reduce anxiety and relieve stress\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3327,
+ "output_tokens": 1229,
+ "cost_usd": 0.0012797,
+ "seconds": 6.799795866012573
+}

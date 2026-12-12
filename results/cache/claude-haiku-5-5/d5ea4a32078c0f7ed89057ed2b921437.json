@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"an anti-terrorism court granted Lakhvi bail last year\", \"more than 160 people dead in Mumbai\"]}, {\"id\": 2, \"quotes\": [\"that this has reinforced the perception that Pakistan has a dual policy on dealing with terrorists\"]}, {\"id\": 3, \"quotes\": [\"It would not be proper to cast aspersions on Pakistan's commitment to countering terrorism\", \"The Foreign Office also blamed what it said was India's delay in cooperating in the case, saying it \\\"weakened the prosecution.\\\"\"]}, {\"id\": 4, \"problem\": \"the source says Lakhvi was released and still faces trial, not that he is a fugitive\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2441,
+ "output_tokens": 526,
+ "cost_usd": 0.000751,
+ "seconds": 5.63837194442749
+}

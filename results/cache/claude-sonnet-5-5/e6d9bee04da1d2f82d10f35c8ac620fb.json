@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Wedding bells are ringing for Sonny (Maurice Benard) and Nina (Cynthia Watros) \u2014 or are they?\", \"The elopement was a dream come true for Nina with the secrets she\u2019s hiding, but will they blow her entire future apart?\"]}, {\"id\": 2, \"quotes\": [\"Lois (Rena Sofer) is back in Port Charles.\", \"Long-time General Hospital viewers are excited to see Rena reprise the role she originated 30 years ago.\"]}, {\"id\": 3, \"quotes\": [\"Michael is on the phone demanding to know who the one behind Carly (Laura Wright) and Drew\u2019s (Cameron Mathison) legal issues\", \"But if he does, Nina can kiss her entire life with Sonny goodbye.\"]}, {\"id\": 4, \"problem\": \"the source only says Carly presumably meets Alexis about exposing the judge who gave a harsh sentence, and never calls the judge corrupt; it also says no one seems too concerned about Ava, which conflicts with 'despite concerns from her loved ones'\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"A return to Port Charles after decades away has long-time GH fans waiting to see how everything plays out.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2430,
+ "output_tokens": 964,
+ "cost_usd": 0.019355999999999998,
+ "seconds": 11.760247945785522
+}

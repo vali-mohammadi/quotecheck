@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Arsenal kept their slim hopes of winning this season's English Premier League title alive by beating relegation threatened Burnley 1-0\", \"A first half goal from Welsh international Aaron Ramsey was enough to separate the two sides\"]}, {\"id\": 2, \"quotes\": [\"it took the north london club to within four points of first placed Chelsea\", \"But Chelsea have two games in hand\"]}, {\"id\": 3, \"quotes\": [\"Arsenal have been in superb form since the start of the year\", \"showing more of the midfield pragmatism epitomized by the likes of Francis Coquelin\"]}, {\"id\": 4, \"problem\": \"source does not say Villa were in the relegation zone or moved out of it; it only says the win gave them 'breathing space'; West Brom loss is supported\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"saw his team lose 4-1 at home against form team Crystal Palace\", \"Democratic Republic of Congo international Yannick Bolasie scored Crystal Palace's first ever hat trick in the Premier League\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2477,
+ "output_tokens": 1773,
+ "cost_usd": 0.0013817,
+ "seconds": 12.057937860488892
+}

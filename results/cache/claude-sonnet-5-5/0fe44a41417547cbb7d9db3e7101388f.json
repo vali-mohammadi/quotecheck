@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"About 150,000 years ago -- give or take 20,000 -- a guy fell into a well.\", \"The Altamura Man became the oldest Neanderthal to have his DNA extracted by researchers.\", \"Scientists in southern Italy have known about him since 1993\"]}, {\"id\": 2, \"quotes\": [\"The Altamura Man became the oldest Neanderthal to have his DNA extracted by researchers.\"]}, {\"id\": 3, \"problem\": \"the source says nothing about Altamura Man creating art; the calcite pebbles are natural deposits\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source says scientists only hope to be able to sequence his DNA, not that sequencing is under way\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2208,
+ "output_tokens": 529,
+ "cost_usd": 0.014117999999999999,
+ "seconds": 6.093158721923828
+}

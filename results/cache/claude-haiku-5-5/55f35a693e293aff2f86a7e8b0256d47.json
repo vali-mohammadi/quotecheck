@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Tensions ran high in a California neighborhood recently, with a dispute centered around children's chalk drawings on a local sidewalk.\"]}, {\"id\": 2, \"problem\": \"the source says the woman asked him to stop his kids drawing; it does not say she accused him of failing to teach respect for property\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"the woman makes an insensitive comment about the man's ethnicity\"]}, {\"id\": 4, \"problem\": \"the source says it is uncertain whether a formal complaint was lodged, not that none was filed\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2336,
+ "output_tokens": 654,
+ "cost_usd": 0.000794,
+ "seconds": 4.747578859329224
+}

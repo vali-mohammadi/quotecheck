@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"In a story that has puzzled investigators for decades, the mysterious disappearance of Mary Ann Johnson has garnered more questions than answers.\", \"Authorities have yet to name a clear person of interest.\"]}, {\"id\": 2, \"quotes\": [\"days before Christmas in 1994, Mary Ann was approached by three men\", \"the men confessed to Mary Ann about this contract but chose to walk away without harming her\"]}, {\"id\": 3, \"quotes\": [\"January 19, 1994, marks the last confirmed sighting of Mary Ann.\", \"Working as an account representative at Robinson\u2019s May Department Store in Los Angeles\"]}, {\"id\": 4, \"quotes\": [\"Mary Ann informed her colleagues that she had plans to meet her estranged husband, Andrew Johnson, the following day.\", \"Yet, Andrew contradicted this statement, admitting to speaking to Mary Ann on the day she went missing but denying any scheduled meeting.\"]}, {\"id\": 5, \"quotes\": [\"Mary Ann\u2019s vehicle was found parked at the restaurant on January 26.\", \"They also co-owned a now-defunct restaurant in Van Nuys, California, named Louisiana West.\"]}, {\"id\": 6, \"quotes\": [\"While updates on Mary Ann\u2019s case have been few and far between, she is officially listed as an endangered missing person.\"]}, {\"id\": 7, \"quotes\": [\"Authorities have yet to name a clear person of interest.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2448,
+ "output_tokens": 1209,
+ "cost_usd": 0.021878,
+ "seconds": 13.268949747085571
+}

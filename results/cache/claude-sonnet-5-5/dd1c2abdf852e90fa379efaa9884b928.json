@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"That 77-cent wage gap statistic is grossly overstated.\"]}, {\"id\": 2, \"quotes\": [\"that doesn't control for any of the important factors that go into determining one's salary such as education, profession, title, time spent in the workforce and time spent in the office each day, to name a few.\"]}, {\"id\": 3, \"quotes\": [\"When we do control for these variables, a much smaller wage gap persists of about 4-6 cents, some of which may be the result of gender discrimination, but also is likely a function of women's choices and different behavior, such as not negotiating as often as men do\"]}, {\"id\": 4, \"quotes\": [\"But the reality is that's the worst thing conservatives can do. The public is open to hearing the real story on pay equity, and conservatives need to be ready and willing to respond.\", \"The Independent Women's Forum conducted a randomized, controlled experiment on the issue of the wage gap, and we found that not surprisingly the progressive message in favor of the Paycheck Fairness Act -- a legislative \\\"solution\\\" to close the pay gap -- increased support for the bill but surprisingly was not effective at increasing support for Democrats.\"]}, {\"id\": 5, \"quotes\": [\"In short, if the right is silent on the issue, the left has the potential to win the battle but not the war.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2818,
+ "output_tokens": 444,
+ "cost_usd": 0.015708,
+ "seconds": 5.0843658447265625
+}

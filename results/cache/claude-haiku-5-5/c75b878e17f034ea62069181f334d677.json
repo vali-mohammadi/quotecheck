@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The puzzling problem went viral after Singapore television host Kenneth Kong posted it to Facebook.\"]}, {\"id\": 2, \"quotes\": [\"Cheryl's birthday challenge was meant to test the better high-school students competing in the Singapore and Asian Schools Math Olympiad\", \"A brief conversation between Albert and Bernard -- who we assume are not lying for the sake of this problem -- gives the reader enough clues to eliminate nine of the 10 dates\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1977,
+ "output_tokens": 568,
+ "cost_usd": 0.0006792,
+ "seconds": 7.421238660812378
+}

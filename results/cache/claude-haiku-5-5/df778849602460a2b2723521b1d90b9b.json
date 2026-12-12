@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Taubman, a real estate developer who helped change the face of suburban life by popularizing upscale indoor shopping malls, died Friday at the age of 91.\"]}, {\"id\": 2, \"problem\": \"the source does not say he was interested in construction as a young child; it says he started working at 9 to make money, and that he studied architecture later. It also places his birth in 1924, not during the Depression.\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"An Army Air Force veteran of World War II, he studied architecture\", \"He founded the Taubman Co. in 1950\", \"Taubman embarked on multi-store developments in the 1950s, in places like Flint and Taylor, Michigan\"]}, {\"id\": 4, \"quotes\": [\"in 1961 broke ground on his first large mall, the 350,000-square-foot Arborland project in Ann Arbor\"]}, {\"id\": 5, \"quotes\": [\"Luxury Retailing Pioneer\", \"helped change the face of suburban life\"]}, {\"id\": 6, \"quotes\": [\"In 1983, he bought the renowned international auction house Sotheby's.\", \"in 2002 he was jailed following a conviction for conspiring with rival auction house Christie's to fix auction house commission rates\"]}, {\"id\": 7, \"quotes\": [\"Taubman remained active until the end of his life.\", \"his influence stretched far from the American soil and into the thriving markets of China and South Korea.\"]}, {\"id\": 8, \"problem\": \"the source gives no exact date of death, only that he died on a Friday at 91; the 'most influential figures' legacy claim is also not in the source\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3085,
- "output_tokens": 2026,
- "cost_usd": 0.0016297999999999998,
- "seconds": 9.85675311088562
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The first set of female quintuplets in the world since 1969 was born in Houston on April 8, and the parents are blogging about their unique experience.\"]}, {\"id\": 2, \"quotes\": [\"The babies are named Ava Lane, Hazel Grace, Olivia Marie, Parker Kate and Riley Paige.\", \"\\\"I honestly give all the credit to my God. I am so thankful for this wonderful hospital and team of people here.\"]}, {\"id\": 3, \"quotes\": [\"they decided to keep it a secret from family and friends\", \"they recorded everyone's reactions to meeting twins Mary Ann Grace and Brianna Faith\", \"The video was uploaded to YouTube on Saturday and has been viewed more than 700,000 times.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2156,
+ "output_tokens": 655,
+ "cost_usd": 0.01517,
+ "seconds": 6.942101001739502
+}

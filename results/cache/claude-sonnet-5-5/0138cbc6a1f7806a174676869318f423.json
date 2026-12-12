@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The South Carolina State Parks department has announced that it's offering free admission to all of the 47 state parks in the Palmetto State on Black Friday, November 24th, to encourage everybody to #OptOutside for the day and enjoy one of our many beautiful parks.\"]}, {\"id\": 2, \"problem\": \"the source does not mention hiking, biking, kayaking, or relaxing as activities\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not say to find the nearest park; it only says to plan an escape to one of the 47 parks\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2061,
+ "output_tokens": 209,
+ "cost_usd": 0.01033,
+ "seconds": 11.178902864456177
+}

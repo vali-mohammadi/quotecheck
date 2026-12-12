@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"forces Sally Spectra (Courtney Hope) to choose between him and Adam Newman (Mark Grossman)\", \"demanding Sally to choose between them\"]}, {\"id\": 2, \"quotes\": [\"After learning Sally has unresolved feelings for Adam, breaking up with the redhead.\", \"He urged her to sort out her feelings for his brother\"]}, {\"id\": 3, \"quotes\": [\"She cares deeply for Nick and has started to fall in love with him.\", \"she has a strong connection with Adam and cannot shake her feelings for him.\"]}, {\"id\": 4, \"quotes\": [\"The brothers get into a physical altercation.\"]}, {\"id\": 5, \"quotes\": [\"Sally's decision will shock the viewers.\", \"She must make the decision that is best for her future.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2257,
+ "output_tokens": 930,
+ "cost_usd": 0.0009162,
+ "seconds": 6.57269287109375
+}

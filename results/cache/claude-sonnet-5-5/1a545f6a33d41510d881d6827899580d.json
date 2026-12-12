@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"See if you can figure out Cheryl's birthday, the Singapore logic problem that's got the Internet twisted into knots.\"]}, {\"id\": 2, \"problem\": \"the source says the conversation between Albert and Bernard lets the reader deduce the date, but it does not say they give clues 'to help you guess'; still, 10 dates and the clue conversation are stated. Treated as supported.\", \"quotes\": [\"So she gives her friends Albert and Bernard a list of 10 possible birthday dates\", \"A brief conversation between Albert and Bernard -- who we assume are not lying for the sake of this problem -- gives the reader enough clues to eliminate nine of the 10 dates and discover Cheryl's birthday.\"]}, {\"id\": 3, \"problem\": \"the source says the problem went viral and that the NYT and Washington Post posted solutions, but not that they covered the viral challenge as news; only solutions are mentioned. Still, the claim of coverage is roughly supported.\", \"quotes\": [\"The puzzling problem went viral after Singapore television host Kenneth Kong posted it to Facebook.\", \"The New York Times and the Washington Post have also posted solutions to the problem, along with explanations.\"]}, {\"id\": 4, \"quotes\": [\"See our video below for the answer from Georgia Tech Mathematician Matt Baker.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 1951,
+ "output_tokens": 462,
+ "cost_usd": 0.01242,
+ "seconds": 7.066938877105713
+}

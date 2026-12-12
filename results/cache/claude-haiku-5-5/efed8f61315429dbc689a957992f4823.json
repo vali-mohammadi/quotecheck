@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": [\"The events surrounding Gray's encounter with police remain unclear.\", \"police released a more detailed timeline of events on Monday\"]}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": [\"Both individuals start running southbound as officers begin pursuing them.\"]}, {\"id\": 5, \"quotes\": []}, {\"id\": 6, \"quotes\": [\"Gray asks for an inhaler.\", \"At that point, Gray is placed in leg irons and put back in the wagon.\", \"They then travel to the police cepartment/s western district with Gray\"]}, {\"id\": 7, \"quotes\": []}, {\"id\": 8, \"quotes\": []}, {\"id\": 9, \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2631,
- "output_tokens": 1785,
- "cost_usd": 0.0014185,
- "seconds": 8.658054828643799
-}

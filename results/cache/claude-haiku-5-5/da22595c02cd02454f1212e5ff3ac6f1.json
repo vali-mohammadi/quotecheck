@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Concrete from a construction project crashed onto the family's car\", \"killing Josh and Vanessa Ellis and their 8-month-old son, Hudson\"]}, {\"id\": 2, \"quotes\": [\"\\\"When it fell off the overpass, it landed square on the roof of the vehicle,\\\" Green added.\"]}, {\"id\": 3, \"quotes\": [\"Josh and Vanessa Ellis were youth pastors at the EastPointe Foursquare Church in Puyallup\", \"We love to laugh. We are passionate about seeing young people\"]}, {\"id\": 4, \"quotes\": [\"But we know one thing for sure ...\"]}, {\"id\": 5, \"quotes\": [\"they are in glory in the loving arms of our King Jesus!\"]}, {\"id\": 6, \"quotes\": [\"Lead Pastor James Ludlow said his church was reeling.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2414,
+ "output_tokens": 1125,
+ "cost_usd": 0.0010451,
+ "seconds": 6.453412055969238
+}

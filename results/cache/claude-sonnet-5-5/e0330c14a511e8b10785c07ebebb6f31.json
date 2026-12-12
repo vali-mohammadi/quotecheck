@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The people of Nepal are still trying to recover from two major earthquakes and a mudslide.\"]}, {\"id\": 2, \"quotes\": [\"We have vetted a list of organizations working in Nepal that have created specific funds for relief efforts, including:.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2351,
+ "output_tokens": 105,
+ "cost_usd": 0.010450000000000001,
+ "seconds": 5.054076194763184
+}

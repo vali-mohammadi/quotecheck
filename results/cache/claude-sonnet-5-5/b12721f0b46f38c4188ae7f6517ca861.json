@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"a volcanic archipelago in the South Atlantic Ocean\", \"the tiny settlement of Tristan da Cunha is seeking the help of architects and designers the world over to secure its future well into the 21st century\", \"to improve aging infrastructure and make the island self-sustainable\"]},\n{\"id\": 2, \"problem\": \"the source says just under 270 people, not just over 270\", \"quotes\": []},\n{\"id\": 3, \"quotes\": [\"With the help of the Royal Institute of British Architects (RIBA), the UK overseas territory is holding an international competition\", \"identify cost-effective and practical solutions to improve the energy efficiency (through renewable energy sources) of properties,\"]},\n{\"id\": 4, \"quotes\": [\"Interested architects have until mid-June to submit their initial ideas.\", \"The winner is penciled in to be announced in June 2016.\"]},\n{\"id\": 5, \"quotes\": [\"identify cost-effective and practical solutions to improve the energy efficiency (through renewable energy sources) of properties,\\\" Mitcham said \\\"as well as modernizing ... government structures.\\\"\"]},\n{\"id\": 6, \"quotes\": [\"The island is also only accessible by sea 60-days-a-year through a small port in its only town, Edinburgh of the Seven Seas.\", \"\\\"There are limitations on the amount of cargo that can be trans-shipped,\\\" he added.\"]},\n{\"id\": 7, \"problem\": \"the source does not say the competition is a chance for architects to showcase their skills; this is added opinion\", \"quotes\": []}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3277,
+ "output_tokens": 903,
+ "cost_usd": 0.022134,
+ "seconds": 7.609209775924683
+}

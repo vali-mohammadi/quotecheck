@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the wildly offensive way she spoke to that towing company employee\", \"watched the video of her exchange with the towing company worker\"]}, {\"id\": 2, \"quotes\": [\"she should \\\"always choose to be respectful and take the high road.\\\"\"]}, {\"id\": 3, \"quotes\": [\"But it's not clear that apology will satisfy anyone who watched the video of her exchange with the towing company worker.\", \"Her language and disdain brings shame on her, her profession, and her employer.\"]}, {\"id\": 4, \"problem\": \"the source does not present Katie Hopkins as showing grace; she is the one who fat-shamed Kelly Clarkson, and only Clarkson's response is praised\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3550,
- "output_tokens": 984,
- "cost_usd": 0.0012018,
- "seconds": 7.183038949966431
-}

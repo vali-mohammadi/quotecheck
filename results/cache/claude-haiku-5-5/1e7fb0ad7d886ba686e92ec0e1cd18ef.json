@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Royal Caribbean and the U.S. government seem to have worked together to solve the problem.\"]}, {\"id\": 2, \"quotes\": [\"This included Rhapsody of the Seas, which was homeported in Haifa, having cruises from the port canceled.\", \"the ongoing war in Israel meant the cancellation of some cruises and ports of call in Haifa.\"]}, {\"id\": 3, \"quotes\": [\"options were limited. A number of major airlines \u2014 including American Airlines and Delta \u2014 suspended flights from Israel.\"]}, {\"id\": 4, \"quotes\": [\"The U.S. government is assisting U.S. nationals and their immediate family members with a valid travel document to depart Haifa via sea for Cyprus on October 16, 2023.\", \"While there is no specific mention of Royal Caribbean or Rhapsody of the Seas\"]}, {\"id\": 5, \"quotes\": [\"the New York Post reports that 2,500 Americans stranded in Israel were allowed to evacuate via the ship.\"]}, {\"id\": 6, \"quotes\": [\"There is no word on if the Royal Caribbean vessel will return to evacuate more people who hope to depart Israel.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2433,
+ "output_tokens": 1162,
+ "cost_usd": 0.0010674,
+ "seconds": 7.872268915176392
+}

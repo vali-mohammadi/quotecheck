@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"quotes\": [\"Following the cancelation of Counting On three years ago\", \"TLC would no longer support the family in any future show\"]}, {\"id\": 3, \"problem\": \"the source does not say Joy-Anna chose to prioritize financial independence; it only notes that most brothers work for their father and that LTK is another income stream\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source never mentions sexual abuse allegations; it covers Jill's memoir and Jim Bob's threat to disinherit\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2438,
- "output_tokens": 1248,
- "cost_usd": 0.0011114,
- "seconds": 7.366725921630859
-}

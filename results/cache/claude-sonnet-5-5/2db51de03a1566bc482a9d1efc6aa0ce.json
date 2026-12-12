@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"director Bryan Singer announcing via Instagram that Olivia Munn will play the telepathic Psylocke\", \"\\\"Apocalypse\\\" is currently in production for a summer 2016 release.\"]}, {\"id\": 2, \"quotes\": [\"Singer revealed that the \\\"Newsroom\\\" actress would play Betsy Braddock in the movie\", \"Olivia Munn will play the telepathic Psylocke\"]}, {\"id\": 3, \"quotes\": [\"\\\"Apocalypse\\\" is currently in production for a summer 2016 release.\"]}]}",
- "model": "claude-sonnet-5-5",
- "input_tokens": 2004,
- "output_tokens": 202,
- "cost_usd": 0.010032,
- "seconds": 4.513696193695068
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"can face the death penalty, a judge ruled Monday, according to CNN affiliates\", \"Superior Court Judge Orlando Hudson Jr. ruled that Hicks' case is \\\"death penalty qualified,\\\"\"], \"problem\": \"\"}, {\"id\": 2, \"problem\": \"the parking dispute was attributed to police, not prosecutors\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"have opened \\\"a parallel preliminary inquiry\\\" to determine whether any federal laws, including hate crime laws, were violated.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2099,
+ "output_tokens": 202,
+ "cost_usd": 0.010412,
+ "seconds": 4.505425930023193
+}

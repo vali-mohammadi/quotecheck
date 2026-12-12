@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A couple in their 20s, who led a youth ministry, and their baby boy were driving underneath a highway overpass in Bonney Lake, a Seattle suburb\", \"Concrete from a construction project crashed onto the family's car, killing Josh and Vanessa Ellis and their 8-month-old son, Hudson, authorities said.\"]},\n{\"id\": 2, \"quotes\": [\"\\\"When it fell off the overpass, it landed square on the roof of the vehicle,\\\" Green added.\"]},\n{\"id\": 3, \"quotes\": [\"Josh and Vanessa Ellis were youth pastors at the EastPointe Foursquare Church in Puyallup, near Bonney Lake, the church said.\", \"We are passionate about seeing young people discover the love and grace that Jesus abundantly pours out on them.\"]},\n{\"id\": 4, \"quotes\": [\"But we know one thing for sure ... they are in glory in the loving arms of our King Jesus!\\\"\"]},\n{\"id\": 5, \"quotes\": [\"they are in glory in the loving arms of our King Jesus!\\\"\"]},\n{\"id\": 6, \"quotes\": [\"Lead Pastor James Ludlow said his church was reeling.\", \"Ludlow said on the church's Facebook page.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2390,
+ "output_tokens": 434,
+ "cost_usd": 0.013895999999999999,
+ "seconds": 9.587763786315918
+}

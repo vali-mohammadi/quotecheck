@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Joy Behar stepped in as moderator today on The View.\", \"but she was missing today.\"]}, {\"id\": 2, \"problem\": \"source calls today's absence odd because it is a Wednesday, not usual; it does not say this is not uncommon\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"In just the six short weeks of season 27 of The View, Whoopi has missed several days besides her Fridays off.\", \"She has COVID-19.\"]}, {\"id\": 4, \"problem\": \"source does not say Behar expressed excitement; it says she did not mind the role. Source also does not say Whoopi returns Monday, only that she will reveal what she is doing then\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2335,
+ "output_tokens": 1121,
+ "cost_usd": 0.0010273,
+ "seconds": 7.246430158615112
+}

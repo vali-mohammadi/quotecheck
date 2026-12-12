@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The Arizona police officer who intentionally slammed his car into an armed suspect previously faced an excessive force lawsuit in New York, according to court documents.\", \"The suspect, 36-year-old Mario Valencia, survived and was hospitalized before being criminally charged.\"]},\n{\"id\": 2, \"quotes\": [\"The suspect, 36-year-old Mario Valencia, survived and was hospitalized before being criminally charged.\", \"Valencia faces 15 charges, including three counts of aggravated assault, three counts of armed robbery and possession of a deadly weapon by a prohibited possessor.\"]},\n{\"id\": 3, \"quotes\": [\"have stirred debate about what type of force police should have used.\", \"Police in Marana justified Rapiejko's actions.\", \"\\\"Everything in the video seems to point towards an obvious excessive use of force,\\\" Cohen-Metzger said.\"]},\n{\"id\": 4, \"quotes\": [\"a man who had fired a rifle in the air minutes earlier and before that had pointed the gun at another officer\"]},\n{\"id\": 5, \"quotes\": [\"\\\"Everything in the video seems to point towards an obvious excessive use of force,\\\" Cohen-Metzger said.\", \"Cohen-Metzger said he had a prior record.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2979,
+ "output_tokens": 441,
+ "cost_usd": 0.016322,
+ "seconds": 7.215852737426758
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Blue Bell ice cream has temporarily shut down one of its manufacturing plants over the discovery of listeria contamination in a serving of ice cream originating from that plant.\"]}, {\"id\": 2, \"quotes\": [\"Public health officials warned consumers Friday not to eat any Blue Bell-branded products made at the company's Broken Arrow, Oklahoma, plant.\"]}, {\"id\": 3, \"quotes\": [\"That includes 3-ounce servings of Blue Bell ice cream from this plant that went to institutions in containers marked with the letters O, P, Q, R, S or T behind the coding date.\"]}, {\"id\": 4, \"problem\": \"the source does not say the company is cooperating with investigations\", \"quotes\": []}, {\"id\": 5, \"problem\": \"conflicts with source: five people were infected and three died, not five died; the source also does not say no illnesses were directly linked to the ice cream\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2860,
+ "output_tokens": 734,
+ "cost_usd": 0.0009388,
+ "seconds": 8.209096908569336
+}

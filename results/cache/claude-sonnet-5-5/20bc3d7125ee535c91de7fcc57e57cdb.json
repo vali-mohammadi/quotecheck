@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"After deliberating for more than 35 hours over parts of seven days\", \"A day earlier, Strachan, the jury foreperson, announced the first-degree murder conviction in the 2013 shooting death of Hernandez's onetime friend Odin Lloyd.\"]},\n{\"id\": 2, \"problem\": \"the source never says the jury had 12 members\", \"quotes\": []},\n{\"id\": 3, \"quotes\": [\"He stressed the fact that Hernandez played football for a living didn't influence the jury's decision.\", \"It didn't matter that he was a football player, she said.\"]},\n{\"id\": 4, \"quotes\": [\"Oliver and other jurors said they were surprised to receive calls from friends congratulating them after the verdict.\", \"we're all equal, and we all deserve the same fair trial\"]},\n{\"id\": 5, \"quotes\": [\"The jurors declined to talk about the dynamics inside the jury room, choosing instead to keep the focus on the evidence presented during trial.\"]},\n{\"id\": 6, \"quotes\": [\"a term of life without parole in a maximum-security prison\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3081,
+ "output_tokens": 1178,
+ "cost_usd": 0.024100000000000003,
+ "seconds": 9.789896965026855
+}

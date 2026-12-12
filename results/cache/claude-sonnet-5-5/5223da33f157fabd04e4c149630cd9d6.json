@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Twenty years later, domestic terror threats range from white supremacists to eco-terrorists to anti-government extremists and radical separatist groups, according to the FBI.\", \"These are the FBI's most-wanted domestic terrorist fugitives:.\"]}, {\"id\": 2, \"problem\": \"States as fact that Holder and Kerkow hijacked the plane; the source says only that they 'allegedly hijacked' it. Duke's crimes are also only alleged in the source.\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 5168,
+ "output_tokens": 874,
+ "cost_usd": 0.029407999999999997,
+ "seconds": 9.15027928352356
+}

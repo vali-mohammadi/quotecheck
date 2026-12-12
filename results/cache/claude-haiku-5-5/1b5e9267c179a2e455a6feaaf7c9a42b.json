@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"whose writings have recently been found underneath battlefields near Naours, France\", \"Gusky has noted 1,821 names\"]}, {\"id\": 2, \"quotes\": [\"dating back almost 100 years\", \"Fifty-five are Americans\", \"most of the others identified as British\"]}, {\"id\": 3, \"quotes\": [\"Photographer Jeff Gusky, who has been chronicling details of the site\", \"\\\"breathtaking.\\\"\"]}, {\"id\": 4, \"quotes\": [\"The underground city actually dates back centuries but was sealed up in the 18th century.\", \"It was rediscovered in the late 19th century.\"]}, {\"id\": 5, \"quotes\": [\"During World War I, soldiers would take refuge in the carved-out rooms and pathways.\"]}, {\"id\": 6, \"quotes\": [\"Gusky has noted 1,821 names.\", \"About 40% are Australian, with most of the others identified as British.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2541,
- "output_tokens": 1355,
- "cost_usd": 0.0011855,
- "seconds": 7.373906135559082
-}

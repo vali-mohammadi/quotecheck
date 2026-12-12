@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"So, in a sense, Taylor has become a mascot for the Chiefs.\", \"the camera folks give us almost as many shots of her as they do beer commercials and insurance spots.\"]}, {\"id\": 2, \"problem\": \"the source does not describe Kelce as a tight end\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source has the writer joking that she will sing the theme song, not that anyone suggested it, and it does not link this to her popularity\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2065,
- "output_tokens": 1047,
- "cost_usd": 0.0009363,
- "seconds": 7.427750825881958
-}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"can face the death penalty, a judge ruled Monday\", \"Craig Hicks, who is charged in the deaths of three Muslim college students in Chapel Hill, North Carolina\"]}, {\"id\": 2, \"problem\": \"The source attributes the parking dispute to police, not prosecutors, and says families called for a hate crime investigation rather than calling the slayings a hate crime.\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"a parallel preliminary inquiry\", \"to determine whether any federal laws, including hate crime laws, were violated\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2117,
+ "output_tokens": 676,
+ "cost_usd": 0.0007612000000000001,
+ "seconds": 10.718884944915771
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Mary Ann Johnson, 54: A Mysterious Disappearance from Los Angeles, in 1994\"]},\n{\"id\": 2, \"quotes\": [\"They admitted they were paid $800 to inflict physical harm upon her, specifically to break her legs.\", \"chose to walk away without harming her\"]},\n{\"id\": 3, \"problem\": \"the source does not say she was last seen at her job, and it says it is unknown whether any evidence was found; it does not say there were no signs of struggle\", \"quotes\": []},\n{\"id\": 4, \"problem\": \"the source says he denied a scheduled meeting, not any involvement in her disappearance\", \"quotes\": []},\n{\"id\": 5, \"quotes\": [\"she is officially listed as an endangered missing person\", \"Authorities have yet to name a clear person of interest.\"]},\n{\"id\": 6, \"quotes\": [\"they are encouraged to contact the Los Angeles Police Department- Adult Missing Persons Unit at (877) 275-5273\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2403,
+ "output_tokens": 748,
+ "cost_usd": 0.017088,
+ "seconds": 11.260605096817017
+}

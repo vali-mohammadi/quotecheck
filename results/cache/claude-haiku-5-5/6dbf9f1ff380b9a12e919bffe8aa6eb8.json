@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"After over two months on the run, the escaped inmate Naseem Roulack has been captured, Virginia Department of Corrections (VADOC) announced.\"]}, {\"id\": 2, \"quotes\": [\"Roulack, a 21-year-old who is also known was Lil Nas\", \"But both admitted to being sleep when he escaped, VADOC said.\"]}, {\"id\": 3, \"problem\": \"source says only the leg metal cuffs should have been reapplied after the MRI; wrists were in flex cuffs throughout, so the statement wrongly implies both wrists and legs should have been swapped for metal\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"When Roulack escaped, he was serving a 13-year sentence at Greensville Correctional Center for aggravated malicious wounding, grand larceny and hit and run.\", \"Roulack was implicated in a Montgomery County, MD armed carjacking and kidnapping incident\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2388,
+ "output_tokens": 855,
+ "cost_usd": 0.0009049,
+ "seconds": 7.88234806060791
+}

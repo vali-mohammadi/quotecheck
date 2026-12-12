@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The spirit of Lincoln's second inaugural was self-evident on April 9, 1865 -- 150 years ago -- when Confederate Gen. Robert E. Lee dramatically surrendered his approximately 28,000 troops to Union General Ulysses S. Grant at Appomattox Courthouse (McLean House) in Virginia.\", \"But the carnage was now about to end.\"]},\n{\"id\": 2, \"quotes\": [\"Over 600,000 Americans -- Northerners and Southerners alike -- had perished in the bloody Civil War.\", \"his own family property in Arlington had been confiscated by Union forces\", \"All 11,000 acres of his Virginia land holdings had been stripped from him by the U.S. government.\"]},\n{\"id\": 3, \"quotes\": [\"It was Palm Sunday and in the spirit of Christian reconciliation Grant ordered that no celebration occur within Union Army ranks.\"]},\n{\"id\": 4, \"quotes\": [\"They would be paroled, not condemned to prison camps.\", \"Rebel officers were even allowed to maintain their sidearms.\", \"Even rations were provided by Grant for Lee's hungry soldiers.\"]},\n{\"id\": 5, \"quotes\": [\"With no real home, Lee rode to Richmond, depressed and destitute, rendezvousing with his sick wife Mary Curtis Lee at a spare apartment.\", \"When news reached Lee that Lincoln had been murdered, in fact, he was distraught\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 7487,
+ "output_tokens": 1458,
+ "cost_usd": 0.05183,
+ "seconds": 89.9569673538208
+}

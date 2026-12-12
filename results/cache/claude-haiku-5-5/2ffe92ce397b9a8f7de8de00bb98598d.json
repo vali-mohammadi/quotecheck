@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Caught up in a rip current while snorkeling at Finn's Beach in Bali, Roxy Walsh was holding on to some rocks when she spotted something special.\", \"Engraved with the words, \\\"Darling Joe, Happy 70th Birthday 2009. Love Jenny,\\\" the antique ring lodged in the rocks\"]}, {\"id\": 2, \"quotes\": [\"She went to the 5,000 members of her company's Facebook page, Kids in Adelaide, to reunite Joe and Jenny with the ring.\", \"Nine months earlier, Joe Langley had been snorkeling in the same spot in Bali when he lost the ring\", \"The Langleys' 19-year-old granddaughter saw the Facebook post April 9 and made the connection.\", \"living in the town of Noosa, just three hours from where Walsh lives in Palm Beach.\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2122,
- "output_tokens": 775,
- "cost_usd": 0.0008117,
- "seconds": 6.536010980606079
-}

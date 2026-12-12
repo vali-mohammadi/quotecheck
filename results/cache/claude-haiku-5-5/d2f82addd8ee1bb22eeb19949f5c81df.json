@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source says the FBI closed the case in 2016 but that Edwards' fate remains unknown. It does not say the case was solved, so 'solved' is more certain than the source.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"Despite the cloud of suspicion that hung over these individuals, all of them have since passed away, leaving many questions unanswered.\", \"yet Edwards\u2019 fate remains unknown.\"]}, {\"id\": 3, \"quotes\": [\"The haunting legacy of Joseph Edwards serves as a stark reminder of a dark period in our nation\u2019s history\", \"Inside, investigators found a necktie fashioned into a noose, hanging on the steering wheel\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2408,
- "output_tokens": 596,
- "cost_usd": 0.0007794,
- "seconds": 5.5359790325164795
-}

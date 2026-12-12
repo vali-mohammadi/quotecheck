@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says only that he died Friday, not that it was last week\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"The announcement was made by his son, Robert Taubman, the chairman, president and chief executive officer of Taubman Centers Inc., the company his father founded 65 years ago.\"]}, {\"id\": 3, \"quotes\": [\"He founded the Taubman Co. in 1950 and began\", \"helped change the face of suburban life by popularizing upscale indoor shopping malls\"]}, {\"id\": 4, \"quotes\": [\"his company operated nearly 20 properties in the continental U.S.\"]}, {\"id\": 5, \"quotes\": [\"he gained notoriety along the way, as well\", \"in 2002 he was jailed following a conviction\"]}, {\"id\": 6, \"quotes\": [\"in 2002 he was jailed following a conviction for conspiring with rival auction house Christie's to fix auction house commission rates to maximize profits\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 3092,
- "output_tokens": 1144,
- "cost_usd": 0.0011902000000000002,
- "seconds": 6.300942897796631
-}

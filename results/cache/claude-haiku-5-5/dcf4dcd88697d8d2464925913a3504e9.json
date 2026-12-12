@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Region champs for the first time in 16 years\", \"the Tigers stuck to that old-school football script to upend the Amory Panthers 14-10\"]}, {\"id\": 2, \"quotes\": [\"an old-school run game backed by a very stingy defense\", \"That's how we win games.\", \"by running the football and playing good solid defense\"]}, {\"id\": 3, \"quotes\": [\"The Tigers improved to 9-0 on the season\", \"The Tigers will be a No. 1 seed in the upcoming Class 4A football playoffs.\"]}, {\"id\": 4, \"quotes\": [\"The Tigers will hit the road to face the Bulldogs on Thursday night.\", \"locking up an undefeated regular season, and the only thing standing in the way of that is New Albany.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2311,
+ "output_tokens": 904,
+ "cost_usd": 0.000914,
+ "seconds": 6.3231360912323
+}

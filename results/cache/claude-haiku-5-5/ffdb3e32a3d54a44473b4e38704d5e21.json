@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The latest estimates from seismologists put the magnitude at 7.9\", \"about 40% larger than the 7.8 currently being reported\"]}, {\"id\": 2, \"quotes\": [\"That's less than half the size of the previous major event nearby in 1934, which killed around 10,000 people.\"]}, {\"id\": 3, \"quotes\": [\"We knew this disaster was coming eventually.\", \"the entire subcontinent of India is being driven slowly but surely underneath Nepal and Tibet at a speed of around 1.8 inches per year.\"]}, {\"id\": 4, \"quotes\": [\"raising mountains to heights of several miles and triggering earthquakes on a regular basis from Pakistan to Burma.\"]}, {\"id\": 5, \"quotes\": [\"Saturday's slip took place over an area about 1,000 to 2,000 square miles over a zone spanning the cities of Kathmandu and Pokhara in one direction, and almost the entire Himalaya mountain width in the other.\"]}, {\"id\": 6, \"quotes\": [\"this catastrophe comes at a delicate time for Nepal as it emerges from a long-running civil war and its economy has been improving steadily.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3086,
+ "output_tokens": 1794,
+ "cost_usd": 0.0015140000000000002,
+ "seconds": 8.693547010421753
+}

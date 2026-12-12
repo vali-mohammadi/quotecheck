@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the first nationally televised interview with members of the jury\", \"\\\"It's been an incredibly emotional toll on all of us,\\\"\", \"That indifference \\\"surprised a lot of us,\\\" Carlson said.\"]}, {\"id\": 2, \"quotes\": [\"After deliberating for more than 35 hours over parts of seven days, listening intently to the testimony of more than 130 witnesses and reviewing more than 400 pieces of evidence\"]}, {\"id\": 3, \"quotes\": [\"\\\"It's been an incredibly emotional toll on all of us,\\\" Lesa Strachan told CNN's Anderson Cooper Thursday\", \"A day earlier, Strachan, the jury foreperson, announced the first-degree murder conviction\"]}, {\"id\": 4, \"quotes\": [\"It didn't affect her vote to convict, she said.\", \"It didn't matter that he was a football player, she said.\", \"Nor did it matter whether he actually pulled the trigger in the murder.\"]}, {\"id\": 5, \"quotes\": [\"\\\"To leave your friend on the ground, knowing that he's not there anymore -- he's either dead or he's going to die -- that's indifference,\\\" Dorsey said of Hernandez.\"]}, {\"id\": 6, \"quotes\": [\"That word -- \\\"indifference\\\" -- was used multiple times by members of the jury.\"]}, {\"id\": 7, \"quotes\": [\"has now gone from a $40 million pro-football contract to a term of life without parole in a maximum-security prison\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3161,
+ "output_tokens": 1272,
+ "cost_usd": 0.02536,
+ "seconds": 10.452136039733887
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Imprisoned soldier Chelsea Manning can now communicate with the world  -- in 140 characters or less.\", \"Manning, who is serving a 35-year prison sentence for leaking thousands of classified documents, appears to have joined Twitter this week.\"]}, {\"id\": 2, \"quotes\": [\"she will be using a voice phone to dictate her tweets to  communications firm Fitzgibbon Media, which will post them on her behalf\", \"She is not allowed Internet access in prison, according to The Guardian.\"]}, {\"id\": 3, \"quotes\": [\"in August of that year, she said she wanted to transition to a female.\", \"has authorized hormone therapy for her treatment. Manning said she suffers from gender dysphoria.\"]}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2025,
+ "output_tokens": 263,
+ "cost_usd": 0.010726,
+ "seconds": 6.505266904830933
+}

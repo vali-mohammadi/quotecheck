@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"which bans listing \u201cexcited delirium\u201d on a death certificate\", \"most often used to justify a citizen\u2019s sudden death while in police custody\"]}, {\"id\": 2, \"quotes\": [\"California becomes the first state to ban \u201cexcited delirium\u201d\", \"a medical diagnosis used to describe a state of extreme agitation, paranoia, hallucinations, and increased strength before sudden death\"]}, {\"id\": 3, \"quotes\": [\"In 2021, AMA adopted a policy that opposed \u201cexcited delirium\u201d as a medical diagnosis.\", \"The new policy addresses reports that show a pattern of using the term \u201cexcited delirium\u201d and pharmacological interventions such as ketamine as justification for excessive police force\"]}, {\"id\": 4, \"problem\": \"the source notes officers have about 8 hours of crisis training but does not call for more police training; its recommendations are medical responders and transparency\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2596,
+ "output_tokens": 1075,
+ "cost_usd": 0.0010565000000000001,
+ "seconds": 6.583989143371582
+}

@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The graffiti, written in a French chalk quarry and dating back almost 100 years\", \"found underneath battlefields near Naours, France\"]}, {\"id\": 2, \"quotes\": [\"They were World War I soldiers\", \"About 40% are Australian, with most of the others identified as British. Fifty-five are Americans\"]}, {\"id\": 3, \"quotes\": [\"During World War I, soldiers would take refuge in the carved-out rooms and pathways.\"]}, {\"id\": 4, \"problem\": \"the source gives a series of events as the reason, not a change in ownership; it mentions the 2013 change of hands but does not link it as the cause\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"describes the inscriptions -- and the underground city in which they were found -- as \\\"breathtaking.\\\"\", \"This is a treasure trove\"]}, {\"id\": 6, \"quotes\": [\"the graffiti provides a human connection with men who lived a century ago\"]}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2516,
- "output_tokens": 1083,
- "cost_usd": 0.0010445,
- "seconds": 7.9994659423828125
-}

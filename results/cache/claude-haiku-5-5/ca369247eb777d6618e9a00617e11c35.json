@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Now popular comic book writer Frank Miller is returning to his best-known story.\", \"This third chapter in the grim saga will be released sometime in the fall.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1774,
+ "output_tokens": 355,
+ "cost_usd": 0.0005321,
+ "seconds": 4.041123151779175
+}

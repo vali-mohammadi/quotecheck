@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Mass graves believed to hold Iraqi soldiers have been discovered in newly liberated Tikrit\"]}, {\"id\": 2, \"quotes\": [\"Up to 1,700 bodies may be recovered\"]}, {\"id\": 3, \"quotes\": [\"ISIS claimed to have executed that many soldiers captured in June outside Camp Speicher\", \"Hundreds are believed to have been executed by ISIS in June 2014\"]}, {\"id\": 4, \"quotes\": [\"A total of 47 bodies have been exhumed from two of the 11 mass graves discovered in Tikrit\"]}, {\"id\": 5, \"quotes\": [\"Hundreds are believed to have been executed by ISIS in June 2014.\"]}, {\"id\": 6, \"quotes\": [\"All the bodies were decomposed.\", \"Some had their hands bound, Damon said.\", \"The remains will be sent back to Baghdad for DNA tests to establish identify\"]}, {\"id\": 7, \"quotes\": [\"there may be eight mass graves inside the presidential palace complex\", \"The presidential palaces complex became ISIS headquarters after the militants occupied the city.\"]}, {\"id\": 8, \"quotes\": [\"revenge is not the way to deal with the discovery of the bodies\", \"He said several people involved in the killings have been detained.\"]}, {\"id\": 9, \"quotes\": [\"Families of the missing soldiers had been demanding answers from the Iraqi government\"]}, {\"id\": 10, \"quotes\": [\"\\\"largest reported incident\\\" where \\\"ISIS captured more than 1,000 soldiers fleeing Camp Speicher\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2971,
+ "output_tokens": 2023,
+ "cost_usd": 0.0016055,
+ "seconds": 10.419003963470459
+}

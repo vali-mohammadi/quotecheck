@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"aged 20, as a principal ballerina\", \"she is paid around $240 a month\"]}, {\"id\": 2, \"quotes\": [\"she had claimed she was asked by an unnamed Boshoi official to pay $10,000 to dance in even small roles\", \"the amount of money she makes in dollars each month has fallen as the Russian ruble has weakened\"]}, {\"id\": 3, \"quotes\": [\"\\\"very loyal\\\" to the Kremlin Ballet Theatre\", \"creates stars and that itself is worth investing one's career in\"]}, {\"id\": 4, \"quotes\": [\"outside the ballet world it is difficult for foreigners\", \"It's extremely difficult to watch the deteriorating relationships between the United States and Russia\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2784,
+ "output_tokens": 994,
+ "cost_usd": 0.0010536,
+ "seconds": 6.336246728897095
+}

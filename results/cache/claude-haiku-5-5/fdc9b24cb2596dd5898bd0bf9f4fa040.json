@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"ESPN suspended reporter Britt McHenry for a week after a video of her berating a towing company employee surfaced Thursday.\"]}, {\"id\": 2, \"quotes\": [\"I ... said some insulting and regrettable things.\", \"during a stressful situation at a Virginia business.\"]}, {\"id\": 3, \"quotes\": [\"The sports network announced her suspension on Twitter.\"]}, {\"id\": 4, \"quotes\": [\"The edited video was first posted on the website LiveLeak\", \"The video inspired the Twitter hashtag #firebrittmchenry.\"]}, {\"id\": 5, \"quotes\": [\"The reporter is one of several ESPN on-air talents to be suspended in the past 12 months.\"]}, {\"id\": 6, \"problem\": \"source says McHenry is based in Washington, not Arlington, and the incident came after she joined ESPN in 2014, not while she was at WJLA\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2622,
+ "output_tokens": 1088,
+ "cost_usd": 0.0010682,
+ "seconds": 8.017221212387085
+}

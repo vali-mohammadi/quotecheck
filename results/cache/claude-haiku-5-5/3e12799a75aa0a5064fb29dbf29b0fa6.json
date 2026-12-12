@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source gives 900 dead in Israel, not over 900 people dead in total; 'over' is not in the source\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the source does not link his run to past failed campaigns; 'despite previous failed independent campaigns' is an added framing\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"now have their backs to the wall in the NL Division Series after losing 4-2 on Monday at home to the Arizona Diamondbacks\", \"They now trail two games to none in this best three-of-five series.\"]}, {\"id\": 4, \"quotes\": [\"The cooling trend that\u2019s hit our West Orange County area will reverse itself soon.\", \"But warmer temperatures will return on Wednesday with a high of 76\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2298,
+ "output_tokens": 1411,
+ "cost_usd": 0.0011649,
+ "seconds": 9.678226232528687
+}

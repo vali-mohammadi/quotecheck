@@ -1,8 +1,0 @@
-{
- "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"declared that Matthew Taylor Coleman, the surf instructor from California, is not mentally fit to face trial\"]}, {\"id\": 2, \"quotes\": [\"claiming they possessed 'serpent DNA'\", \"believed his actions were the only solution to \\\"save the world.\\\"\"]}, {\"id\": 3, \"quotes\": [\"Coleman's tragic actions were heavily influenced by the QAnon conspiracy theories\"]}, {\"id\": 4, \"problem\": \"source only implies future proceedings will be halted; it does not say the judge has halted all proceedings\", \"quotes\": []}]}",
- "model": "claude-haiku-5-5",
- "input_tokens": 2272,
- "output_tokens": 739,
- "cost_usd": 0.0008236999999999999,
- "seconds": 5.448929071426392
-}

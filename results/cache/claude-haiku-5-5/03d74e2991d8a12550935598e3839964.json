@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says the statue will reopen Saturday, not that it has already reopened\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"it was determined that there was not an explosive device\", \"All civilians were evacuated and only emergency personnel remained on Liberty Island\"]}, {\"id\": 3, \"problem\": \"the source says the statue reopened in 2013 and the bomb threat came a day before the Saturday reopening, so the incident was not one day after a reopening\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"The statue was dedicated by President Grover Cleveland on October 28, 1886.\", \"It was a gift to the United States from the people of France to commemorate 100 years of Franco-American friendship as well as the centennial of America's independence.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2343,
+ "output_tokens": 979,
+ "cost_usd": 0.0009579,
+ "seconds": 7.309284210205078
+}
