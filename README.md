@@ -1,25 +1,64 @@
 # quotecheck
 
+[![CI](https://github.com/vali-mohammadi/quotecheck/actions/workflows/ci.yml/badge.svg)](https://github.com/vali-mohammadi/quotecheck/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 An AI model writes a summary of a meeting, an interview or an inspection. Before anyone signs it off, somebody has to check every sentence against what was actually said. quotecheck does the first pass of that check. You give it the source text and the list of statements. For each statement it shows the exact quote from the source that supports it, or it sends the statement to a person.
 
 One rule is fixed in code. A quote counts only if it is in the source word for word. If a model returns a quote that is not there, the statement is treated as not supported.
+
+```text
+#   VERDICT        STATEMENT, AND THE QUOTE THAT SUPPORTS IT
+2   supported      All four fire extinguishers in the loading bay were inside their service date.
+                   source[156:237]  "The bay has four fire extinguishers, and all four were
+                                    inside their service date."
+3   NOT SUPPORTED  The fire door to the cold store was propped open, and it has now been fitted
+                   with an automatic closer.
+                   needs a person: no supporting quote
+```
+
+That is part of what `quotecheck demo` prints, on a made-up inspection note.
+
+## Quick start
+
+```bash
+git clone https://github.com/vali-mohammadi/quotecheck && cd quotecheck
+uv sync
+uv run quotecheck demo          # a made-up inspection note and six statements, no key needed
+uv run pytest
+```
+
+To check your own text, one statement per line in the claims file:
+
+```bash
+uv run quotecheck check --source notes.txt --claims claims.txt --method haiku
+uv run quotecheck check --source notes.txt --claims claims.txt --method lexical   # no model
+```
+
+The model methods use `ANTHROPIC_API_KEY` if it is set, and the Claude Code CLI if not. The exit code is 1 when any statement needs review.
+
+To rebuild the table:
+
+```bash
+uv sync --extra local           # sentence-transformers, for the embedding and NLI methods
+uv run quotecheck fetch         # 37 MB from the RAGTruth repository
+uv run quotecheck eval          # replays the stored model replies in results/cache
+```
 
 ## Results
 
 I tested on 1,092 sentences from 200 AI-written news summaries in [RAGTruth](https://github.com/ParticleMedia/RAGTruth). Human annotators marked the parts of each summary that the article does not support. That gives 71 unsupported sentences (6.5%), and the job is to catch them. I ran this on 12 December 2026.
 
-| System | Precision | Recall | F1 | F1 95% CI | Balanced accuracy | BA 95% CI | Sent to review | Cost per 100 statements |
-|---|---|---|---|---|---|---|---|---|
-| flag nothing | 0.00 | 0.00 | 0.00 | 0.00 to 0.00 | 0.50 | 0.50 to 0.50 | 0% | 0 |
-| random | 0.07 | 0.07 | 0.07 |  | 0.50 |  | 6% | 0 |
-| flag everything | 0.07 | 1.00 | 0.12 | 0.10 to 0.15 | 0.50 | 0.50 to 0.50 | 100% | 0 |
-| lexical | 0.17 | 0.52 | 0.26 | 0.20 to 0.33 | 0.67 | 0.61 to 0.73 | 20% | 0 |
-| embedding | 0.11 | 0.28 | 0.16 | 0.10 to 0.22 | 0.56 | 0.51 to 0.62 | 16% | 0 |
-| nli | 0.13 | 0.80 | 0.23 | 0.18 to 0.28 | 0.72 | 0.67 to 0.77 | 39% | 0 |
-| haiku | 0.27 | 0.80 | 0.40 | 0.33 to 0.47 | 0.82 | 0.77 to 0.87 | 20% | $0.02 |
-| sonnet | 0.30 | 0.83 | 0.44 | 0.37 to 0.50 | 0.85 | 0.80 to 0.89 | 18% | $0.31 |
-| haiku + number rule | 0.26 | 0.80 | 0.40 | 0.33 to 0.46 | 0.82 | 0.77 to 0.87 | 20% | $0.02 |
-| haiku, then sonnet | 0.33 | 0.80 | 0.47 | 0.39 to 0.54 | 0.84 | 0.79 to 0.89 | 16% | $0.22 |
+| System | Precision | Recall | F1 | Balanced accuracy | Sent to review | Cost per 100 statements |
+| --- | --- | --- | --- | --- | --- | --- |
+| flag everything | 0.07 | 1.00 | 0.12 | 0.50 | 100% | 0 |
+| lexical | 0.17 | 0.52 | 0.26 | 0.67 | 20% | 0 |
+| embedding | 0.11 | 0.28 | 0.16 | 0.56 | 16% | 0 |
+| nli | 0.13 | 0.80 | 0.23 | 0.72 | 39% | 0 |
+| haiku | 0.27 | 0.80 | 0.40 | 0.82 | 20% | $0.02 |
+| sonnet | 0.30 | 0.83 | 0.44 | 0.85 | 18% | $0.31 |
+| haiku + number rule | 0.26 | 0.80 | 0.40 | 0.82 | 20% | $0.02 |
+| haiku, then sonnet | 0.33 | 0.80 | 0.47 | 0.84 | 16% | $0.22 |
 
 Precision is the share of flagged sentences that the annotators had marked too. Recall is the share of the 71 that were caught. "Sent to review" is how much of the summary a person still has to read.
 
@@ -54,38 +93,6 @@ The model gets the source and the numbered statements in one call. It returns up
 
 The local methods (`lexical`, `embedding`, `nli`) pick the passage of the source that fits the statement best and compare its score with a threshold. Their quote is always a real passage, but it may have little to do with the statement.
 
-## Run it
-
-```bash
-git clone https://github.com/vali-mohammadi/quotecheck && cd quotecheck
-uv sync
-uv run quotecheck demo          # a made-up inspection note and six statements, no key needed
-uv run pytest
-```
-
-To check your own text, one statement per line in the claims file:
-
-```bash
-uv run quotecheck check --source notes.txt --claims claims.txt --method haiku
-uv run quotecheck check --source notes.txt --claims claims.txt --method lexical   # no model
-```
-
-The model methods use `ANTHROPIC_API_KEY` if it is set, and the Claude Code CLI if not. The exit code is 1 when any statement needs review.
-
-To rebuild the table:
-
-```bash
-uv sync --extra local           # sentence-transformers, for the embedding and NLI methods
-uv run quotecheck fetch         # 37 MB from the RAGTruth repository
-uv run quotecheck eval          # replays the stored model replies in results/cache
-```
-
-## How I set it up
-
-RAGTruth has six summaries per article. I split by article, by the hash of its id: 100 articles for the test set, 150 for development, two summaries each. I cut the summaries into sentences. A sentence is unsupported when a marked span touches it.
-
-I tuned passage size and threshold for the three local methods on the development set, and wrote the prompt there in three rounds. Then I ran the test set once. Intervals are 95% bootstrap intervals over articles. More detail is in [`docs/method.md`](docs/method.md), and every sentence with every system's answer is in [`results/test/per_item.csv`](results/test/per_item.csv).
-
 ## What did not help
 
 The verbatim rule did not improve the score. It rejected 13 of Haiku's quotes and 2 of Sonnet's, all on sentences the annotators had accepted. Most differed from the source by a curly apostrophe or a capital letter. I keep the rule strict anyway. It is the reason a reviewer can trust that a displayed quote is in the source.
@@ -93,6 +100,10 @@ The verbatim rule did not improve the score. It rejected 13 of Haiku's quotes an
 Flagging sentences that contain a number the source never writes added 2 flags to Haiku's 214, both wrong.
 
 Embedding similarity was worse than plain word overlap (0.16 against 0.26 F1).
+
+## How it was evaluated
+
+The test set is 100 articles split off by hash, two summaries each. Thresholds and the prompt were tuned on 150 other articles, and the test set was run once. Intervals are 95% bootstrap intervals over articles. The full table with intervals is in [`results/test/table.md`](results/test/table.md), the method in [`docs/method.md`](docs/method.md), and every sentence with every system's answer in [`results/test/per_item.csv`](results/test/per_item.csv).
 
 ## Limits
 
