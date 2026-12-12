@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"What\u2019s on (nearly) everyone\u2019s minds and lips is what\u2019s going to happen with Taylor Swift and Travis Kelce.\", \"she has nevertheless become the focus of much attention.\"]}, {\"id\": 2, \"quotes\": [\"So, in a sense, Taylor has become a mascot for the Chiefs.\", \"It seems like a natural evolution from the ugly costumes for awkward-looking birds (Seahawks, Ravens, Cardinals)\"]}, {\"id\": 3, \"problem\": \"the source does not say Philadelphia has no official mascot; it only says the Phanatic does not represent the city well\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"If you watch a Kansas City Chiefs game, the camera folks give us almost as many shots of her as they do beer commercials and insurance spots.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2081,
+ "output_tokens": 296,
+ "cost_usd": 0.000564,
+ "seconds": 4.79369592666626
+}

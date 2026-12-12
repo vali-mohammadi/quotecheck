@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Engraved with the words, \\\"Darling Joe, Happy 70th Birthday 2009. Love Jenny,\\\"\", \"Found this gold ring snorkeling at Finns Beach in Bali today.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Nine months earlier, Joe Langley had been snorkeling in the same spot in Bali when he lost the ring\", \"Walsh had the ring professionally cleaned before she met the happy Langleys in Noosa to return it.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2041,
+ "output_tokens": 1121,
+ "cost_usd": 0.0009685000000000001,
+ "seconds": 6.516634941101074
+}

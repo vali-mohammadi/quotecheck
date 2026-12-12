@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says she told the employee she sometimes felt weak, which led to the call to a doctor and her removal; it does not say she disclosed her cancer to staff, or that this prompted the removal\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the source does not say her later flight went without issues, and gives no such reason for doubting the decision; it only says the decision may not have been right\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2268,
+ "output_tokens": 458,
+ "cost_usd": 0.013647999999999999,
+ "seconds": 5.486876010894775
+}

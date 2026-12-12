@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A longtime friend of Joni Mitchell has filed a legal petition seeking to be named the singer-songwriter's conservator.\", \"Morris is described as Mitchell's friend of more than 44 years in the legal documents.\"]},\n{\"id\": 2, \"quotes\": [\"was taken to UCLA Medical Center a month ago after being found unconscious in her home. She remains at the hospital\"]},\n{\"id\": 3, \"quotes\": [\"At this time she (Mitchell) remains unconscious and unable to make any responses, and is therefore unable to provide for any of her personal needs.\"]},\n{\"id\": 4, \"quotes\": [\"a statement posted the same day that says it was approved by Morris says Mitchell is alert.\", \"she comprehends, she's alert, and she has her full senses. A full recovery is expected.\"]},\n{\"id\": 5, \"quotes\": [\"her publicist, Alisse Kingsley, responded that \\\"the website\\\" was accurate.\"]},\n{\"id\": 6, \"quotes\": [\"A doctor's capacity declaration stated that Mitchell will likely be unable, due to her medical condition, to attend any court hearings for the next four to six months.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2188,
+ "output_tokens": 403,
+ "cost_usd": 0.012778,
+ "seconds": 5.369262933731079
+}

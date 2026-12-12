@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Taubman, a real estate developer who helped change the face of suburban life by popularizing upscale indoor shopping malls, died Friday at the age of 91.\"]},\n{\"id\": 2, \"quotes\": [\"The announcement was made by his son, Robert Taubman, the chairman, president and chief executive officer of Taubman Centers Inc., the company his father founded 65 years ago.\"]},\n{\"id\": 3, \"quotes\": [\"He founded the Taubman Co. in 1950\", \"Taubman, a real estate developer who helped change the face of suburban life by popularizing upscale indoor shopping malls\"]},\n{\"id\": 4, \"quotes\": [\"Over more than six decades, his company operated nearly 20 properties in the continental U.S., including well-known developments such as the Beverly Center in Los Angeles, The Mall at Short Hills in New Jersey and The Shops at Crystals, in Las Vegas.\"]},\n{\"id\": 5, \"quotes\": [\"But if Alfred Taubman gained fame and amassed billions as one of the people who helped define suburban life, he gained notoriety along the way, as well.\"]},\n{\"id\": 6, \"quotes\": [\"And in 2002 he was jailed following a conviction for conspiring with rival auction house Christie's to fix auction house commission rates to maximize profits.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 3075,
+ "output_tokens": 456,
+ "cost_usd": 0.016856,
+ "seconds": 5.0683043003082275
+}

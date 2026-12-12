@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"problem\": \"source says Austin is not living off her father, not that he doesn't work for him, and gives no count of husbands ('few')\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Following the cancelation of Counting On three years ago, the stars of the show had to find other ways to make money.\"]}, {\"id\": 4, \"problem\": \"source does not mention a partnership with LTK; it only says she has her own shop there\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Joy-Anna Duggar\u2019s loyalties lie with Jim Bob Duggar\", \"Joy-Anna seems content to be in her dad\u2019s good graces.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2508,
+ "output_tokens": 1565,
+ "cost_usd": 0.0012839000000000001,
+ "seconds": 9.401437997817993
+}

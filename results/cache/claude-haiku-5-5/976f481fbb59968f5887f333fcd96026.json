@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"declared that Matthew Taylor Coleman, the surf instructor from California, is not mentally fit to face trial\", \"Coleman's tragic actions were heavily influenced by the QAnon conspiracy theories\"]}, {\"id\": 2, \"quotes\": [\"Coleman was not competent for the trial.\", \"any further criminal proceedings against him will be halted\"]}, {\"id\": 3, \"problem\": \"the source does not say Coleman grew increasingly consumed by QAnon in the months before the murder; the wife's lack of knowledge of the destination is supported, but this part is not\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"with a competency review set for March 8, 2024\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2337,
+ "output_tokens": 912,
+ "cost_usd": 0.0009232,
+ "seconds": 6.423141956329346
+}

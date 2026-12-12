@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Caught up in a rip current while snorkeling at Finn's Beach in Bali, Roxy Walsh was holding on to some rocks when she spotted something special.\", \"Engraved with the words, \\\"Darling Joe, Happy 70th Birthday 2009. Love Jenny,\\\" the antique ring lodged in the rocks\"]}, {\"id\": 2, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1978,
+ "output_tokens": 867,
+ "cost_usd": 0.0008289,
+ "seconds": 6.387875080108643
+}

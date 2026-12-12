@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"giving him his fifth straight win (three POV wins and two HOH)\"]}, {\"id\": 2, \"quotes\": [\"After Cory Wurtrnberger's 5-0 eviction vote on Thursday, Jag won the Head of Household (HOH) competition.\", \"He nominated Blue Kim and America Lopez for eviction.\"]}, {\"id\": 3, \"quotes\": [\"With only four votes being cast, Jag needs one more vote to lock down Blue's eviction.\"]}, {\"id\": 4, \"quotes\": [\"a double eviction is coming\", \"Matt must win the HOH competition to keep Jag safe.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2055,
+ "output_tokens": 1058,
+ "cost_usd": 0.0009398,
+ "seconds": 6.538555860519409
+}

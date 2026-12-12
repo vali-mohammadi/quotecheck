@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"I started at the loading bay at 9:15 with the site manager, Dana Okoro.\"]}, {\"id\": 2, \"quotes\": [\"The bay has four fire extinguishers, and all four were inside their service date.\"]}, {\"id\": 3, \"problem\": \"source says the pallet was removed, but says nothing about an automatic closer being fitted\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"one of the two exit signs was not lit.\"]}, {\"id\": 5, \"problem\": \"source says Dana said an order was placed, but the inspector did not see a confirmation; the order is not confirmed\", \"quotes\": [\"Dana said a spill kit was ordered last week, but I did not see an order confirmation.\"]}, {\"id\": 6, \"problem\": \"source says twelve is wrong: records were up to date for eleven of fourteen\", \"quotes\": [\"Staff training records were up to date for eleven of the fourteen people on the rota.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1944,
+ "output_tokens": 327,
+ "cost_usd": 0.0005521,
+ "seconds": 6.050413131713867
+}

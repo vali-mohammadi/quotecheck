@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"On October 1, 2023, California Governor Gavin Newsom appointed Laphonza Butler, the president of EMILY's List, to fill the seat of the late Senator Dianne Feinstein.\", \"Butler is a Democratic strategist who rose to prominence in the labor movement.\"]}, {\"id\": 2, \"quotes\": [\"Butler's appointment is notable because she does not currently live in California. She resides in Maryland\", \"She will make history -- becoming the first Black lesbian to openly serve in the U.S. Senate\"]}, {\"id\": 3, \"quotes\": [\"Laphonza has spent her entire career fighting for women and girls and has been a fierce advocate for working people.\", \"executive director of the Service Employees International Union (SEIU) California\"]}, {\"id\": 4, \"quotes\": [\"Butler's appointment will take effect immediately. She will serve in the Senate until the next regularly scheduled election in November 2024.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2181,
+ "output_tokens": 942,
+ "cost_usd": 0.000907,
+ "seconds": 5.707149028778076
+}

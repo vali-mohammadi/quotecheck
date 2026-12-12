@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"because I have cancer and no note to fly.\", \"The decision to pull Sedway from the flight was done with \\\"the customer's well-being\\\" in mind, according to Egan.\"]}, {\"id\": 2, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2141,
+ "output_tokens": 757,
+ "cost_usd": 0.0008064999999999999,
+ "seconds": 5.316819906234741
+}

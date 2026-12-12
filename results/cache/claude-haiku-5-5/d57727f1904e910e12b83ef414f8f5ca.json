@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"after being convicted of murder and other charges in the death of Odin Lloyd\"]}, {\"id\": 2, \"quotes\": [\"potentially faces three more trials -- one criminal and two civil actions\"]}, {\"id\": 3, \"quotes\": [\"accused of killing two men and wounding another person near a Boston nightclub in July 2012\"]}, {\"id\": 4, \"quotes\": [\"Hernandez pleaded not guilty at his arraignment.\", \"no new date had been set\"]}, {\"id\": 5, \"quotes\": [\"The families of de Abreu and Furtado filed civil suits against Hernandez\", \"Hernandez shot him while they were in a limousine in Miami in February 2013\"]}, {\"id\": 6, \"problem\": \"source says lawyers argued he couldn't defend himself properly; it gives no language barrier\", \"quotes\": []}, {\"id\": 7, \"quotes\": [\"filed by the NFL players union on behalf of Hernandez\", \"potentially was worth more than $40 million\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2539,
+ "output_tokens": 1182,
+ "cost_usd": 0.0010986000000000001,
+ "seconds": 7.745039939880371
+}

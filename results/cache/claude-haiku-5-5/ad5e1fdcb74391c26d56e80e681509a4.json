@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"the death of a fleeing suspect\", \"I yelled, 'Taser! Taser!' as required in training.\"]}, {\"id\": 2, \"quotes\": [\"Bates shot him -- accidentally, he says\", \"Bates told investigators that he mistook his firearm for the stun gun.\"]}, {\"id\": 3, \"problem\": \"the source names only the Oklahoma NAACP as wanting charges, not several organizations\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"allegations that supervisors were told to forge Bates' training records\"]}, {\"id\": 5, \"quotes\": [\"Bates said he had the documentation to show he had completed the necessary training required of reserve deputies.\", \"Officials have yet to locate records showing what training Bates completed\"]}, {\"id\": 6, \"problem\": \"the source says he was alleged to have paid to be a cop after donations, not paid for training; 'political favors' is not in the source\", \"quotes\": []}, {\"id\": 7, \"problem\": \"the source has the attorney rejecting only the training and forgery allegations as unfounded, not denying any wrongdoing; 'excusable homicide' is not the same as 'justified'\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3495,
+ "output_tokens": 2200,
+ "cost_usd": 0.0017988000000000001,
+ "seconds": 14.8473961353302
+}

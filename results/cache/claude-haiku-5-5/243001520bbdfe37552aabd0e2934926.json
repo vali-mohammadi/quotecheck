@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"E! will air a new documentary series this summer about Bruce Jenner's transition from male to female\"]}, {\"id\": 2, \"quotes\": [\"The as yet not titled eight-part, one-hour series is set to premiere July 26.\", \"This series will present an unfiltered look\"]}, {\"id\": 3, \"quotes\": [\"A closer look at Jenner's current relationship with his former wife.\", \"As the Kardashian family matriarch who also manages her kids' careers\"]}, {\"id\": 4, \"quotes\": [\"There has been plenty of speculation regarding Kris Jenner's feelings about Bruce's transitioning though she tweeted her support after he made the announcement\"]}, {\"id\": 5, \"problem\": \"the source lists this as something the show is hoped to offer, not something it will explore\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"He is already being hailed for bringing attention to the transgender community.\", \"Bruce is incredibly courageous and an inspiration\"]}, {\"id\": 7, \"quotes\": [\"According to E! Jennifer Finney Boylan, who is the national co-chair of GLAAD, will serve as a consultant on Jenner's series.\", \"\\\"Orange Is the New Black\\\" actress Laverne Cox, who is transgender, has also offered Jenner her support.\"]}, {\"id\": 8, \"problem\": \"the source presents the children relationship topic as a hope for the show, not a certain feature of it\", \"quotes\": []}, {\"id\": 9, \"quotes\": [\"How fans will react.\"]}, {\"id\": 10, \"quotes\": [\"We're going to make a difference in the world with what we're doing\", \"He sounds like he is ready.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2942,
+ "output_tokens": 2425,
+ "cost_usd": 0.0018007,
+ "seconds": 11.427730321884155
+}

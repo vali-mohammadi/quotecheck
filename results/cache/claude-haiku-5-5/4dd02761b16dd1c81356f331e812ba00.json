@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"On Instagram, Dolores Catania shared a few photos of herself highlighting her recent weight loss.\", \"Another worried about her being \u201ctoo skinny,\u201d saying\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Many expressed concern for the RHONJ star, but she didn\u2019t seem bothered by the comments.\", \"The RHONJ star has been living her best life with Paulie while sharing her updated weight loss progress.\"]}, {\"id\": 4, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2278,
+ "output_tokens": 1738,
+ "cost_usd": 0.0013243999999999999,
+ "seconds": 9.45412302017212
+}

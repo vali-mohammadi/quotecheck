@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Italian authorities have arrested 15 people on suspicion of murdering the Christians at sea\", \"The original group of 105 people left Libya on Tuesday in a rubber boat.\"]}, {\"id\": 2, \"problem\": \"the source says the 12 were killed because they were Christians; their Nigerian and Ghanaian origin is given only as where the victims were from, not as the reason for the killings\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Thousands of people each year make the dangerous sea journey from North Africa to Europe's Mediterranean coast\", \"Many of them attempt the voyage to flee war and poverty in Africa and the Middle East.\"]}, {\"id\": 4, \"problem\": \"the source does not mention smugglers catching boats; it only says many die when boats capsized\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Since 2000, according to the International Organization for Migration, almost 22,000 people have died fleeing across the Mediterranean.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2375,
+ "output_tokens": 800,
+ "cost_usd": 0.0008748,
+ "seconds": 5.530810832977295
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A longtime friend of Joni Mitchell has filed a legal petition seeking to be named the singer-songwriter's conservator.\"]}, {\"id\": 2, \"quotes\": [\"was taken to UCLA Medical Center a month ago after being found unconscious in her home\", \"She remains at the hospital\"]}, {\"id\": 3, \"quotes\": [\"At this time she (Mitchell) remains unconscious and unable to make any responses\"]}, {\"id\": 4, \"quotes\": [\"But on Mitchell's website, a statement posted the same day that says it was approved by Morris says Mitchell is alert.\", \"A full recovery is expected.\"]}, {\"id\": 5, \"quotes\": [\"responded that \\\"the website\\\" was accurate.\"]}, {\"id\": 6, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2066,
+ "output_tokens": 1173,
+ "cost_usd": 0.0009995,
+ "seconds": 7.2979981899261475
+}

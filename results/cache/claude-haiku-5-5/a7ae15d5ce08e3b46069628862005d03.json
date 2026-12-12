@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"now, she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2264,
+ "output_tokens": 843,
+ "cost_usd": 0.0008741,
+ "seconds": 5.807658910751343
+}

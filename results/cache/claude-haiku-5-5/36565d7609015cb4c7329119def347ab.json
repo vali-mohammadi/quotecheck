@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"During the October half-term, Princess Kate has been spending the last few weeks at home with her kids.\", \"one of their favorite activities to do together is cooking\"]}, {\"id\": 2, \"quotes\": [\"We grow our own vegetables, we've got carrots, beans, beetroot's a massive favorite\", \"cooking with them is a crucial aspect of their development\"]}, {\"id\": 3, \"problem\": \"The beetroot remark was made to Mary Berry, not during the royal visit, and the source does not call the visit recent\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"loves her Charlotte potatoes\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2413,
+ "output_tokens": 1347,
+ "cost_usd": 0.0011559,
+ "seconds": 8.031311988830566
+}

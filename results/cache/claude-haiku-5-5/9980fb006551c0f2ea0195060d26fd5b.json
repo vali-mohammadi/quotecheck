@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Big Brother Network reports that Jag Bains won the POV competition\", \"Jag won the competition, giving him the power to save one of the nominees.\"]}, {\"id\": 2, \"quotes\": [\"Blue continues to try to get votes to stay in the house another week.\", \"Big Brother 25 spoilers say that Blue's fate is likely sealed\"]}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2071,
+ "output_tokens": 866,
+ "cost_usd": 0.0008470000000000001,
+ "seconds": 5.682648181915283
+}

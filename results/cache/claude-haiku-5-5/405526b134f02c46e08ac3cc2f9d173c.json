@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": [\"cargo that included 100 tons of silver\", \"At today's rates, 100 tons of silver would be worth about $50 million.\"]}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": [\"Under contract to the UK Ministry of Transport, DOS recovered several tens of tons of silver coins from a depth of (5,150 meters),\", \"The coins were melted and the silver sold, the BBC reported.\", \"Deep Ocean Search got a percentage of the sale, and the UK Treasury the rest, according to the BBC.\"]}, {\"id\": 5, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2238,
+ "output_tokens": 1321,
+ "cost_usd": 0.0011079,
+ "seconds": 8.224398851394653
+}

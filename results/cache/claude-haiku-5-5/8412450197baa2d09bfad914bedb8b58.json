@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"gave birth to Raymond Green Jr. at Grady Hospital in Atlanta, Georgia, on November 1st.\", \"Lisa visited the Green residence on November 6\"]}, {\"id\": 2, \"quotes\": [\"Donna was befriended by a woman named Lisa Morris at the hospital.\"]}, {\"id\": 3, \"quotes\": [\"After gaining Donna's trust, Lisa visited the Green residence\", \"Seizing this opportunity, Lisa kidnapped the child.\"]}, {\"id\": 4, \"problem\": \"the source gives the media-attention reason only as Donna's own view ('According to Donna'), not as established fact\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"The National Center for Missing & Exploited Children has released an age-progressed photo of what Raymond Jr. might look like today\", \"Recently, there's been a renewed effort to solve this 40-year-old mystery.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2569,
+ "output_tokens": 976,
+ "cost_usd": 0.0010016,
+ "seconds": 7.193320989608765
+}

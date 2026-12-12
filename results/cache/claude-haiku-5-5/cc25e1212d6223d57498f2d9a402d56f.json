@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"director Bryan Singer announcing via Instagram that Olivia Munn will play the telepathic Psylocke in the follow-up to \\\"X-Men: Days of Future Past.\\\"\"]}, {\"id\": 2, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1876,
+ "output_tokens": 537,
+ "cost_usd": 0.0006435,
+ "seconds": 4.152260780334473
+}

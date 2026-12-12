@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Ciudad Juarez, Mexico, was once known as the murder capital of the world.\", \"This month the city launched the tourism campaign \\\"Juarez is Waiting for You.\\\"\"]}, {\"id\": 2, \"quotes\": [\"This month the city launched the tourism campaign \\\"Juarez is Waiting for You.\\\"\", \"plans are underway to lure foreign tourists and investors back to Juarez.\"]}, {\"id\": 3, \"quotes\": [\"More than 3,000 people were killed in the city just four years ago\", \"so far this year there have been 89 killings\"]}, {\"id\": 4, \"problem\": \"source credits the police clean-up and coordinated work with breaking gangs, but says the turf war ended with the Sinaloa cartel claiming victory, not through government action\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"For Juarez to be considered a safe city, there's a long way to go,\", \"But we're still very sick,\"]}, {\"id\": 6, \"quotes\": [\"U.S. investment is making a comeback.\", \"the U.S. State Department amended its travel warning for the city.\"]}, {\"id\": 7, \"quotes\": [\"they have definitely noticed that \\\"life is back.\\\"\", \"I measure it by the everyday coming and going of people\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3551,
+ "output_tokens": 1689,
+ "cost_usd": 0.0015545,
+ "seconds": 9.700259685516357
+}

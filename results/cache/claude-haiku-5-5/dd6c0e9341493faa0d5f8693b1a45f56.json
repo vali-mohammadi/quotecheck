@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"A longtime friend of Joni Mitchell has filed a legal petition seeking to be named the singer-songwriter's conservator.\", \"Leslie Morris' court petition filed April 28.\"]}, {\"id\": 2, \"quotes\": [\"was taken to UCLA Medical Center a month ago after being found unconscious in her home. She remains at the hospital\"]}, {\"id\": 3, \"quotes\": [\"In her April 28 petition, Morris says Mitchell is unconscious: \\\"At this time she (Mitchell) remains unconscious and unable to make any responses\"]}, {\"id\": 4, \"quotes\": [\"on Mitchell's website, a statement posted the same day that says it was approved by Morris says Mitchell is alert.\", \"A full recovery is expected.\"]}, {\"id\": 5, \"problem\": \"The source says the publicist responded that the website was accurate; it does not say she confirmed it as her own verification, and the statement is presented as a response rather than a confirmation of truth. This is closely supported.\", \"quotes\": [\"her publicist, Alisse Kingsley, responded that \\\"the website\\\" was accurate.\"]}, {\"id\": 6, \"quotes\": [\"A doctor's capacity declaration stated that Mitchell will likely be unable, due to her medical condition, to attend any court hearings for the next four to six months.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2211,
+ "output_tokens": 455,
+ "cost_usd": 0.0006695,
+ "seconds": 5.983007907867432
+}

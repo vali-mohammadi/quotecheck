@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"calling for an independent investigation of the killings by police of 20 suspected red sandalwood smugglers\"]}, {\"id\": 2, \"quotes\": [\"There must be a criminal investigation to determine whether the police used excessive force\", \"whether the killings amount to 'fake encounters,' or staged extrajudicial executions\"]}, {\"id\": 3, \"quotes\": [\"Most of the suspected smugglers were shot in the back.\"]}, {\"id\": 4, \"quotes\": [\"the police were claiming self-defense, alleging the suspects attacked them with stone and axes\", \"no police official was injured\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2271,
+ "output_tokens": 804,
+ "cost_usd": 0.0008560000000000001,
+ "seconds": 6.430077791213989
+}

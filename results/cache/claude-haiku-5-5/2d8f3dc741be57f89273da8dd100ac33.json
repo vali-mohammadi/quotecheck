@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"TAYLOR SWIFT is now the talk of the NFL (Wikipedia).\", \"the camera folks give us almost as many shots of her as they do beer commercials and insurance spots.\"]}, {\"id\": 2, \"problem\": \"the source does not say Kelce is a tight end\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source does not say Swift has never played football\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2061,
+ "output_tokens": 670,
+ "cost_usd": 0.000747,
+ "seconds": 5.8221659660339355
+}

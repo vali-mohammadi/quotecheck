@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"a girl with cystic fibrosis messaged a boy with cystic fibrosis\", \"They realized they were falling in love.\", \"Cystic fibrosis patients shouldn't be near each other because they can share infections\"]}, {\"id\": 2, \"quotes\": [\"had lectured her many times that face-to-face meetings with other CF patients were a bad idea\", \"She asked Dalton to come visit her in Flemingsburg, Kentucky.\"]}, {\"id\": 3, \"quotes\": [\"Their health quickly deteriorated, and within months\", \"the couple entered the University of Pittsburgh Medical Center together to wait for new lungs.\"]}, {\"id\": 4, \"problem\": \"The source says Dalton, not Katie, has Burkholderia cepacia; Katie's difficulties were insurance-related.\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"referring them to larger centers like UPMC that have more experience with such complicated cases\", \"Kentucky Medicaid denied his plea, and that's when the squabbling began.\"]}, {\"id\": 6, \"quotes\": [\"a spokeswoman for the Kentucky Cabinet for Health and Family Services pointed the finger at UPMC\", \"UPMC counters that Kentucky Medicaid told them that if they want to care for Katie\"]}, {\"id\": 7, \"quotes\": [\"Today, Katie waits in limbo in her hospital bed, hoping that the three parties\", \"she'll never be near her husband again\"]}, {\"id\": 8, \"quotes\": [\"Drive through every state.\", \"Write a book together about their love story.\", \"Katie tries to stay strong\"]}, {\"id\": 9, \"quotes\": [\"Ky Medicaid has reached out to us to talk.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4660,
+ "output_tokens": 2244,
+ "cost_usd": 0.0020537999999999997,
+ "seconds": 11.645686864852905
+}

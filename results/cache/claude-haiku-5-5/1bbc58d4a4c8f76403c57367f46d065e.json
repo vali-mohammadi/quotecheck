@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Taubman, a real estate developer who helped change the face of suburban life by popularizing upscale indoor shopping malls, died Friday at the age of 91.\"]}, {\"id\": 2, \"quotes\": [\"A. Alfred Taubman -- his first name was Adolph -- was born January 31, 1924, in Michigan to German Jewish immigrants who hit hard times during the Great Depression.\", \"\\\"I started working when I was 9,\\\" he told an interviewer in 2007.\"]}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": [\"This year, Forbes estimated his net worth at $3.1 billion, and the company's U.S. malls generate average annual sales of $809 per square foot, according to the company's website.\"]}, {\"id\": 5, \"quotes\": [\"in 2002 he was jailed following a conviction for conspiring with rival auction house Christie's to fix auction house commission rates\"]}, {\"id\": 6, \"quotes\": [\"Taubman was renowned for his attention to detail, knowledge of design and for developing some of the best-known malls in the United States.\"]}, {\"id\": 7, \"quotes\": []}, {\"id\": 8, \"quotes\": [\"Taubman remained active until the end of his life.\", \"He devoted much of his energy in his later years to philanthropic activities.\"]}, {\"id\": 9, \"quotes\": [\"In addition to his sons, Robert and William, he is survived by a daughter, Gayle Taubman Kalisman\", \"two stepchildren, and his second wife, Judith Mazor Rounick\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2975,
+ "output_tokens": 2095,
+ "cost_usd": 0.0016423,
+ "seconds": 9.138005018234253
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"some followers are concerned she is \u201ctoo skinny\u201d now.\", \"shared a few photos of herself highlighting her recent weight loss.\"]}, {\"id\": 2, \"quotes\": [\"Are you starving yourself?\", \"Someone else accused Dolores of being \u201ctoo obsessed\u201d with her looks and changing too much because of plastic surgery.\"]}, {\"id\": 3, \"quotes\": [\"she didn\u2019t seem bothered by the comments.\", \"sharing her updated weight loss progress.\"]}, {\"id\": 4, \"problem\": \"source says Season 14 is currently filming, not upcoming; it describes her typical neutrality, not an expectation, and says where she stands on the Aydin/Cabral conflict is uncertain\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2384,
+ "output_tokens": 1370,
+ "cost_usd": 0.0011616,
+ "seconds": 8.687461137771606
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"told NBC's \\\"Today\\\" show Friday that he used to think that, too.\"]}, {\"id\": 2, \"quotes\": [\"Bates told investigators that he mistook his firearm for the stun gun.\", \"in a tussle captured on a police body camera\"]}, {\"id\": 3, \"quotes\": [\"he used to think that, too\", \"it can happen to anyone\"]}, {\"id\": 4, \"quotes\": [\"allegations that supervisors were told to forge Bates' training records\", \"Other discrepancies have surfaced about training that Bates claims to have attended\"]}, {\"id\": 5, \"quotes\": [\"The Oklahoma NAACP wants charges against other officers involved in Harris' death, and a state and federal investigation into the Tulsa County Sheriff's Office's treatment of minorities.\"]}, {\"id\": 6, \"quotes\": [\"Bates has donated equipment to the department and was also a donor to Glanz's re-election campaign\", \"He rejected that claim in the \\\"Today\\\" interview\"]}, {\"id\": 7, \"quotes\": [\"Bates' attorney, Clark Brewster, also has rejected the allegations of poor training or forgery as unfounded.\"]}, {\"id\": 8, \"quotes\": [\"Bates appeared on the \\\"Today\\\" show with his wife, two daughters and Brewster.\", \"I rate this as No. 1 on my list of things in my life that I regret\", \"said he didn't mean to kill Harris\"]}, {\"id\": 9, \"problem\": \"the source does not mention outrage, protests, or public questioning of law enforcement\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3629,
+ "output_tokens": 2016,
+ "cost_usd": 0.0017336,
+ "seconds": 12.571293115615845
+}

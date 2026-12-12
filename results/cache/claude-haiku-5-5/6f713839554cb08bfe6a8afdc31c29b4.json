@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"fans are eagerly awaiting bearing witness to the former Olympian's journey\"]}, {\"id\": 2, \"problem\": \"the source presents these as the writer's hopes (\\\"things we hope the new show will offer\\\"), not as promises by the show\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source names Jennifer Finney Boylan, not Laverne Cox, as the consultant; Cox only offered support\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"some still grapple with issues of gender and sexuality\", \"We're going to make a difference in the world with what we're doing\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2769,
+ "output_tokens": 980,
+ "cost_usd": 0.0010436,
+ "seconds": 6.102334976196289
+}

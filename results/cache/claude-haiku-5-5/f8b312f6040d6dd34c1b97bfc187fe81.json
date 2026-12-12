@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source attributes the pressurization problem to an initial FAA report, which was later withdrawn, and to no finding by investigators; it does not say the landing was due to a pressurization issue\", \"quotes\": []}, {\"id\": 2, \"problem\": \"the source mentions dizziness and vision problems but does not say passengers felt disoriented\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"said it would investigate\", \"maintenance personnel found no indication of a pressurization problem with the aircraft\"]}, {\"id\": 4, \"quotes\": [\"After administering oxygen to the woman, Cunningham, a nurse at Yale-New Haven Hospital in Connecticut, returned to her seat.\", \"Soon after, Cunningham said, she was called up again by the flight attendant after another women near the first started to lose consciousness.\"]}, {\"id\": 5, \"problem\": \"the source says fifteen passengers were examined, not thirty-one\", \"quotes\": []}, {\"id\": 6, \"problem\": \"the source says 84 people in total, including nine crew, so it does not give 84 passengers plus nine crew\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2702,
+ "output_tokens": 1813,
+ "cost_usd": 0.0014467,
+ "seconds": 9.93416714668274
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"with director Bryan Singer announcing via Instagram that Olivia Munn will play the telepathic Psylocke\", \"Singer revealed that the \\\"Newsroom\\\" actress would play Betsy Braddock in the movie\"]}, {\"id\": 2, \"problem\": \"the source says she joined the X-Men in 1987 and has been a mainstay since then, not since the 1970s; the 1970s were her Captain Britain years\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2019,
+ "output_tokens": 522,
+ "cost_usd": 0.0006646,
+ "seconds": 6.495636940002441
+}

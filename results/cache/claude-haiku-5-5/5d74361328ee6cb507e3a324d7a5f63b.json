@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2389,
+ "output_tokens": 1279,
+ "cost_usd": 0.0011171,
+ "seconds": 8.078725814819336
+}

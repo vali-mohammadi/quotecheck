@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"died Friday at the age of 91\"]}, {\"id\": 2, \"quotes\": [\"German Jewish immigrants who hit hard times during the Great Depression\", \"I started working when I was 9\"]}, {\"id\": 3, \"quotes\": [\"An Army Air Force veteran of World War II, he studied architecture\", \"He founded the Taubman Co. in 1950\", \"Taubman embarked on multi-store developments in the 1950s, in places like Flint and Taylor, Michigan\"]}, {\"id\": 4, \"quotes\": [\"in 1961 broke ground on his first large mall, the 350,000-square-foot Arborland project in Ann Arbor\"]}, {\"id\": 5, \"quotes\": [\"Taubman was renowned for his attention to detail, knowledge of design and for developing some of the best-known malls in the United States\", \"A Luxury Retailing Pioneer\"]}, {\"id\": 6, \"quotes\": [\"In 1983, he bought the renowned international auction house Sotheby's\", \"in 2002 he was jailed following a conviction for conspiring with rival auction house Christie's to fix auction house commission rates\"]}, {\"id\": 7, \"quotes\": [\"Taubman remained active until the end of his life\", \"his influence stretched far from the American soil and into the thriving markets of China and South Korea\"]}, {\"id\": 8, \"problem\": \"the source does not give the date of death (November 12, 2015); it only says he died Friday\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3121,
+ "output_tokens": 1444,
+ "cost_usd": 0.001346,
+ "seconds": 7.831434011459351
+}

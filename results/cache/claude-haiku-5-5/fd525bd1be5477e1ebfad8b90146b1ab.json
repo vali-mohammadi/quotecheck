@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Flight 5622 was originally scheduled to fly from Chicago to Hartford, Connecticut.\", \"the SkyWest Airlines flight that made an emergency landing in Buffalo, New York\"]}, {\"id\": 2, \"quotes\": [\"Larry Johnson remembers the fear and feeling of helplessness\"]}, {\"id\": 3, \"quotes\": [\"a flight attendant came over the speaker asking for someone who was medically trained to help with a sick passenger\", \"the attendant announced there was a pressurization problem and told passengers to prepare for the emergency landing\"]}, {\"id\": 4, \"quotes\": [\"Cunningham said she had to return to her seat after feeling lightheaded.\", \"three passengers reported a loss of consciousness while on the flight\"]}, {\"id\": 5, \"problem\": \"the source attributes the finding of no pressurization problem to SkyWest maintenance personnel, not the FAA; the FAA statement only did not reference pressurization issues\", \"quotes\": []}, {\"id\": 6, \"quotes\": [\"said it would investigate\", \"the airline continues to investigate the cause\"]}, {\"id\": 7, \"quotes\": [\"Fifteen passengers were examined by medical personnel at the Buffalo airport, but no one was transported to the hospital\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2733,
+ "output_tokens": 1521,
+ "cost_usd": 0.0013069000000000002,
+ "seconds": 9.431702136993408
+}

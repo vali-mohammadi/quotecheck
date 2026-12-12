@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Dalton's came first, and on November 17, he had his transplant.\", \"Today, Katie waits in limbo in her hospital bed, hoping that the three parties -- Medicare, Medicaid, and UPMC -- will work things out so she can get her new lungs.\"]}, {\"id\": 4, \"quotes\": [\"Kentucky Medicaid denied his plea, and that's when the squabbling began.\", \"saying the medical center had declined to enroll as a Kentucky Medicaid provider.\"]}, {\"id\": 5, \"quotes\": [\"UPMC wants to help Katie, and our physicians and staff have done everything possible to make that happen\", \"Today, Katie waits in limbo in her hospital bed\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 4423,
+ "output_tokens": 2433,
+ "cost_usd": 0.0021008999999999997,
+ "seconds": 12.207488059997559
+}

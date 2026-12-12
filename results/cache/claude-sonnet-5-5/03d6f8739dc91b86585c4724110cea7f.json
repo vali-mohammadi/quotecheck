@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"The movie, due out August 7, promises a very different take on the classic Marvel comics characters\", \"Sue and Johnny Storm's father initiates the project that ends up giving the foursome their powers.\"], \"problem\": null},\n{\"id\": 2, \"quotes\": [\"we see the early flirtation between Sue Storm and Reed Richards as well\", \"We also get our first glimpse of the villainous Dr. Doom in this new trailer, released Sunday.\"]},\n{\"id\": 3, \"quotes\": [\"Pratt's scientist character knows dinosaurs better than anyone. After a genetically modified mutant dinosaur escapes from an island theme park along with others, he takes charge of a mission to contain the dangerous creatures.\"]},\n{\"id\": 4, \"quotes\": [\"The movie is first in the rampaging-dino franchise since \\\"Jurassic Park III\\\" in 2001.\", \"And, as we see for the first time, the dinosaurs have learned to communicate with each other.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2107,
+ "output_tokens": 342,
+ "cost_usd": 0.011844,
+ "seconds": 5.044973850250244
+}

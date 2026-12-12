@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Engraved with the words, \\\"Darling Joe, Happy 70th Birthday 2009. Love Jenny,\\\"\", \"Found this gold ring snorkeling at Finns Beach in Bali today.\"]}, {\"id\": 2, \"problem\": \"the source says nine months passed between the loss and the find, not before the granddaughter saw the post; the post was seen on April 9\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Nine months earlier, Joe Langley had been snorkeling in the same spot in Bali when he lost the ring\", \"Walsh had the ring professionally cleaned before she met the happy Langleys in Noosa to return it.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2188,
+ "output_tokens": 1035,
+ "cost_usd": 0.0009549,
+ "seconds": 7.435313940048218
+}

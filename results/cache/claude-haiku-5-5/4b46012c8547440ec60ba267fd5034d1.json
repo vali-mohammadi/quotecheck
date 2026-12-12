@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"RHONJ viewers call out Dolores Catania for getting \u2018too skinny\u2019\", \"The Real Housewives of New Jersey star Dolores Catania has been working on herself since Season 13 of the Bravo show filmed.\"]}, {\"id\": 2, \"problem\": \"The source says one follower asked \\\"Are you starving yourself?\\\", not accused her of starvation. The phrase \\\"too thin\\\" does not appear; the source says \\\"too skinny\\\".\", \"quotes\": []}, {\"id\": 3, \"problem\": \"The source does not say Dolores denied any negative intentions. She only captioned the post with the recipe line.\", \"quotes\": []}, {\"id\": 4, \"problem\": \"The source gives the recipe/sauce line as the caption. The Kim Kardashian mention is a separate \\\"cc\\\", not a caption reference.\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Dolores Catania isn\u2019t big on drama, so she typically remains Switzerland regarding things between Teresa Giudice and Melissa Gorga.\", \"there has been plenty of drama\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2423,
+ "output_tokens": 1849,
+ "cost_usd": 0.0014089,
+ "seconds": 9.50638198852539
+}

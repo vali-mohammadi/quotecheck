@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": []}, {\"id\": 2, \"quotes\": [\"At this time she (Mitchell) remains unconscious and unable to make any responses, and is therefore unable to provide for any of her personal needs.\", \"Joni is still in the hospital -- but she comprehends, she's alert, and she has her full senses.\", \"A full recovery is expected.\"]}, {\"id\": 3, \"quotes\": [\"A doctor's capacity declaration stated that Mitchell will likely be unable, due to her medical condition, to attend any court hearings for the next four to six months.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1993,
+ "output_tokens": 1010,
+ "cost_usd": 0.0009034000000000001,
+ "seconds": 6.477246999740601
+}

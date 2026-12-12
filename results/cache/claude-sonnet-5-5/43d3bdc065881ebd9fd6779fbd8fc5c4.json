@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Caught up in a rip current while snorkeling at Finn's Beach in Bali, Roxy Walsh was holding on to some rocks when she spotted something special.\", \"the antique ring lodged in the rocks clearly meant something to both Joe and Jenny\"]}, {\"id\": 2, \"problem\": \"the nine months is the time between Joe losing the ring and Walsh finding it, not the time her search took; the source says the granddaughter saw the post on April 9 and made the connection\", \"quotes\": []}]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2102,
+ "output_tokens": 423,
+ "cost_usd": 0.012634,
+ "seconds": 5.414417028427124
+}

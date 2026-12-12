@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It took more than seven decades, but England finally got its delivery of tons of silver coins.\", \"In November 1942,  the unguarded SS City of Cairo was sunk by a German U-boat while carrying 296 civilians and cargo that included 100 tons of silver.\", \"Under contract to the UK Ministry of Transport, DOS recovered several tens of tons of silver coins from a depth of (5,150 meters),\"]}, {\"id\": 2, \"quotes\": []}, {\"id\": 3, \"quotes\": []}, {\"id\": 4, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2225,
+ "output_tokens": 1292,
+ "cost_usd": 0.0010908,
+ "seconds": 7.292948007583618
+}

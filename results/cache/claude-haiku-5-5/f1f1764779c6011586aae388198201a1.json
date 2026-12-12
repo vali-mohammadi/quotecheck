@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"E! will air a new documentary series this summer about Bruce Jenner's transition from male to female\"]}, {\"id\": 2, \"quotes\": [\"This series will present an unfiltered look as Bruce boldly steps into uncharted territory\"]}, {\"id\": 3, \"problem\": \"The source presents the closer look at Jenner's ex-wife, his transgender role and his children as things the article hopes the show will offer, not as confirmed content\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"Bruce is incredibly courageous and an inspiration\", \"Many of his kids appear supportive of his transition\"]}, {\"id\": 5, \"problem\": \"The source does not say the series will explore fan reactions, and it describes his Kardashians role as past starring, not a recent appearance\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2765,
+ "output_tokens": 1321,
+ "cost_usd": 0.0012133,
+ "seconds": 7.856817960739136
+}

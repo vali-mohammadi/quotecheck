@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Jag won the competition, giving him the power to save one of the nominees.\"]}, {\"id\": 2, \"quotes\": [\"Big Brother 25 spoilers say that Blue's fate is likely sealed\", \"It seems unlikely that Cirie Fields would vote Blue out.\"]}, {\"id\": 3, \"problem\": \"source says Felica Cannon would likely vote to evict Blue, not that she is unlikely to\", \"quotes\": []}, {\"id\": 4, \"problem\": \"source says Jag will follow Blue out in the double eviction if Matt does not win, not that Jag will be safe\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2210,
+ "output_tokens": 959,
+ "cost_usd": 0.0009213,
+ "seconds": 12.258645057678223
+}

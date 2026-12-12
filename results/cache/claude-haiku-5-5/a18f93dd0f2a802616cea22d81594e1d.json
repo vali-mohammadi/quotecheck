@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"has decided not to indict two officers in the fatal shooting of Jason Harrison\", \"The incident occurred in June\"]}, {\"id\": 2, \"quotes\": [\"whose mother had called police for help getting him to the hospital\", \"The grand jury's decision not to indict means Officers John Rogers and Andrew Hutchins\"]}, {\"id\": 3, \"problem\": \"the source says Harrison was shot as he crashed into the garage door, not as he approached the officers\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"they were forced to shoot an armed man who they deemed dangerous\"]}, {\"id\": 5, \"quotes\": [\"the officers are still facing a wrongful death lawsuit from Harrison's family\", \"they should have used nonlethal means of defusing the situation\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2353,
+ "output_tokens": 1362,
+ "cost_usd": 0.0011514,
+ "seconds": 7.676884889602661
+}

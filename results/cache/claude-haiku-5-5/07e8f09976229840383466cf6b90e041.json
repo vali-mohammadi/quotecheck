@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It was on December 6, 1992, that 29-year-old Stanford University graduate Nancy Branch was making her way home\", \"They boarded a single-engine Piper Archer airplane\"]}, {\"id\": 2, \"quotes\": [\"there were searches conducted by professionals near and far\", \"this mystery hasn't uncovered remains of either the persons involved or the aircraft\"]}, {\"id\": 3, \"problem\": \"source says it is believed everyone on board is dead, but there was no indication of an accident; the crash idea is only an unconfirmed tip, not an investigators' belief\", \"quotes\": []}, {\"id\": 4, \"problem\": \"source says it is believed everyone on board is deceased, which conflicts with the claim that they are considered alive\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2265,
+ "output_tokens": 1358,
+ "cost_usd": 0.0011318,
+ "seconds": 7.83395791053772
+}

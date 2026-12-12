@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"The graffiti, written in a French chalk quarry and dating back almost 100 years, is plain and stark.\", \"whose writings have recently been found underneath battlefields near Naours, France\"]}, {\"id\": 2, \"quotes\": [\"They were World War I soldiers, four of almost 2,000\", \"About 40% are Australian, with most of the others identified as British. Fifty-five are Americans\"]}, {\"id\": 3, \"quotes\": [\"During World War I, soldiers would take refuge in the carved-out rooms and pathways.\"]}, {\"id\": 4, \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Photographer Jeff Gusky, who has been chronicling details of the site, describes the inscriptions -- and the underground city in which they were found -- as \\\"breathtaking.\\\"\", \"\\\"This is a treasure trove,\\\" he said\"]}, {\"id\": 6, \"quotes\": [\"For Gusky, the graffiti provides a human connection with men who lived a century ago.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2408,
+ "output_tokens": 1186,
+ "cost_usd": 0.0010744,
+ "seconds": 6.3752851486206055
+}

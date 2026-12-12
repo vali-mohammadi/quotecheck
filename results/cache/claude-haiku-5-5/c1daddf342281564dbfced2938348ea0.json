@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"passed ordinance on Wednesday paving the way for \\\"partnership certificates\\\" for same-sex couples\", \"Same-sex partners who are registered with the district's ward office will be able to hold visitation rights in hospitals\"]}, {\"id\": 2, \"quotes\": [\"will be able to hold visitation rights in hospitals and co-sign tenancy agreements\"]}, {\"id\": 3, \"quotes\": [\"the ward's decision is a step in the right direction\", \"Only traditional marriages are recognized under Japan's constitution\"]}, {\"id\": 4, \"problem\": \"the poll found a slight majority opposed gay marriage, not supported it\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Conservative groups were vocal in their opposition\", \"the hope is that the move will be the beginnings of promoting marriage equality\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2963,
+ "output_tokens": 1133,
+ "cost_usd": 0.0011589,
+ "seconds": 9.080873966217041
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"now, she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\", \"securing another income stream for her.\"]}, {\"id\": 2, \"problem\": \"the source does not call Jim Bob controversial or describe any misdeeds; it only says she is loyal to him and did not speak out about the book\", \"quotes\": []}, {\"id\": 3, \"problem\": \"the source says Jedidiah and Katelyn were unhappy about the book, so the rest did not all stay silent; it also does not state that fear of disinheritance caused the silence\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2406,
+ "output_tokens": 1483,
+ "cost_usd": 0.0012225,
+ "seconds": 9.751195907592773
+}

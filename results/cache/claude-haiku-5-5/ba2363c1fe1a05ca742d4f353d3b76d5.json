@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"promises a very different take on the classic Marvel comics characters\"]}, {\"id\": 2, \"quotes\": [\"Sue and Johnny Storm's father initiates the project that ends up giving the foursome their powers\"]}, {\"id\": 3, \"quotes\": [\"They also end up in another dimension\", \"the early flirtation between Sue Storm and Reed Richards\"]}, {\"id\": 4, \"quotes\": [\"The movie, due out August 7\"]}, {\"id\": 5, \"quotes\": [\"It features even more of star Chris Pratt.\", \"After a genetically modified mutant dinosaur escapes from an island theme park along with others\"]}, {\"id\": 6, \"quotes\": [\"the dinosaurs have learned to communicate with each other\"]}, {\"id\": 7, \"quotes\": [\"Here's the new trailer for the movie, out June 12\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2134,
+ "output_tokens": 1228,
+ "cost_usd": 0.0010406,
+ "seconds": 7.768956899642944
+}

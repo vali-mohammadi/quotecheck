@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Caught up in a rip current while snorkeling at Finn's Beach in Bali, Roxy Walsh was holding on to some rocks when she spotted something special.\", \"Engraved with the words, \\\"Darling Joe, Happy 70th Birthday 2009. Love Jenny,\\\" the antique ring lodged in the rocks\"]}, {\"id\": 2, \"problem\": \"the source says nine months passed between the loss of the ring and the snorkeling find, not between the search and the reunion; the Langleys' granddaughter made the connection soon after the April 9 post\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2084,
+ "output_tokens": 777,
+ "cost_usd": 0.0008051,
+ "seconds": 7.076285123825073
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Bowie Jane accidentally won Head of Household for Week 10\", \"Bowie Jane went with Felicia and Cirie Fields as her nominees.\"]}, {\"id\": 2, \"quotes\": [\"No matter how the results were obtained, Jag won the Power of Veto.\", \"Jag used the POV to save Felicia.\"]}, {\"id\": 3, \"quotes\": [\"Bowie Jane then named Cameron as the replacement nominee.\", \"This means that the final nominees for the week are Cameron and Cirie.\"]}, {\"id\": 4, \"quotes\": []}, {\"id\": 5, \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2379,
+ "output_tokens": 1154,
+ "cost_usd": 0.0010526,
+ "seconds": 7.491599082946777
+}

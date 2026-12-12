@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source does not say Munn is in the main cast; it only says the cast includes McAvoy, Fassbender and Lawrence\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 1991,
+ "output_tokens": 416,
+ "cost_usd": 0.000606,
+ "seconds": 6.904318809509277
+}

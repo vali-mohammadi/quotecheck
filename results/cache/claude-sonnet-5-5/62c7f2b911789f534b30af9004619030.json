@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"\\\"You're taking me off the airplane because I don't have a doctor's note saying I can fly,\\\"\"], \"problem\": \"\"},\n{\"id\": 2, \"problem\": \"The source never says she was going home to San Jose for chemotherapy. It also does not say MedLink deemed anything safer. It only gives the airline's policy of calling MedLink and its reasoning for handling medical issues on the ground.\", \"quotes\": []},\n{\"id\": 3, \"quotes\": [\"Sedway did eventually get on a flight back to San Jose, California, although she didn't get home until late Tuesday night.\", \"\\\"Because of this, I will miss my chemotherapy, my children will miss school and my husband will miss important meetings,\\\"\", \"paying for their overnight accommodations.\"], \"problem\": \"\"},\n{\"id\": 4, \"quotes\": [\"Alaska Airlines since apologized to Sedway \\\"for the disruption this has caused,\\\" in addition to refunding her family's tickets and paying for their overnight accommodations.\\\"\"], \"problem\": \"\"}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2389,
+ "output_tokens": 1147,
+ "cost_usd": 0.021022,
+ "seconds": 11.239376783370972
+}

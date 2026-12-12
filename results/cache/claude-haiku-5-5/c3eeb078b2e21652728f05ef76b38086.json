@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"problem\": \"source says Austin Forsyth isn't living off her father, not that he doesn't work for him; 'few' is not stated\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Following the cancelation of Counting On three years ago, the stars of the show had to find other ways to make money.\"]}, {\"id\": 4, \"quotes\": [\"On her Instagram page, Joy-Anna Duggar revealed she would have her own place to link all her favorite things.\"]}, {\"id\": 5, \"quotes\": [\"After Jill Duggar\", \"she has been happy to share the moments she is spending with her family\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2471,
+ "output_tokens": 1579,
+ "cost_usd": 0.0012835,
+ "seconds": 8.959540128707886
+}

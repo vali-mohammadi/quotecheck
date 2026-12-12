@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"A longtime friend of Joni Mitchell has filed a legal petition seeking to be named the singer-songwriter's conservator.\", \"was taken to UCLA Medical Center a month ago after being found unconscious in her home.\"], \"problem\": \"\"},\n{\"id\": 2, \"quotes\": [\"At this time she (Mitchell) remains unconscious and unable to make any responses, and is therefore unable to provide for any of her personal needs.\", \"Joni is still in the hospital -- but she comprehends, she's alert, and she has her full senses. A full recovery is expected.\"]},\n{\"id\": 3, \"quotes\": [\"A doctor's capacity declaration stated that Mitchell will likely be unable, due to her medical condition, to attend any court hearings for the next four to six months.\"]},\n{\"id\": 4, \"quotes\": [\"Adoring fans are posting their tributes to Mitchell at WeLoveYouJoni.com.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2131,
+ "output_tokens": 327,
+ "cost_usd": 0.011789999999999998,
+ "seconds": 5.444711208343506
+}

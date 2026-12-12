@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"passed ordinance on Wednesday paving the way for \\\"partnership certificates\\\" for same-sex couples, allowing them some of the rights of married heterosexual couples\"]}, {\"id\": 2, \"problem\": \"the source does not say homophobia is prevalent in Japan; it says outright discrimination is rare\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Same-sex partners who are registered with the district's ward office will be able to hold visitation rights in hospitals and co-sign tenancy agreements.\", \"Other advantages that heterosexual married couples enjoy, such as joint filing of taxes, are controlled by the federal government\"]}, {\"id\": 4, \"quotes\": [\"the hope is that the move will be the beginnings of promoting marriage equality for gay communities\", \"\\\"What is important for the LGBT (lesbian, gay, bisexual and transgender) community in Shibuya is the ruling will make us visible in society,\\\"\"]}, {\"id\": 5, \"quotes\": [\"Neighboring Setagaya ward has indicated that it would look into following Shibuya's lead.\", \"To realize equal rights for gay couples, a national law has to be made\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2974,
+ "output_tokens": 1098,
+ "cost_usd": 0.0011436,
+ "seconds": 7.153638124465942
+}

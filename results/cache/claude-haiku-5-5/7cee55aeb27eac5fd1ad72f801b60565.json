@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Freddie Gray was arrested Baltimore police on the morning of April 12 without incident, according to police.\"]}, {\"id\": 2, \"problem\": \"the source says the medic was called before Gray slipped into a coma, not after\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"police released a more detailed timeline of events on Monday\", \"Gray asks for an inhaler.\", \"Gray is placed in leg irons and put back in the wagon.\"]}, {\"id\": 4, \"problem\": \"the source does not say a medic was called shortly after the irate remark; the medic call is timed about 38 minutes later, after other events\", \"quotes\": []}, {\"id\": 5, \"problem\": \"the source does not say the cause of death is unknown; it only says the officer does not know when the injury happened\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2667,
+ "output_tokens": 1221,
+ "cost_usd": 0.0011437,
+ "seconds": 10.122915744781494
+}

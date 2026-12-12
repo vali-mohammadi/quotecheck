@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"It was on December 6, 1992, that 29-year-old Stanford University graduate Nancy Branch was making her way home back to Palo Alto\", \"The plane never arrived in Palo Alto\"]}, {\"id\": 2, \"quotes\": [\"this mystery hasn't uncovered remains of either the persons involved or the aircraft\"]}, {\"id\": 3, \"quotes\": [\"The pilot didn't alert anyone that there were problems with the aircraft\"]}, {\"id\": 4, \"problem\": \"source gives the last communication from the plane, not a sighting of the group at the airport\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"Anyone with information about this case is urged to contact the Menlo Park Police Department\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2301,
+ "output_tokens": 1269,
+ "cost_usd": 0.0010945,
+ "seconds": 8.3912832736969
+}

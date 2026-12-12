@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [\n{\"id\": 1, \"quotes\": [\"Engraved with the words, \\\"Darling Joe, Happy 70th Birthday 2009. Love Jenny,\\\" the antique ring lodged in the rocks clearly meant something to both Joe and Jenny.\", \"Caught up in a rip current while snorkeling at Finn's Beach in Bali, Roxy Walsh was holding on to some rocks when she spotted something special.\"]},\n{\"id\": 2, \"quotes\": [\"When she returned home to Palm Beach, Australia, Walsh was determined to reunite the ring with its owner.\", \"She also created a \\\"Find Joe and Jenny\\\" page to track them down.\"]},\n{\"id\": 3, \"quotes\": [\"Nine months earlier, Joe Langley had been snorkeling in the same spot in Bali when he lost the ring\"]},\n{\"id\": 4, \"quotes\": [\"The Langleys' 19-year-old granddaughter saw the Facebook post April 9 and made the connection.\"]},\n{\"id\": 5, \"quotes\": [\"It turns out that the Langleys are fellow Australians, living in the town of Noosa\", \"Walsh had the ring professionally cleaned before she met the happy Langleys in Noosa to return it.\"]}\n]}",
+ "model": "claude-sonnet-5-5",
+ "input_tokens": 2197,
+ "output_tokens": 418,
+ "cost_usd": 0.012964,
+ "seconds": 4.745044946670532
+}

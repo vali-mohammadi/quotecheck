@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source attributes the cancer claim and the missing doctor's note to Sedway's own account. It says the removal followed her saying she felt weak and a doctor being called. The statement presents the cancer diagnosis as the established cause of her removal.\", \"quotes\": []}, {\"id\": 2, \"problem\": \"The source does not say she would receive chemotherapy in San Jose, and it does not say MedLink deemed it safer for her to address her issues on the ground. It only states the airline's policy and rationale.\", \"quotes\": []}, {\"id\": 3, \"problem\": \"Supported: the source says she got on a flight back, that she got home late Tuesday night, that the airline paid for overnight accommodations, and that she said she would miss chemotherapy and her children would miss school. The statement's mention of her husband's meetings is omitted, which is acceptable.\", \"quotes\": [\"Sedway did eventually get on a flight back to San Jose, California\", \"Because of this, I will miss my chemotherapy, my children will miss school\", \"paying for their overnight accommodations\"]}, {\"id\": 4, \"problem\": \"Supported: the source says Alaska Airlines apologized and refunded the family's tickets and paid for their overnight accommodations.\", \"quotes\": [\"in addition to refunding her family's tickets and paying for their overnight accommodations.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2411,
+ "output_tokens": 1618,
+ "cost_usd": 0.001291,
+ "seconds": 9.647822856903076
+}

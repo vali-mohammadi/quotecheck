@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"The source attributes the 500+ Houthi deaths to a Saudi Defense Ministry official, not the Yemeni Health Ministry, and says 'military operations' rather than airstrikes. The Health Ministry figures cover only civilians.\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"Three Saudi military officers were killed and two others were wounded in the shelling\", \"A Saudi source also confirmed to CNN's Nic Robertson that three Saudi soldiers were killed in the shelling.\"]}, {\"id\": 3, \"problem\": \"The source does not mention displacement or any number of displaced people; it only says most of 25 million people required humanitarian assistance.\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2093,
+ "output_tokens": 808,
+ "cost_usd": 0.0008224,
+ "seconds": 6.924320936203003
+}

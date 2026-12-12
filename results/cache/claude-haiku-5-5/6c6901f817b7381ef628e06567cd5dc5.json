@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"source says he 'potentially faces' three more trials, not that he will face them; it also calls the two civil matters 'civil actions', not charges\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"he is accused of killing two men and wounding another person near a Boston nightclub in July 2012\"]}, {\"id\": 3, \"quotes\": [\"the trial had been postponed and no new date had been set\"]}, {\"id\": 4, \"quotes\": [\"The families of de Abreu and Furtado filed civil suits against Hernandez\", \"a judge froze his $5 million in assets\"]}, {\"id\": 5, \"quotes\": [\"Hernandez is also being sued by a man who claims Hernandez shot him\", \"In a lawsuit filed four months later\"]}, {\"id\": 6, \"problem\": \"source says the union filed a grievance on Hernandez's behalf for unpaid bonus money, not a suit against him\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2469,
+ "output_tokens": 1961,
+ "cost_usd": 0.0014740999999999999,
+ "seconds": 12.043342113494873
+}

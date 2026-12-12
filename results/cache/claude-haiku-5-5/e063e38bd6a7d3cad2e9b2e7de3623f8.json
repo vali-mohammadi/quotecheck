@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"it went undiscovered until 2011\", \"The BBC reported the City of Cairo salvage operation was completed in September 2013\"]}, {\"id\": 2, \"problem\": \"the source gives $50 million as today's value of 100 tons of silver, not a sale price, and says DOS recovered several tens of tons\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Deep Ocean Search got a percentage of the sale, and the UK Treasury the rest\"]}, {\"id\": 4, \"problem\": \"the source does not say the USS Oklahoma was sunk during WWII; it only gives the headline about exhuming crew remains at Pearl Harbor\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2365,
+ "output_tokens": 1033,
+ "cost_usd": 0.0009893,
+ "seconds": 7.711737871170044
+}

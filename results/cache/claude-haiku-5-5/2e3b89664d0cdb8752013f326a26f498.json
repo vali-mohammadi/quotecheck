@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Gusky has noted 1,821 names.\", \"The graffiti, written in a French chalk quarry and dating back almost 100 years\", \"\\\"HJ Leach. Merely a private. 13/7/16. SA Australia,\\\" reads one inscription.\"]}, {\"id\": 2, \"problem\": \"the source ties the 'last time' idea only to Leach, not to soldiers in general\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"This is a treasure trove\", \"For Gusky, the graffiti provides a human connection with men who lived a century ago.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2530,
+ "output_tokens": 1179,
+ "cost_usd": 0.0010953,
+ "seconds": 10.103604078292847
+}

@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"During the October half-term, Princess Kate has been spending the last few weeks at home with her kids.\"]}, {\"id\": 2, \"problem\": \"the source says the children are not enrolled in school and does not say they assist with food preparation at Lambrook School\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Cheesy spaghetti is a family specialty, and George, Charlotte, and Louis all play significant parts\"]}, {\"id\": 4, \"problem\": \"the source says one child mixes the flour and the other adds the butter and milk, without naming which child does which\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"The family grows their own vegetables, including carrots, beans, and beetroots\"]}, {\"id\": 6, \"quotes\": [\"Pizza cooked with Mary Berry's pizza dough is another delight that Kate makes with her children\"]}, {\"id\": 7, \"quotes\": [\"be creative and as independent as possible with it\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2510,
+ "output_tokens": 949,
+ "cost_usd": 0.0009762999999999999,
+ "seconds": 6.158971071243286
+}

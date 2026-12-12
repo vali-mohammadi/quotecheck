@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"problem\": \"the source says he potentially faces three more trials, not that he will\", \"quotes\": []}, {\"id\": 2, \"quotes\": [\"accused of killing two men and wounding another person near a Boston nightclub in July 2012\"]}, {\"id\": 3, \"quotes\": [\"Hernandez pleaded not guilty at his arraignment.\"]}, {\"id\": 4, \"quotes\": [\"The trial was originally slated for May 28\", \"the trial had been postponed and no new date had been set\"]}, {\"id\": 5, \"quotes\": [\"The families of de Abreu and Furtado filed civil suits against Hernandez\"]}, {\"id\": 6, \"quotes\": [\"a judge froze his $5 million in assets, pending the outcome of the double-murder trial\", \"The freeze includes the disputed $3.3 million signing bonus payment\"]}, {\"id\": 7, \"quotes\": [\"Alexander Bradley claims the then-New England Patriot tight end wounded him\", \"in February 2013\"]}, {\"id\": 8, \"quotes\": [\"the grievance over unpaid bonus money filed by the NFL players union on behalf of Hernandez\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2551,
+ "output_tokens": 1600,
+ "cost_usd": 0.00131,
+ "seconds": 9.823491096496582
+}

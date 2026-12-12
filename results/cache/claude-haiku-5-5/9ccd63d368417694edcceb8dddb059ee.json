@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Jag won the competition, giving him the power to save one of the nominees.\"]}, {\"id\": 2, \"problem\": \"the source says Felica would likely vote to evict Blue, not that she could keep her\", \"quotes\": []}, {\"id\": 3, \"quotes\": [\"Blue continues to try to get votes to stay in the house another week.\", \"Big Brother 25 spoilers say that Blue's fate is likely sealed\"]}, {\"id\": 4, \"quotes\": [\"a double eviction is coming.\", \"Matt must win the HOH competition to keep Jag safe.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2180,
+ "output_tokens": 1113,
+ "cost_usd": 0.0009923,
+ "seconds": 10.546989917755127
+}

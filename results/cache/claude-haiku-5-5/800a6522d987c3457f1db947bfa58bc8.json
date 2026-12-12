@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"now, she has joined LTK, a shop where creators link all of their favorite productions and earn a commission from what they sell.\"]}, {\"id\": 2, \"quotes\": [\"Following the cancelation of Counting On three years ago, the stars of the show had to find other ways to make money.\", \"TLC would no longer support the family in any future show\"]}, {\"id\": 3, \"problem\": \"the source does not say Joy-Anna chose to prioritize financial independence; it only says most brothers work for their father\", \"quotes\": []}, {\"id\": 4, \"problem\": \"the source does not mention sexual abuse allegations; it says she only acknowledged that she and her husband planned to read the book\", \"quotes\": []}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2477,
+ "output_tokens": 854,
+ "cost_usd": 0.0009222000000000002,
+ "seconds": 8.192806720733643
+}

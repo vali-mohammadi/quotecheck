@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"Six people were hurt after an explosion at a controversial chemical plant in China's southeastern Fujian province sparked a huge fire\"]}, {\"id\": 2, \"quotes\": [\"The plant, located in Zhangzhou city, produces paraxylene (PX), a reportedly carcinogenic chemical\"]}, {\"id\": 3, \"problem\": \"the source says the blast came after an oil leak, not that the leak caused it\", \"quotes\": []}, {\"id\": 4, \"quotes\": [\"More than 600 firefighters were sent to battle the blaze and the fire is now under control\"]}, {\"id\": 5, \"quotes\": [\"it provoked an angry backlash in 2007 due to pollution concerns\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 2016,
+ "output_tokens": 1034,
+ "cost_usd": 0.00092,
+ "seconds": 6.838188171386719
+}

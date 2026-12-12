@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"I don't support a woman being president.\"]}, {\"id\": 2, \"quotes\": [\"her hormones might make her so irrational she'll start an unnecessary war\"]}, {\"id\": 3, \"quotes\": [\"Rios has taken a lot of flak for her\"]}, {\"id\": 4, \"quotes\": [\"Throughout history, male hormones have indeed impaired some male leaders' decision-making.\"]}, {\"id\": 5, \"quotes\": [\"Studies show that women leaders take fewer unnecessary risks than their male counterparts.\"]}, {\"id\": 6, \"quotes\": [\"The bias against women in the workplace is so well established that even in 2015, a female candidate will be hard-pressed to get elected unless we have a serious discussion about ending gender bias.\"]}, {\"id\": 7, \"quotes\": [\"It's overt: There are more men on corporate boards named John, Robert, William or James than there are women on boards altogether.\", \"The bias is also covert\"]}, {\"id\": 8, \"quotes\": [\"The fact is, equality benefits everyone.\"]}, {\"id\": 9, \"quotes\": [\"It's better for the bottom line (companies with more women in leadership roles make more money).\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3245,
+ "output_tokens": 1648,
+ "cost_usd": 0.0014728,
+ "seconds": 9.1892249584198
+}

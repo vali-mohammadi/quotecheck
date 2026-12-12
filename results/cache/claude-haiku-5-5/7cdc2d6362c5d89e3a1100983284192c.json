@@ -1,0 +1,8 @@
+{
+ "text": "{\"results\": [{\"id\": 1, \"quotes\": [\"And they are struggling in the aftermath.\", \"Two CNN Heroes are among the earthquake survivors in Kathmandu, Nepal.\"]}, {\"id\": 2, \"quotes\": [\"all of the children have been sleeping outdoors because of aftershocks\", \"Koirala's group is relying on bottled water and is now rationing food.\"]}, {\"id\": 3, \"quotes\": [\"Another CNN Hero, Pushpa Basnet, and the 45 children she cares for were also forced to evacuate their residence.\", \"They are now living on the ground in a nearby field.\"]}, {\"id\": 4, \"problem\": \"the source does not say both heroes are working tirelessly to help others; it only reports Koirala's offer to take in more girls and Basnet's concern for other survivors\", \"quotes\": []}, {\"id\": 5, \"quotes\": [\"several CNN Heroes have been assisting in relief efforts in Nepal.\", \"Jake Wood's disaster relief organization, Team Rubicon, has a team of experienced veterans and first responders on the ground in Kathmandu.\", \"Robin Lim, a disaster response midwife who founded Bumi Sehat, joined Samen in Kathmandu to help the mothers.\"]}, {\"id\": 6, \"quotes\": [\"The group deployed a medical and assessment team to aid the Nepalese people in several remote villages outside of the city.\", \"which provides emergency shelter and lifesaving supplies\", \"Doc Hendley's nonprofit, Wine to Water, partnered with Appalachian State University in order to distribute 1,000 water filters where they are most needed in Nepal.\"]}]}",
+ "model": "claude-haiku-5-5",
+ "input_tokens": 3332,
+ "output_tokens": 2615,
+ "cost_usd": 0.0019737,
+ "seconds": 15.77396297454834
+}
