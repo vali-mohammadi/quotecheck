@@ -1,15 +1,39 @@
 [project]
 name = "quotecheck"
-version = "0.1.0"
+version = "1.0.0"
 description = "Check AI-written statements against a source text and show the exact supporting quote."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vali Ollah Mohammadi" }]
+keywords = [
+  "llm", "claude", "anthropic", "hallucination-detection", "fact-checking",
+  "groundedness", "citation", "evaluation", "ragtruth", "human-in-the-loop",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing :: Linguistic",
+]
 dependencies = []
 
 [project.optional-dependencies]
 local = ["sentence-transformers>=3.0", "numpy>=1.26"]
 api = ["anthropic>=0.40"]
+
+[project.urls]
+Homepage = "https://github.com/vali-mohammadi/quotecheck"
+Repository = "https://github.com/vali-mohammadi/quotecheck"
+Issues = "https://github.com/vali-mohammadi/quotecheck/issues"
 
 [project.scripts]
 quotecheck = "quotecheck.cli:main"

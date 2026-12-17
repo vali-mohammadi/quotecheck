@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "quotecheck"
+abstract: "Checks AI-written statements against a source text and shows the exact supporting quote, or sends the statement to a person. Evaluated on 1,092 sentences from RAGTruth."
+type: software
+authors:
+  - family-names: Mohammadi
+    given-names: Vali Ollah
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/vali-mohammadi/quotecheck"
+keywords:
+  - hallucination-detection
+  - llm-evaluation
+  - fact-checking
+  - claude
+  - human-in-the-loop
